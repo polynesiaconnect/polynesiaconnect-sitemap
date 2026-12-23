@@ -31,7 +31,7 @@ jobs:
       - name: Crawl www.polynesiaconnect.com
         run: python3 crawl.py "${SITEMAP_BASE}"
         env:
-          SITEMAP_BASE: ${{ vars.SITEMAP_BASE || 'https://phjoker.github.io/polynesiaconnect-sitemap' }}
+          SITEMAP_BASE: ${{ vars.SITEMAP_BASE || 'https://polynesiaconnect.github.io/polynesiaconnect-sitemap' }}
       - name: Publish
         run: |
           git config user.name "polynesiaconnect-sitemap[bot]"
