@@ -343,7 +343,7 @@ def main():
         print(f"  sitemap-{name}.xml: {len(paths)}")
 
 
-SITEMAP_BASE = (sys.argv[1] if len(sys.argv) > 1 else "https://patryk-hd.github.io/polynesiaconnect-sitemap").rstrip("/")
+SITEMAP_BASE = (sys.argv[1] if len(sys.argv) > 1 else "https://phjoker.github.io/polynesiaconnect-sitemap").rstrip("/")
 
 if __name__ == "__main__":
     main()
