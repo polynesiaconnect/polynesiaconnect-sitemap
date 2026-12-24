@@ -46,7 +46,7 @@ jobs:
           SYNC_TOKEN: ${{ secrets.SITEMAP_SYNC_TOKEN }}
         run: |
           sha=$(git rev-parse HEAD)
-          out=$(curl -sS --max-time 170 -A "PolynesiaConnectSitemap/1.0" "https://www.polynesiaconnect.com/pc-sitemap-sync?token=${SYNC_TOKEN}&sha=${sha}")
+          out=$(curl -sS --max-time 170 -A "PolynesiaConnectSitemap/1.0" -H "X-PC-Token: ${SYNC_TOKEN}" "https://www.polynesiaconnect.com/pc-sitemap-sync?sha=${sha}")
           echo "$out" | grep -o "PC sitemap sync: [^<]*" || { echo "sync widget did not answer"; exit 1; }
           # success only if every file was written (e.g. "7/7 files written")
           re='sync: ([0-9]+)/([0-9]+) files written'
