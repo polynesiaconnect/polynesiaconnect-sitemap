@@ -44,6 +44,36 @@
 "fp": "4c2142804e2f1c8a",
 "lastmod": "2026-11-06"
 },
+"/agences-de-voyage": {
+"first": "2026-12-24",
+"fp": "9c14e6863092c5a5",
+"lastmod": "2026-12-24"
+},
+"/ahe": {
+"first": "2026-12-24",
+"fp": "81e6baa846d3e887",
+"lastmod": "2026-12-24"
+},
+"/ahe/hebergement-sejour": {
+"first": "2026-12-24",
+"fp": "2924eb76ca7cba3b",
+"lastmod": "2026-12-24"
+},
+"/ahe/hebergement-sejour/cocoperle-lodge": {
+"first": "2026-12-24",
+"fp": "99e2f3ebf6a954e4",
+"lastmod": "2026-12-24"
+},
+"/ahe/hebergement-sejour/pension-chez-raita": {
+"first": "2026-12-24",
+"fp": "8f8ee4f03bf6eab5",
+"lastmod": "2026-12-24"
+},
+"/ahe/pensions-de-famille": {
+"first": "2026-12-24",
+"fp": "b9878a2d09ad42ee",
+"lastmod": "2026-12-24"
+},
 "/ameublement-decoration": {
 "first": "2026-10-01",
 "fp": "aead8e21258882d2",
@@ -59,15 +89,10 @@
 "fp": "043ad891df27381b",
 "lastmod": "2026-11-06"
 },
-"/annonces/a-vendre-ktm-duke-125": {
-"first": "2026-12-11",
-"fp": "2d9d757d00626541",
-"lastmod": "2026-12-11"
-},
-"/annonces/a-vendre-trimaran-diam-24-od": {
-"first": "2026-10-01",
-"fp": "f166f9f78aa1334d",
-"lastmod": "2026-11-06"
+"/annonces/a-vendre-pompe": {
+"first": "2026-12-24",
+"fp": "f62a5c56a27049ad",
+"lastmod": "2026-12-24"
 },
 "/annonces/affaire-interessante": {
 "first": "2026-10-01",
@@ -78,11 +103,6 @@
 "first": "2026-12-11",
 "fp": "058002f0dc263a7c",
 "lastmod": "2026-12-11"
-},
-"/annonces/bavaria-47-gte-1994-moorea-pr%c3%aat-%c3%a0-vivre-%c3%a0-bord-liveaboard": {
-"first": "2026-10-01",
-"fp": "5ed345031e8e7a5f",
-"lastmod": "2026-11-06"
 },
 "/annonces/canap%c3%a9-lit-convertible": {
 "first": "2026-11-27",
@@ -124,11 +144,6 @@
 "fp": "7ae0e40f829d16cd",
 "lastmod": "2026-11-27"
 },
-"/annonces/jack": {
-"first": "2026-10-01",
-"fp": "549ee511b3dbef30",
-"lastmod": "2026-11-06"
-},
 "/annonces/niua-accessoires-accessoires-t%c3%a9l%c3%a9phone-%c3%a0-tahiti": {
 "first": "2026-12-17",
 "fp": "3b82ed48c44037f5",
@@ -144,6 +159,11 @@
 "fp": "6f3f8e6620968e2f",
 "lastmod": "2026-11-06"
 },
+"/annonces/poteau-sculpt%c3%a9-cocotier": {
+"first": "2026-12-24",
+"fp": "3e91d36278c67ceb",
+"lastmod": "2026-12-24"
+},
 "/annonces/roller-45": {
 "first": "2026-12-11",
 "fp": "7b84b1d1473bea55",
@@ -154,6 +174,11 @@
 "fp": "f54e69207868b6ef",
 "lastmod": "2026-12-17"
 },
+"/annonces/samsung-galaxy-s23-ultra-512go": {
+"first": "2026-12-24",
+"fp": "cc28f93885eb9889",
+"lastmod": "2026-12-24"
+},
 "/annonces/squishy-anti-stress-par-niua-polyn%c3%a9sie": {
 "first": "2026-12-17",
 "fp": "adc6ccaa969b9a0c",
@@ -163,11 +188,6 @@
 "first": "2026-10-01",
 "fp": "bdb17996a10f0cd2",
 "lastmod": "2026-11-06"
-},
-"/annonces/vends-kayac": {
-"first": "2026-12-17",
-"fp": "489cc3d4acc7f0d4",
-"lastmod": "2026-12-17"
 },
 "/annonces/vente-urgente-2-moteurs-hors-bord-mercury-40-cv-bora-bora-90-000": {
 "first": "2026-11-06",
@@ -209,10 +229,35 @@
 "fp": "d452edcf92d9d9b9",
 "lastmod": "2026-11-06"
 },
+"/arue/activites-loisirs": {
+"first": "2026-12-24",
+"fp": "a03e77b27b3e9e85",
+"lastmod": "2026-12-24"
+},
+"/arue/activites-loisirs/%c3%a9cole-de-plong%c3%a9e-de-tahiti": {
+"first": "2026-12-24",
+"fp": "515252a9b76f76d9",
+"lastmod": "2026-12-24"
+},
+"/arue/activites-nautiques": {
+"first": "2026-12-24",
+"fp": "a23e4bd4629393e9",
+"lastmod": "2026-12-24"
+},
+"/arue/ameublement-decoration": {
+"first": "2026-12-24",
+"fp": "76f8c6f7aaea92bc",
+"lastmod": "2026-12-24"
+},
 "/arue/architectes-bureaux-d-etudes": {
 "first": "2026-10-14",
 "fp": "ccd4b54afd32057c",
 "lastmod": "2026-11-06"
+},
+"/arue/assurances": {
+"first": "2026-12-24",
+"fp": "cf7147a8269e57c5",
+"lastmod": "2026-12-24"
 },
 "/arue/beaute-bien-etre": {
 "first": "2026-10-14",
@@ -229,6 +274,16 @@
 "fp": "e9d40cb71b0ac169",
 "lastmod": "2026-11-06"
 },
+"/arue/construction-renovation": {
+"first": "2026-12-24",
+"fp": "4906e2deb882588c",
+"lastmod": "2026-12-24"
+},
+"/arue/creation-de-sites-web": {
+"first": "2026-12-24",
+"fp": "3dc02972f3dd00e3",
+"lastmod": "2026-12-24"
+},
 "/arue/education-formation": {
 "first": "2026-10-14",
 "fp": "c34ee6fcf578ec94",
@@ -238,6 +293,11 @@
 "first": "2026-10-01",
 "fp": "a445d6dfe4405dde",
 "lastmod": "2026-11-06"
+},
+"/arue/equipement-industriel-btp": {
+"first": "2026-12-24",
+"fp": "14e1058b78b27819",
+"lastmod": "2026-12-24"
 },
 "/arue/evenements": {
 "first": "2026-10-14",
@@ -289,10 +349,35 @@
 "fp": "0a34430e2205bb52",
 "lastmod": "2026-11-06"
 },
+"/arue/maison-habitat/ecobat-tahiti": {
+"first": "2026-12-24",
+"fp": "2e35f333d780f96a",
+"lastmod": "2026-12-24"
+},
 "/arue/maison-habitat/kortex-tahiti-plans": {
 "first": "2026-10-01",
 "fp": "263af88ff24cebb4",
 "lastmod": "2026-11-06"
+},
+"/arue/maison-habitat/maui-jardinage": {
+"first": "2026-12-24",
+"fp": "9eeef0a756a371de",
+"lastmod": "2026-12-24"
+},
+"/arue/maison-habitat/tahiti-pas-cher": {
+"first": "2026-12-24",
+"fp": "7bb2e12c93cc4661",
+"lastmod": "2026-12-24"
+},
+"/arue/maison-habitat/tp-conseils-tahiti": {
+"first": "2026-12-24",
+"fp": "c3a492364a1a9f42",
+"lastmod": "2026-12-24"
+},
+"/arue/maison-habitat/trichlore-tahiti": {
+"first": "2026-12-24",
+"fp": "4a1b2ed93c78541e",
+"lastmod": "2026-12-24"
 },
 "/arue/organisation-d-evenements": {
 "first": "2026-10-14",
@@ -329,6 +414,11 @@
 "fp": "d509457bf709b1d5",
 "lastmod": "2026-11-06"
 },
+"/arue/restauration-alimentation/foodeez": {
+"first": "2026-12-24",
+"fp": "9a4f9042537dd725",
+"lastmod": "2026-12-24"
+},
 "/arue/restauration-alimentation/noa-patisserie": {
 "first": "2026-10-01",
 "fp": "6db25160c86c168b",
@@ -343,6 +433,31 @@
 "first": "2026-10-01",
 "fp": "ebe0f77353bfca0d",
 "lastmod": "2026-11-06"
+},
+"/arue/services-aux-entreprises-b2b": {
+"first": "2026-12-24",
+"fp": "ab6a40a44437cdfc",
+"lastmod": "2026-12-24"
+},
+"/arue/services-aux-entreprises-b2b/axa-arue": {
+"first": "2026-12-24",
+"fp": "8a56dcd3a84a35b2",
+"lastmod": "2026-12-24"
+},
+"/arue/services-aux-entreprises-b2b/ets-dieumegard": {
+"first": "2026-12-24",
+"fp": "b24d47b05161e738",
+"lastmod": "2026-12-24"
+},
+"/arue/services-aux-entreprises-b2b/fenua-online": {
+"first": "2026-12-24",
+"fp": "f1a7c391564a27ee",
+"lastmod": "2026-12-24"
+},
+"/arue/services-pour-la-maison": {
+"first": "2026-12-24",
+"fp": "f15c30eb0c1d9098",
+"lastmod": "2026-12-24"
 },
 "/arue/services-publics-administration": {
 "first": "2026-10-14",
@@ -374,19 +489,14 @@
 "fp": "ecd1179b9a426f0e",
 "lastmod": "2026-11-06"
 },
-"/auae": {
-"first": "2026-10-31",
-"fp": "d5746546a74ff4e6",
-"lastmod": "2026-11-06"
+"/assurances": {
+"first": "2026-12-24",
+"fp": "461276a73bbe896c",
+"lastmod": "2026-12-24"
 },
 "/auae/artisanat-souvenirs": {
 "first": "2026-10-14",
 "fp": "21005e119969ac22",
-"lastmod": "2026-11-06"
-},
-"/auae/commerces-magasins": {
-"first": "2026-10-14",
-"fp": "7e12e25eb0a88a4b",
 "lastmod": "2026-11-06"
 },
 "/auae/hebergement-sejour": {
@@ -397,11 +507,6 @@
 "/auae/hotels-resorts": {
 "first": "2026-10-14",
 "fp": "cdf5417f89bba40e",
-"lastmod": "2026-11-06"
-},
-"/auae/maison-habitat": {
-"first": "2026-10-14",
-"fp": "a5e92a1bdfff8171",
 "lastmod": "2026-11-06"
 },
 "/auae/services-pour-la-maison": {
@@ -429,19 +534,9 @@
 "fp": "cf0819d4bfa0679e",
 "lastmod": "2026-11-06"
 },
-"/baie-de-povai": {
-"first": "2026-10-31",
-"fp": "273a6504b7bbc170",
-"lastmod": "2026-11-06"
-},
 "/baie-de-povai/boulangeries-patisseries": {
 "first": "2026-10-14",
 "fp": "a1bad2c5dce0489c",
-"lastmod": "2026-11-06"
-},
-"/baie-de-povai/restauration-alimentation": {
-"first": "2026-10-14",
-"fp": "2ff78f9e737a52a8",
 "lastmod": "2026-11-06"
 },
 "/baie-de-povai/restauration-alimentation/boulangerie-bora-bora-chez-christian": {
@@ -494,6 +589,11 @@
 "fp": "18a95c5bd2c5fb25",
 "lastmod": "2026-11-06"
 },
+"/bora-bora/activites-loisirs/bora-bora-activities-center": {
+"first": "2026-12-24",
+"fp": "bc42e5335480d271",
+"lastmod": "2026-12-24"
+},
 "/bora-bora/activites-loisirs/bora-bora-atv-tours": {
 "first": "2026-10-01",
 "fp": "e64f84688f56afc7",
@@ -504,6 +604,21 @@
 "fp": "ead283847877b506",
 "lastmod": "2026-11-06"
 },
+"/bora-bora/activites-loisirs/bora-bora-magic-tour": {
+"first": "2026-12-24",
+"fp": "3aa137cbaccadb9c",
+"lastmod": "2026-12-24"
+},
+"/bora-bora/activites-loisirs/bora-bora-photo-lagoon": {
+"first": "2026-12-24",
+"fp": "cba1bf2a66553e91",
+"lastmod": "2026-12-24"
+},
+"/bora-bora/activites-loisirs/bora-bora-stand-up-paddle": {
+"first": "2026-12-24",
+"fp": "f58045f893bb263e",
+"lastmod": "2026-12-24"
+},
 "/bora-bora/activites-loisirs/bora-diving-center": {
 "first": "2026-10-01",
 "fp": "9b6de01f62b69f95",
@@ -513,6 +628,21 @@
 "first": "2026-10-01",
 "fp": "565c3de0f19f43e9",
 "lastmod": "2026-11-06"
+},
+"/bora-bora/activites-loisirs/fish-bora-bora": {
+"first": "2026-12-24",
+"fp": "e8229baefda52538",
+"lastmod": "2026-12-24"
+},
+"/bora-bora/activites-loisirs/moana-adventure-tours": {
+"first": "2026-12-24",
+"fp": "d8c5cacbf3d7c4c0",
+"lastmod": "2026-12-24"
+},
+"/bora-bora/activites-loisirs/parataito-explorer-bora-bora": {
+"first": "2026-12-24",
+"fp": "57ba05613bf2d933",
+"lastmod": "2026-12-24"
 },
 "/bora-bora/activites-loisirs/reef-discovery": {
 "first": "2026-10-01",
@@ -529,20 +659,40 @@
 "fp": "e36e5340d252e09b",
 "lastmod": "2026-11-06"
 },
+"/bora-bora/automobile-nautisme": {
+"first": "2026-12-24",
+"fp": "8287fc6e6f20f6a3",
+"lastmod": "2026-12-24"
+},
 "/bora-bora/beaute-bien-etre": {
 "first": "2026-10-14",
 "fp": "dad9d02cc95feb58",
 "lastmod": "2026-11-06"
+},
+"/bora-bora/beaute-bien-etre/bora-bora-wellness-by-titaua": {
+"first": "2026-12-24",
+"fp": "71124b41a917b2eb",
+"lastmod": "2026-12-24"
 },
 "/bora-bora/beaute-bien-etre/marama-tattoo": {
 "first": "2026-10-01",
 "fp": "8d8fa29ea51b7604",
 "lastmod": "2026-11-06"
 },
+"/bora-bora/beaute-bien-etre/massage-bora-bora": {
+"first": "2026-12-24",
+"fp": "c2e8cfd6fb3e7447",
+"lastmod": "2026-12-24"
+},
 "/bora-bora/beaute-bien-etre/te-mahana-spa": {
 "first": "2026-10-01",
 "fp": "0ae0656ee97a7d51",
 "lastmod": "2026-11-06"
+},
+"/bora-bora/campings-ecolodges": {
+"first": "2026-12-24",
+"fp": "ad940b09e1b1997e",
+"lastmod": "2026-12-24"
 },
 "/bora-bora/education-formation": {
 "first": "2026-10-14",
@@ -589,6 +739,16 @@
 "fp": "a38c58f2f206efe9",
 "lastmod": "2026-11-06"
 },
+"/bora-bora/hebergement-sejour/bora-bora-enjoy": {
+"first": "2026-12-24",
+"fp": "7946012e0c408f98",
+"lastmod": "2026-12-24"
+},
+"/bora-bora/hebergement-sejour/bora-bora-holidays-lodge": {
+"first": "2026-12-24",
+"fp": "2ce84529180ef3b6",
+"lastmod": "2026-12-24"
+},
 "/bora-bora/hebergement-sejour/chez-nono-bora-bora": {
 "first": "2026-10-01",
 "fp": "677d3ee04c0e9e30",
@@ -599,10 +759,25 @@
 "fp": "144bacc4badd24d6",
 "lastmod": "2026-11-06"
 },
+"/bora-bora/hebergement-sejour/fare-rohivai": {
+"first": "2026-12-24",
+"fp": "9038ceeda61920df",
+"lastmod": "2026-12-24"
+},
 "/bora-bora/hebergement-sejour/four-seasons-resort-bora-bora": {
 "first": "2026-10-01",
 "fp": "8a5648dd9d06abb6",
 "lastmod": "2026-11-06"
+},
+"/bora-bora/hebergement-sejour/h%c3%b4tel-matira": {
+"first": "2026-12-24",
+"fp": "27eccd737d903fd0",
+"lastmod": "2026-12-24"
+},
+"/bora-bora/hebergement-sejour/h%c3%b4tel-royal-bora-bora": {
+"first": "2026-12-24",
+"fp": "9a6801e133fbd579",
+"lastmod": "2026-12-24"
 },
 "/bora-bora/hebergement-sejour/intercontinental-bora-bora-le-moana-resort": {
 "first": "2026-10-01",
@@ -624,10 +799,45 @@
 "fp": "7ac3b135e009c942",
 "lastmod": "2026-11-06"
 },
+"/bora-bora/hebergement-sejour/raihei-location": {
+"first": "2026-12-24",
+"fp": "e9aa2ec3d22cad4c",
+"lastmod": "2026-12-24"
+},
+"/bora-bora/hebergement-sejour/rohotu-fare-lodge": {
+"first": "2026-12-24",
+"fp": "34830823a3011d03",
+"lastmod": "2026-12-24"
+},
+"/bora-bora/hebergement-sejour/sunset-hill-lodge": {
+"first": "2026-12-24",
+"fp": "a2602cc3e74d2145",
+"lastmod": "2026-12-24"
+},
 "/bora-bora/hebergement-sejour/the-st-regis-bora-bora-resort": {
 "first": "2026-10-01",
 "fp": "64ae6499784d064c",
 "lastmod": "2026-11-06"
+},
+"/bora-bora/hebergement-sejour/the-westin-bora-bora-resort-spa": {
+"first": "2026-12-24",
+"fp": "1a8a5adbd075fa21",
+"lastmod": "2026-12-24"
+},
+"/bora-bora/hebergement-sejour/villa-yrondi": {
+"first": "2026-12-24",
+"fp": "8456ea67e87d317b",
+"lastmod": "2026-12-24"
+},
+"/bora-bora/hebergement-sejour/village-temanuata": {
+"first": "2026-12-24",
+"fp": "0856baf5c590a8cb",
+"lastmod": "2026-12-24"
+},
+"/bora-bora/hebergement-sejour/vini-villa-bora": {
+"first": "2026-12-24",
+"fp": "48e416ee208b1e99",
+"lastmod": "2026-12-24"
 },
 "/bora-bora/hotels-resorts": {
 "first": "2026-10-14",
@@ -644,6 +854,26 @@
 "fp": "a7417750f6cc80e2",
 "lastmod": "2026-11-06"
 },
+"/bora-bora/locations-saisonnieres": {
+"first": "2026-12-24",
+"fp": "4f8c8c1563bda6ab",
+"lastmod": "2026-12-24"
+},
+"/bora-bora/magasins-alimentaires": {
+"first": "2026-12-24",
+"fp": "317d57a483d24237",
+"lastmod": "2026-12-24"
+},
+"/bora-bora/marketing-digital": {
+"first": "2026-12-24",
+"fp": "93ddf180e3a9b463",
+"lastmod": "2026-12-24"
+},
+"/bora-bora/massage-relaxation": {
+"first": "2026-12-24",
+"fp": "d424f1a4cfd13bea",
+"lastmod": "2026-12-24"
+},
 "/bora-bora/organisation-d-evenements": {
 "first": "2026-10-14",
 "fp": "4476093cd4e4ae41",
@@ -658,6 +888,11 @@
 "first": "2026-10-14",
 "fp": "e044295d1db9477b",
 "lastmod": "2026-11-06"
+},
+"/bora-bora/photographes-videastes": {
+"first": "2026-12-24",
+"fp": "268740571eeb2726",
+"lastmod": "2026-12-24"
 },
 "/bora-bora/prestataires-evenementiels": {
 "first": "2026-10-14",
@@ -674,10 +909,25 @@
 "fp": "e1d4bfd7acf65e8e",
 "lastmod": "2026-11-06"
 },
+"/bora-bora/restauration-alimentation/bloody-marys-bora-bora": {
+"first": "2026-12-24",
+"fp": "e4c99bd58e20548b",
+"lastmod": "2026-12-24"
+},
 "/bora-bora/restauration-alimentation/la-villa-mahana": {
 "first": "2026-10-01",
 "fp": "175487416f7341f4",
 "lastmod": "2026-11-06"
+},
+"/bora-bora/restauration-alimentation/snack-chez-lolo": {
+"first": "2026-12-24",
+"fp": "eef6caa66e94100f",
+"lastmod": "2026-12-24"
+},
+"/bora-bora/roulottes-snacks": {
+"first": "2026-12-24",
+"fp": "3c4f39362dba71e5",
+"lastmod": "2026-12-24"
 },
 "/bora-bora/sante-medecine": {
 "first": "2026-10-14",
@@ -688,6 +938,21 @@
 "first": "2026-10-01",
 "fp": "941cbf2ebbade55a",
 "lastmod": "2026-11-06"
+},
+"/bora-bora/services-aux-entreprises-b2b": {
+"first": "2026-12-24",
+"fp": "a3519ab8bebcdced",
+"lastmod": "2026-12-24"
+},
+"/bora-bora/services-aux-entreprises-b2b/kt-photo-bora-bora": {
+"first": "2026-12-24",
+"fp": "67038dd52829e2d5",
+"lastmod": "2026-12-24"
+},
+"/bora-bora/services-aux-entreprises-b2b/smart-lagoon": {
+"first": "2026-12-24",
+"fp": "93c798182d310471",
+"lastmod": "2026-12-24"
 },
 "/bora-bora/shopping-artisanat": {
 "first": "2026-10-14",
@@ -709,6 +974,11 @@
 "fp": "73fcc4fa25f78930",
 "lastmod": "2026-11-06"
 },
+"/bora-bora/transport-vehicules/avis-bora-bora": {
+"first": "2026-12-24",
+"fp": "538308219a09d42a",
+"lastmod": "2026-12-24"
+},
 "/bora-bora/transport-vehicules/bora-bora-explorer": {
 "first": "2026-10-01",
 "fp": "55e9d75d8960d345",
@@ -718,6 +988,16 @@
 "first": "2026-10-01",
 "fp": "190c0e545f87530c",
 "lastmod": "2026-11-06"
+},
+"/bora-bora/transport-vehicules/fh-rental-bora-bora": {
+"first": "2026-12-24",
+"fp": "acf9d2a3da5231d7",
+"lastmod": "2026-12-24"
+},
+"/bora-bora/transport-vehicules/heitaki-bora-rental-cars": {
+"first": "2026-12-24",
+"fp": "3ec939e82be0e3e5",
+"lastmod": "2026-12-24"
 },
 "/bora-bora/transport-vehicules/tupuna-safari": {
 "first": "2026-10-01",
@@ -829,6 +1109,16 @@
 "fp": "716537c9f6664a24",
 "lastmod": "2026-11-20"
 },
+"/emploi/adjoint-adjointe-au-directeur-financier-vaitape-835806": {
+"first": "2026-12-24",
+"fp": "716537c9f6664a24",
+"lastmod": "2026-12-24"
+},
+"/emploi/administrateur-administratrice-ad-hoc-pour-mineurs-victimes-papeete-835811": {
+"first": "2026-12-24",
+"fp": "1dbde5e4050ee2ef",
+"lastmod": "2026-12-24"
+},
 "/emploi/administrateur-administratrice-systemes-et-reseaux-papeete-834938": {
 "first": "2026-11-20",
 "fp": "eba76ca0c782ce48",
@@ -843,6 +1133,11 @@
 "first": "2026-12-04",
 "fp": "e48d8a884e030704",
 "lastmod": "2026-12-04"
+},
+"/emploi/agent-agente-daccueil-paea-835863": {
+"first": "2026-12-24",
+"fp": "6bba85927ed3e251",
+"lastmod": "2026-12-24"
 },
 "/emploi/agent-agente-dadministration-des-ventes-mahina-834970": {
 "first": "2026-11-20",
@@ -934,6 +1229,11 @@
 "fp": "8eb9ff3c5193f8ba",
 "lastmod": "2026-12-11"
 },
+"/emploi/agent-agente-de-proprete-a-bord-dun-ferry-temae-835836": {
+"first": "2026-12-24",
+"fp": "370c4df5c9bfc838",
+"lastmod": "2026-12-24"
+},
 "/emploi/agent-agente-de-proprete-de-locaux-papeete-834310": {
 "first": "2026-10-22",
 "fp": "74a32cde6f9ed837",
@@ -948,6 +1248,11 @@
 "first": "2026-11-27",
 "fp": "74a32cde6f9ed837",
 "lastmod": "2026-11-27"
+},
+"/emploi/agent-agente-de-proprete-de-locaux-papeete-835837": {
+"first": "2026-12-24",
+"fp": "74a32cde6f9ed837",
+"lastmod": "2026-12-24"
 },
 "/emploi/agent-agente-de-proprete-punaauia-834033": {
 "first": "2026-10-15",
@@ -1008,6 +1313,16 @@
 "first": "2026-11-20",
 "fp": "d4d53d5301e3d9c9",
 "lastmod": "2026-11-20"
+},
+"/emploi/agent-agente-de-vente-de-voyages-maritimes-haamene-835876": {
+"first": "2026-12-24",
+"fp": "338ac71f9e93cabb",
+"lastmod": "2026-12-24"
+},
+"/emploi/agent-agente-de-vente-de-voyages-maritimes-vaitape-835865": {
+"first": "2026-12-24",
+"fp": "07533a579e7e7cab",
+"lastmod": "2026-12-24"
 },
 "/emploi/agent-agente-de-vente-en-gare-maritime-tapuamu-835185": {
 "first": "2026-11-27",
@@ -1169,6 +1484,11 @@
 "fp": "1cc0df54ca04608b",
 "lastmod": "2026-12-04"
 },
+"/emploi/assistant-administratif-assistante-administrative-en-immobilier-papeete-835840": {
+"first": "2026-12-24",
+"fp": "fdd976082daef75b",
+"lastmod": "2026-12-24"
+},
 "/emploi/assistant-administratif-assistante-administrative-et-comptable-papeete-834043": {
 "first": "2026-10-15",
 "fp": "963197f8586eabc4",
@@ -1179,6 +1499,11 @@
 "fp": "963197f8586eabc4",
 "lastmod": "2026-11-06"
 },
+"/emploi/assistant-administratif-assistante-administrative-et-comptable-punaauia-835847": {
+"first": "2026-12-24",
+"fp": "f43c488ddd6fbc9c",
+"lastmod": "2026-12-24"
+},
 "/emploi/assistant-administratif-assistante-administrative-garanties-et-campagnes-techniq": {
 "first": "2026-11-20",
 "fp": "50cafc2af55bf290",
@@ -1188,6 +1513,11 @@
 "first": "2026-10-19",
 "fp": "ab84fc85cf3270f7",
 "lastmod": "2026-11-06"
+},
+"/emploi/assistant-administratif-assistante-administrative-papeete-835819": {
+"first": "2026-12-24",
+"fp": "ab84fc85cf3270f7",
+"lastmod": "2026-12-24"
 },
 "/emploi/assistant-administratif-et-commercial-assistante-administrative-et-commerciale-p": {
 "first": "2026-11-27",
@@ -1298,6 +1628,11 @@
 "first": "2026-12-11",
 "fp": "adb417795aed2d67",
 "lastmod": "2026-12-11"
+},
+"/emploi/assistant-assistante-dentaire-faaa-835855": {
+"first": "2026-12-24",
+"fp": "3d294b65c692c89b",
+"lastmod": "2026-12-24"
 },
 "/emploi/assistant-assistante-dentaire-punaauia-834872": {
 "first": "2026-11-20",
@@ -1504,6 +1839,11 @@
 "fp": "c7ec29139260c882",
 "lastmod": "2026-11-06"
 },
+"/emploi/auxiliaire-de-vie-paea-835790": {
+"first": "2026-12-24",
+"fp": "a54b2e7487119044",
+"lastmod": "2026-12-24"
+},
 "/emploi/auxiliaire-de-vie-papeete-834254": {
 "first": "2026-10-22",
 "fp": "2a7ee231d387892d",
@@ -1528,6 +1868,11 @@
 "first": "2026-12-04",
 "fp": "b0be9446f2400f45",
 "lastmod": "2026-12-04"
+},
+"/emploi/barman-barmaid-anau-835813": {
+"first": "2026-12-24",
+"fp": "b0be9446f2400f45",
+"lastmod": "2026-12-24"
 },
 "/emploi/barman-barmaid-faaa-834095": {
 "first": "2026-10-15",
@@ -1573,6 +1918,11 @@
 "first": "2026-10-22",
 "fp": "ae5dab14ebef5767",
 "lastmod": "2026-11-06"
+},
+"/emploi/caissier-caissiere-en-libre-service-faaa-835842": {
+"first": "2026-12-24",
+"fp": "6bff2d19e2910a5f",
+"lastmod": "2026-12-24"
 },
 "/emploi/caissier-caissiere-en-libre-service-papeete-835126": {
 "first": "2026-11-27",
@@ -1623,6 +1973,11 @@
 "first": "2026-12-04",
 "fp": "cf69e82918fdcc57",
 "lastmod": "2026-12-04"
+},
+"/emploi/carreleur-carreleuse-papeete-835829": {
+"first": "2026-12-24",
+"fp": "7ed18ee6e51cb9ac",
+"lastmod": "2026-12-24"
 },
 "/emploi/carreleur-carreleuse-teavaro-835270": {
 "first": "2026-12-04",
@@ -1693,6 +2048,11 @@
 "first": "2026-11-20",
 "fp": "6a1905dd76bee8b7",
 "lastmod": "2026-11-20"
+},
+"/emploi/charge-chargee-de-formation-senior-faaa-835862": {
+"first": "2026-12-24",
+"fp": "82c143b6fad83f98",
+"lastmod": "2026-12-24"
 },
 "/emploi/charge-chargee-de-gestion-des-operations-bancaires-papeete-835108": {
 "first": "2026-11-27",
@@ -1819,6 +2179,11 @@
 "fp": "190ba986114a1d7f",
 "lastmod": "2026-11-06"
 },
+"/emploi/chauffeur-chauffeuse-de-bus-pirae-835789": {
+"first": "2026-12-24",
+"fp": "92c49ff865322341",
+"lastmod": "2026-12-24"
+},
 "/emploi/chauffeur-chauffeuse-de-poids-lourd-papeete-835438": {
 "first": "2026-12-11",
 "fp": "368c27ebd873682c",
@@ -1879,6 +2244,11 @@
 "fp": "2e62e923da41b982",
 "lastmod": "2026-11-20"
 },
+"/emploi/chauffeur-livreur-chauffeuse-livreuse-super-lourds-papeete-835787": {
+"first": "2026-12-24",
+"fp": "4c3444921e05d81d",
+"lastmod": "2026-12-24"
+},
 "/emploi/chauffeur-livreur-preparateur-chauffeuse-livreuse-preparatrice-de-commandes-papa": {
 "first": "2026-12-17",
 "fp": "a4e4b5e09b1a6552",
@@ -1933,6 +2303,11 @@
 "first": "2026-11-20",
 "fp": "586b878a32f92e61",
 "lastmod": "2026-11-20"
+},
+"/emploi/chef-cheffe-descale-aerienne-tetiaroa-835856": {
+"first": "2026-12-24",
+"fp": "be76ab83a24af3a7",
+"lastmod": "2026-12-24"
 },
 "/emploi/chef-comptable-faaa-834127": {
 "first": "2026-10-19",
@@ -2033,6 +2408,11 @@
 "first": "2026-11-20",
 "fp": "cee2a3e04909de1f",
 "lastmod": "2026-11-20"
+},
+"/emploi/chef-de-partie-tetiaroa-835877": {
+"first": "2026-12-24",
+"fp": "cee2a3e04909de1f",
+"lastmod": "2026-12-24"
 },
 "/emploi/chef-de-partie-traiteur-vaitape-834187": {
 "first": "2026-10-19",
@@ -2259,6 +2639,11 @@
 "fp": "19886e4b5debc0d7",
 "lastmod": "2026-12-11"
 },
+"/emploi/commis-commise-de-cuisine-punaauia-835854": {
+"first": "2026-12-24",
+"fp": "19886e4b5debc0d7",
+"lastmod": "2026-12-24"
+},
 "/emploi/commis-commise-de-restaurant-faaa-834098": {
 "first": "2026-10-15",
 "fp": "539325faf17acba6",
@@ -2358,6 +2743,11 @@
 "first": "2026-12-04",
 "fp": "2ae635c4349b3153",
 "lastmod": "2026-12-04"
+},
+"/emploi/concierge-dhotel-anau-835857": {
+"first": "2026-12-24",
+"fp": "9140eac6bac3d388",
+"lastmod": "2026-12-24"
 },
 "/emploi/conducteur-conductrice-de-travaux-en-installations-solaires-anau-834892": {
 "first": "2026-11-20",
@@ -2463,6 +2853,11 @@
 "first": "2026-10-15",
 "fp": "e2a0f0b0bd7d98ee",
 "lastmod": "2026-11-06"
+},
+"/emploi/consultant-consultante-erp-finance-faaa-835810": {
+"first": "2026-12-24",
+"fp": "a0c7d124a3c0ffee",
+"lastmod": "2026-12-24"
 },
 "/emploi/contremaitre-contremaitresse-travaux-electriques-punaauia-835396": {
 "first": "2026-12-11",
@@ -2599,6 +2994,11 @@
 "fp": "188637680a9f6440",
 "lastmod": "2026-12-17"
 },
+"/emploi/cuisinier-cuisiniere-punaauia-835858": {
+"first": "2026-12-24",
+"fp": "188637680a9f6440",
+"lastmod": "2026-12-24"
+},
 "/emploi/demi-chef-de-partie-en-patisserie-vaitape-834418": {
 "first": "2026-10-31",
 "fp": "ea43c1a52c9a8139",
@@ -2639,6 +3039,11 @@
 "fp": "7464ff4216897374",
 "lastmod": "2026-11-06"
 },
+"/emploi/dessinateur-projeteur-dessinatrice-projeteuse-en-charpente-bois-papeete-835835": {
+"first": "2026-12-24",
+"fp": "21d3e2af5f67e8f9",
+"lastmod": "2026-12-24"
+},
 "/emploi/dessinateur-projeteur-dessinatrice-projeteuse-en-courants-faibles-papeete-834469": {
 "first": "2026-10-31",
 "fp": "bf21fd891e874934",
@@ -2648,6 +3053,11 @@
 "first": "2026-12-04",
 "fp": "bf21fd891e874934",
 "lastmod": "2026-12-04"
+},
+"/emploi/developpeur-developpeuse-web-faaa-835809": {
+"first": "2026-12-24",
+"fp": "4f07621adf5d4acb",
+"lastmod": "2026-12-24"
 },
 "/emploi/dieteticien-dieteticienne-papeete-834850": {
 "first": "2026-11-12",
@@ -2688,6 +3098,11 @@
 "first": "2026-11-20",
 "fp": "fee0bfba612e0571",
 "lastmod": "2026-11-20"
+},
+"/emploi/directeur-directrice-de-federation-associative-handicap-papeete-835878": {
+"first": "2026-12-24",
+"fp": "f6e227f87bf0663c",
+"lastmod": "2026-12-24"
 },
 "/emploi/directeur-directrice-de-la-conformite-et-des-risques-papeete-835558": {
 "first": "2026-12-11",
@@ -2828,6 +3243,11 @@
 "first": "2026-11-12",
 "fp": "f26a6f000a396005",
 "lastmod": "2026-11-12"
+},
+"/emploi/employe-employee-de-rayon-libre-service-faaa-835843": {
+"first": "2026-12-24",
+"fp": "f26a6f000a396005",
+"lastmod": "2026-12-24"
 },
 "/emploi/employe-employee-de-rayon-mahina-834505": {
 "first": "2026-10-31",
@@ -2974,6 +3394,11 @@
 "fp": "f10b0a538af53c85",
 "lastmod": "2026-11-12"
 },
+"/emploi/gestionnaire-comptable-et-financier-financiere-papeete-835788": {
+"first": "2026-12-24",
+"fp": "ed204fe889289df4",
+"lastmod": "2026-12-24"
+},
 "/emploi/gestionnaire-comptable-papeete-834348": {
 "first": "2026-10-31",
 "fp": "4f154dbc567b0047",
@@ -3063,6 +3488,11 @@
 "first": "2026-12-17",
 "fp": "074bde45e13d84ed",
 "lastmod": "2026-12-17"
+},
+"/emploi/greffeur-greffeuse-de-nacres-apataki-835838": {
+"first": "2026-12-24",
+"fp": "074bde45e13d84ed",
+"lastmod": "2026-12-24"
 },
 "/emploi/greffeur-greffeuse-de-nacres-arutua-834477": {
 "first": "2026-10-31",
@@ -3214,6 +3644,11 @@
 "fp": "64bd612d77068499",
 "lastmod": "2026-11-06"
 },
+"/emploi/ingenieur-ingenieure-projets-et-developpement-eau-et-assainissement-papeete-8358": {
+"first": "2026-12-24",
+"fp": "736078490ea8cbae",
+"lastmod": "2026-12-24"
+},
 "/emploi/ingenieur-ingenieure-systemes-et-reseaux-papeete-835267": {
 "first": "2026-12-04",
 "fp": "0d85daeb17b60fa1",
@@ -3238,6 +3673,11 @@
 "first": "2026-11-27",
 "fp": "1a947a27df5a4eab",
 "lastmod": "2026-11-27"
+},
+"/emploi/juriste-en-aide-aux-victimes-papeete-835812": {
+"first": "2026-12-24",
+"fp": "34f954554de76699",
+"lastmod": "2026-12-24"
 },
 "/emploi/laveur-laveuse-de-vehicules-de-location-haapiti-834653": {
 "first": "2026-11-06",
@@ -3303,6 +3743,11 @@
 "first": "2026-10-31",
 "fp": "85139ed7f0820edd",
 "lastmod": "2026-11-06"
+},
+"/emploi/magasinier-magasiniere-en-hotellerie-anau-835860": {
+"first": "2026-12-24",
+"fp": "58b7d7231493b044",
+"lastmod": "2026-12-24"
 },
 "/emploi/magasinier-magasiniere-en-pieces-automobiles-faaa-835141": {
 "first": "2026-11-27",
@@ -3388,6 +3833,11 @@
 "first": "2026-11-12",
 "fp": "55c596485bae50b6",
 "lastmod": "2026-11-12"
+},
+"/emploi/manipulateur-manipulatrice-en-radiologie-punaauia-835803": {
+"first": "2026-12-24",
+"fp": "2572ce8e40118335",
+"lastmod": "2026-12-24"
 },
 "/emploi/manutentionnaire-aide-livreur-aide-livreuse-faaa-835522": {
 "first": "2026-12-11",
@@ -4084,6 +4534,11 @@
 "fp": "8120dfec4aed2346",
 "lastmod": "2026-12-11"
 },
+"/emploi/responsable-du-controle-de-gestion-faaa-835793": {
+"first": "2026-12-24",
+"fp": "047a82e82ea7a53e",
+"lastmod": "2026-12-24"
+},
 "/emploi/responsable-du-magasin-de-maintenance-tapuamu-834695": {
 "first": "2026-11-06",
 "fp": "8bf00d5dcd6cc53a",
@@ -4113,6 +4568,11 @@
 "first": "2026-12-04",
 "fp": "9fdbf7a280363f66",
 "lastmod": "2026-12-04"
+},
+"/emploi/responsable-juridique-papeete-835864": {
+"first": "2026-12-24",
+"fp": "ea18a32c6be78987",
+"lastmod": "2026-12-24"
 },
 "/emploi/responsable-logistique-faaa-834066": {
 "first": "2026-10-15",
@@ -4229,6 +4689,11 @@
 "fp": "367c763d6bb4271b",
 "lastmod": "2026-12-04"
 },
+"/emploi/secretaire-generaliste-papeete-835859": {
+"first": "2026-12-24",
+"fp": "7d770a3058b0753c",
+"lastmod": "2026-12-24"
+},
 "/emploi/secretaire-juridique-papeete-834752": {
 "first": "2026-11-12",
 "fp": "f37cf1d744a138c3",
@@ -4328,6 +4793,11 @@
 "first": "2026-11-27",
 "fp": "928aa65c20349f7a",
 "lastmod": "2026-11-27"
+},
+"/emploi/serveur-serveuse-en-restauration-papeete-835839": {
+"first": "2026-12-24",
+"fp": "928aa65c20349f7a",
+"lastmod": "2026-12-24"
 },
 "/emploi/serveur-serveuse-en-snack-daeroport-faaa-835371": {
 "first": "2026-12-11",
@@ -4434,6 +4904,11 @@
 "fp": "2410f3f1b438af7b",
 "lastmod": "2026-12-11"
 },
+"/emploi/technicien-polyvalent-technicienne-polyvalente-maintenance-et-piscines-anau-8358": {
+"first": "2026-12-24",
+"fp": "6498c453ef4a8606",
+"lastmod": "2026-12-24"
+},
 "/emploi/technicien-technicienne-comptable-papeete-834028": {
 "first": "2026-10-15",
 "fp": "a2287ca87f97cdcb",
@@ -4459,10 +4934,20 @@
 "fp": "3a0e422cbc4ed33b",
 "lastmod": "2026-12-04"
 },
+"/emploi/technicien-technicienne-de-maintenance-de-copieurs-papeete-835850": {
+"first": "2026-12-24",
+"fp": "93c120d2390b93d1",
+"lastmod": "2026-12-24"
+},
 "/emploi/technicien-technicienne-de-maintenance-dequipements-de-production-punaauia-83425": {
 "first": "2026-10-22",
 "fp": "681c3c32e0d7be2a",
 "lastmod": "2026-11-06"
+},
+"/emploi/technicien-technicienne-de-maintenance-electrique-punaauia-835791": {
+"first": "2026-12-24",
+"fp": "3536ab613827b7f7",
+"lastmod": "2026-12-24"
 },
 "/emploi/technicien-technicienne-de-maintenance-en-ecloserie-aquacole-vairao-834877": {
 "first": "2026-11-20",
@@ -4554,6 +5039,11 @@
 "fp": "a6ae55e2bbe07512",
 "lastmod": "2026-11-12"
 },
+"/emploi/technicien-technicienne-informatique-en-hotellerie-vaitape-835816": {
+"first": "2026-12-24",
+"fp": "9c43a953c5f52ae4",
+"lastmod": "2026-12-24"
+},
 "/emploi/technicien-technicienne-informatique-faaa-834129": {
 "first": "2026-10-19",
 "fp": "a597c68655ad5ac9",
@@ -4568,6 +5058,11 @@
 "first": "2026-11-12",
 "fp": "8840e820080e217a",
 "lastmod": "2026-11-12"
+},
+"/emploi/technicien-technicienne-support-informatique-de-proximite-faaa-835808": {
+"first": "2026-12-24",
+"fp": "3a5a85e4e7cabcd3",
+"lastmod": "2026-12-24"
 },
 "/emploi/technico-commercial-technico-commerciale-b2b-en-telecoms-papeete-835144": {
 "first": "2026-11-27",
@@ -4974,6 +5469,11 @@
 "fp": "88c0c91e81d8f7f8",
 "lastmod": "2026-11-12"
 },
+"/evenements-en-cours/foire-agricole-et-artisanale-de-moorea-2027": {
+"first": "2026-12-24",
+"fp": "36504862deee280c",
+"lastmod": "2026-12-24"
+},
 "/evenements-en-cours/geremy-credeville-enchanteur": {
 "first": "2026-11-06",
 "fp": "02528efaf438ed5c",
@@ -4983,6 +5483,11 @@
 "first": "2026-12-11",
 "fp": "ecbbdcb4eaa51650",
 "lastmod": "2026-12-11"
+},
+"/evenements-en-cours/happy-new-year-aux-3-brasseurs-de-papeete": {
+"first": "2026-12-24",
+"fp": "f3037a53a3353e72",
+"lastmod": "2026-12-24"
 },
 "/evenements-en-cours/hawaiki-nui-va-a-solo": {
 "first": "2026-10-01",
@@ -5074,6 +5579,11 @@
 "fp": "9a7a59b459b87834",
 "lastmod": "2026-11-06"
 },
+"/evenements-en-cours/last-night-2026-au-morrisons": {
+"first": "2026-12-24",
+"fp": "95693736f874625c",
+"lastmod": "2026-12-24"
+},
 "/evenements-en-cours/le-choix": {
 "first": "2026-10-01",
 "fp": "a2d17c28fde03d0d",
@@ -5109,6 +5619,11 @@
 "fp": "4cc96f30c798147e",
 "lastmod": "2026-11-06"
 },
+"/evenements-en-cours/mahana-pae-matarii-i-raro-la-regeneration-du-fenua": {
+"first": "2026-12-24",
+"fp": "59c8f6dab6d5fe37",
+"lastmod": "2026-12-24"
+},
 "/evenements-en-cours/mahana-pae-te-farereiraa-les-rencontres": {
 "first": "2026-12-04",
 "fp": "b8849be5d953da76",
@@ -5118,6 +5633,21 @@
 "first": "2026-12-04",
 "fp": "7a47b48089dfb412",
 "lastmod": "2026-12-04"
+},
+"/evenements-en-cours/mahana-pae-te-mau-pehe-les-chants-polynesiens": {
+"first": "2026-12-24",
+"fp": "472ae89baf7d0c9a",
+"lastmod": "2026-12-24"
+},
+"/evenements-en-cours/mahana-pae-te-mau-vahine-la-femme-polynesienne": {
+"first": "2026-12-24",
+"fp": "23eaacdd8a884370",
+"lastmod": "2026-12-24"
+},
+"/evenements-en-cours/mahana-pae-te-tatau-le-tatouage": {
+"first": "2026-12-24",
+"fp": "e47cde7e9939b57f",
+"lastmod": "2026-12-24"
 },
 "/evenements-en-cours/makeva-festival-2026": {
 "first": "2026-11-06",
@@ -5184,6 +5714,11 @@
 "fp": "f14a420189219ec0",
 "lastmod": "2026-11-27"
 },
+"/evenements-en-cours/noel-au-hilton-tahiti-buffet-du-reveillon-et-brunch-du-25": {
+"first": "2026-12-24",
+"fp": "612b91e6c9874c30",
+"lastmod": "2026-12-24"
+},
 "/evenements-en-cours/noel-au-restaurant-te-tiare-de-lintercontinental-tahiti": {
 "first": "2026-12-11",
 "fp": "b0cd09f3f504d78c",
@@ -5208,6 +5743,11 @@
 "first": "2026-10-01",
 "fp": "8b16e798d00faa9d",
 "lastmod": "2026-11-06"
+},
+"/evenements-en-cours/ori-tahiti-competition-i-raromatai-2027": {
+"first": "2026-12-24",
+"fp": "d77627fc63e85e9a",
+"lastmod": "2026-12-24"
 },
 "/evenements-en-cours/ori-tahiti-nui-competitions-2026": {
 "first": "2026-10-01",
@@ -5249,6 +5789,11 @@
 "fp": "b4e05c84bc1c9c7d",
 "lastmod": "2026-11-06"
 },
+"/evenements-en-cours/polynesian-battle-games-2027": {
+"first": "2026-12-24",
+"fp": "e2557de2be2e91d4",
+"lastmod": "2026-12-24"
+},
 "/evenements-en-cours/portes-ouvertes-arts-martiaux-avec-rapa-atea-et-te-aro-mma": {
 "first": "2026-12-17",
 "fp": "51b18736c33cb2b0",
@@ -5269,6 +5814,11 @@
 "fp": "0f41dadc252351f1",
 "lastmod": "2026-11-06"
 },
+"/evenements-en-cours/reveillon-avec-oranui-a-vai-brasserie-polynesienne": {
+"first": "2026-12-24",
+"fp": "edd4898338b66833",
+"lastmod": "2026-12-24"
+},
 "/evenements-en-cours/reveillon-de-noel-au-restaurant-le-lotus": {
 "first": "2026-12-11",
 "fp": "0cbca4cb8429f13a",
@@ -5278,6 +5828,16 @@
 "first": "2026-12-11",
 "fp": "8822867745e60394",
 "lastmod": "2026-12-11"
+},
+"/evenements-en-cours/reveillon-du-nouvel-an-moana-au-hilton-tahiti": {
+"first": "2026-12-24",
+"fp": "5d5ab64092541a3f",
+"lastmod": "2026-12-24"
+},
+"/evenements-en-cours/rhapsodie-des-ameriques-concert-pour-deux-pianos-a-pirae": {
+"first": "2026-12-24",
+"fp": "dd832b359450a93b",
+"lastmod": "2026-12-24"
 },
 "/evenements-en-cours/rockstar-e-sport-championship-2026": {
 "first": "2026-11-06",
@@ -5293,6 +5853,11 @@
 "first": "2026-12-11",
 "fp": "41d669652ff8e4fc",
 "lastmod": "2026-12-11"
+},
+"/evenements-en-cours/salon-de-la-fete-des-meres-au-hilton-tahiti": {
+"first": "2026-12-24",
+"fp": "68d456eda3ac174f",
+"lastmod": "2026-12-24"
 },
 "/evenements-en-cours/salon-de-noel-de-lartisanat": {
 "first": "2026-10-01",
@@ -5323,6 +5888,11 @@
 "first": "2026-10-01",
 "fp": "76d0b2bd609f882d",
 "lastmod": "2026-11-06"
+},
+"/evenements-en-cours/silver-cruise-reveillon-en-mer-a-bord-du-mokai-vaka": {
+"first": "2026-12-24",
+"fp": "c43e774944d85449",
+"lastmod": "2026-12-24"
 },
 "/evenements-en-cours/soiree-gastronomique-autour-de-la-truffe": {
 "first": "2026-10-01",
@@ -5358,6 +5928,11 @@
 "first": "2026-10-01",
 "fp": "69def5798c91c5c0",
 "lastmod": "2026-11-06"
+},
+"/evenements-en-cours/soirees-karaoke-et-dj-de-fin-dannee-au-be-you": {
+"first": "2026-12-24",
+"fp": "79db3b51ceeeee19",
+"lastmod": "2026-12-24"
 },
 "/evenements-en-cours/sundowners-pirates-edition-a-bord-du-vaearai": {
 "first": "2026-11-06",
@@ -5399,6 +5974,11 @@
 "fp": "a9695a6a3181cf08",
 "lastmod": "2026-11-06"
 },
+"/evenements-en-cours/takeke-crew-en-concert-aux-3-brasseurs": {
+"first": "2026-12-24",
+"fp": "9dd4711329116f64",
+"lastmod": "2026-12-24"
+},
 "/evenements-en-cours/takeke-crew-en-sunset-live-a-bord-du-mokai-vaka": {
 "first": "2026-11-06",
 "fp": "29f6905b8cc4a6ec",
@@ -5433,6 +6013,11 @@
 "first": "2026-10-01",
 "fp": "7594efd49034cb35",
 "lastmod": "2026-11-06"
+},
+"/evenements-en-cours/te-aito-2027-course-de-vaa-en-solo": {
+"first": "2026-12-24",
+"fp": "fc72e8ab9a3f878b",
+"lastmod": "2026-12-24"
 },
 "/evenements-en-cours/te-ha-nui-soiree-polynesienne-avec-la-troupe-ruaragi": {
 "first": "2026-10-01",
@@ -5489,6 +6074,16 @@
 "fp": "d88a8e2567a7c447",
 "lastmod": "2026-11-06"
 },
+"/evenements-en-cours/toa-pro-papara-2027-competition-de-surf-a-taharuu": {
+"first": "2026-12-24",
+"fp": "93defb1c0931e9d9",
+"lastmod": "2026-12-24"
+},
+"/evenements-en-cours/toa-pro-punaauia-2027-competition-de-surf-a-taapuna": {
+"first": "2026-12-24",
+"fp": "8182471cbc2cea02",
+"lastmod": "2026-12-24"
+},
 "/evenements-en-cours/toa-toru-vaa": {
 "first": "2026-10-01",
 "fp": "e005b524c39a1887",
@@ -5504,10 +6099,25 @@
 "fp": "9c3969fe345ab6c9",
 "lastmod": "2026-11-06"
 },
+"/evenements-en-cours/tropical-cruise-goldies-edition-a-bord-du-vaearai": {
+"first": "2026-12-24",
+"fp": "4819960cff49f830",
+"lastmod": "2026-12-24"
+},
 "/evenements-en-cours/un-poyo-rojo": {
 "first": "2026-10-01",
 "fp": "fe78ce62e9fe8795",
 "lastmod": "2026-11-06"
+},
+"/evenements-en-cours/vakaiki-2027-traversee-en-vaa-de-ua-huka-a-nuku-hiva": {
+"first": "2026-12-24",
+"fp": "accb3fad76af2c46",
+"lastmod": "2026-12-24"
+},
+"/evenements-en-cours/vends-2-places-de-theatre": {
+"first": "2026-12-24",
+"fp": "6c42f945419320c5",
+"lastmod": "2026-12-24"
 },
 "/evenements-en-cours/verua-en-concert-aux-3-brasseurs": {
 "first": "2026-12-17",
@@ -5518,6 +6128,11 @@
 "first": "2026-10-01",
 "fp": "d4a7f3090fbf907f",
 "lastmod": "2026-11-06"
+},
+"/evenements-en-cours/village-de-noel-de-la-place-vaireu-a-punaauia": {
+"first": "2026-12-24",
+"fp": "614ede60785befea",
+"lastmod": "2026-12-24"
 },
 "/evenements-en-cours/xterra-triathlon-moorea-2026": {
 "first": "2026-10-01",
@@ -5554,6 +6169,11 @@
 "fp": "b4b54256e1b3b7fe",
 "lastmod": "2026-11-06"
 },
+"/faa-a/agences-de-voyage": {
+"first": "2026-12-24",
+"fp": "e0891aff58d91aae",
+"lastmod": "2026-12-24"
+},
 "/faa-a/ameublement-decoration": {
 "first": "2026-10-15",
 "fp": "8e31519bdcbf86ab",
@@ -5573,6 +6193,11 @@
 "first": "2026-10-15",
 "fp": "34086120c0f382c0",
 "lastmod": "2026-11-06"
+},
+"/faa-a/commerces-magasins": {
+"first": "2026-12-24",
+"fp": "77a215c6146021fc",
+"lastmod": "2026-12-24"
 },
 "/faa-a/culte-spiritualite": {
 "first": "2026-10-15",
@@ -5664,6 +6289,11 @@
 "fp": "2bd02d32339420d2",
 "lastmod": "2026-11-06"
 },
+"/faa-a/locations-saisonnieres": {
+"first": "2026-12-24",
+"fp": "af78ed334fca7670",
+"lastmod": "2026-12-24"
+},
 "/faa-a/magasins-alimentaires": {
 "first": "2026-10-15",
 "fp": "04bdd4fed2166506",
@@ -5673,6 +6303,11 @@
 "first": "2026-10-15",
 "fp": "90007236b8b0dc26",
 "lastmod": "2026-11-06"
+},
+"/faa-a/materiel-de-restauration": {
+"first": "2026-12-24",
+"fp": "fc8adb1e94a8b439",
+"lastmod": "2026-12-24"
 },
 "/faa-a/medecines-alternatives": {
 "first": "2026-10-15",
@@ -5689,10 +6324,20 @@
 "fp": "07cd4b970a132e3d",
 "lastmod": "2026-11-06"
 },
+"/faa-a/pensions-de-famille": {
+"first": "2026-12-24",
+"fp": "ab61d084a9845f9e",
+"lastmod": "2026-12-24"
+},
 "/faa-a/petite-enfance": {
 "first": "2026-10-15",
 "fp": "9d198e309b63cc29",
 "lastmod": "2026-11-06"
+},
+"/faa-a/pharmacies-laboratoires": {
+"first": "2026-12-24",
+"fp": "aee90171dd01c4d8",
+"lastmod": "2026-12-24"
 },
 "/faa-a/pizzeria": {
 "first": "2026-10-14",
@@ -5794,6 +6439,11 @@
 "fp": "a200ddf2ef3b64b5",
 "lastmod": "2026-11-06"
 },
+"/faa-a/shopping-artisanat": {
+"first": "2026-12-24",
+"fp": "6ce0fcbdc831ee4d",
+"lastmod": "2026-12-24"
+},
 "/faa-a/sports-fitness": {
 "first": "2026-10-15",
 "fp": "b9a64fd4649b904c",
@@ -5854,6 +6504,21 @@
 "fp": "7459905a68617c5a",
 "lastmod": "2026-11-06"
 },
+"/faaa/activites-loisirs/fenua-aventures": {
+"first": "2026-12-24",
+"fp": "566fc3811b01bfe9",
+"lastmod": "2026-12-24"
+},
+"/faaa/activites-loisirs/marama-tours": {
+"first": "2026-12-24",
+"fp": "f240ad6655d3ddf4",
+"lastmod": "2026-12-24"
+},
+"/faaa/activites-loisirs/tahiti-islands-travel": {
+"first": "2026-12-24",
+"fp": "e3035c91c607e8f9",
+"lastmod": "2026-12-24"
+},
 "/faaa/activites-loisirs/tahiti-va-a-inc": {
 "first": "2026-10-01",
 "fp": "cbe7a0b4ce5c014e",
@@ -5863,6 +6528,26 @@
 "first": "2026-10-01",
 "fp": "89d406fffc21b663",
 "lastmod": "2026-11-06"
+},
+"/faaa/hebergement-sejour/manaeva-lodge": {
+"first": "2026-12-24",
+"fp": "a4a78804f1b60ead",
+"lastmod": "2026-12-24"
+},
+"/faaa/hebergement-sejour/pension-farehau": {
+"first": "2026-12-24",
+"fp": "57097d3ec6181de3",
+"lastmod": "2026-12-24"
+},
+"/faaa/hebergement-sejour/self-stay-inn": {
+"first": "2026-12-24",
+"fp": "995d82aac4542784",
+"lastmod": "2026-12-24"
+},
+"/faaa/hebergement-sejour/tahiti-airport-motel": {
+"first": "2026-12-24",
+"fp": "b0a1fc746b5a32d4",
+"lastmod": "2026-12-24"
 },
 "/faaa/maison-habitat/aqua-clean-tahiti": {
 "first": "2026-10-01",
@@ -5904,20 +6589,50 @@
 "fp": "ff77948936565a8f",
 "lastmod": "2026-11-06"
 },
+"/faaa/sante-medecine/dr-caroline-audouin-orl": {
+"first": "2026-12-24",
+"fp": "2454e86a32319ce3",
+"lastmod": "2026-12-24"
+},
 "/faaa/sante-medecine/dr-philippe-lacorre": {
 "first": "2026-10-01",
 "fp": "b3612f89908aad21",
 "lastmod": "2026-11-06"
+},
+"/faaa/sante-medecine/pharmacie-tautiare": {
+"first": "2026-12-24",
+"fp": "a2f02f248c452e01",
+"lastmod": "2026-12-24"
 },
 "/faaa/sante-medecine/te-u-i-rau": {
 "first": "2026-10-01",
 "fp": "d9cf80445732475b",
 "lastmod": "2026-11-06"
 },
+"/faaa/services-aux-entreprises-b2b/art-cuisine": {
+"first": "2026-12-24",
+"fp": "e51719b724aaa18f",
+"lastmod": "2026-12-24"
+},
+"/faaa/services-aux-entreprises-b2b/institut-de-formation-du-pacifique": {
+"first": "2026-12-24",
+"fp": "cf49e3326bcc120e",
+"lastmod": "2026-12-24"
+},
+"/faaa/services-aux-entreprises-b2b/sport-lab": {
+"first": "2026-12-24",
+"fp": "0b8531be78a18d56",
+"lastmod": "2026-12-24"
+},
 "/faaa/shopping-artisanat/faa-a-materiaux": {
 "first": "2026-10-01",
 "fp": "8d6758c103a60446",
 "lastmod": "2026-11-06"
+},
+"/faaa/shopping-artisanat/jou%c3%a9club-tahiti": {
+"first": "2026-12-24",
+"fp": "62c1d2155a5d4aa0",
+"lastmod": "2026-12-24"
 },
 "/faaa/shopping-artisanat/monoi-tiki-tahiti": {
 "first": "2026-10-01",
@@ -5939,6 +6654,11 @@
 "fp": "165398473bdd79e7",
 "lastmod": "2026-11-06"
 },
+"/faaa/transport-vehicules/air-tetiaroa": {
+"first": "2026-12-24",
+"fp": "218ea09dae7956fc",
+"lastmod": "2026-12-24"
+},
 "/faaa/transport-vehicules/eco-car-tahiti": {
 "first": "2026-10-01",
 "fp": "bc9202adcb954205",
@@ -5959,10 +6679,185 @@
 "fp": "1cd4bd51c77a37a6",
 "lastmod": "2026-11-06"
 },
+"/faaa/transport-vehicules/tahiti-nui-helicopters": {
+"first": "2026-12-24",
+"fp": "e6fd06852c79efaa",
+"lastmod": "2026-12-24"
+},
 "/faaa/transport-vehicules/taxi-wind-tahiti": {
 "first": "2026-10-01",
 "fp": "352c3335fcb3aab5",
 "lastmod": "2026-11-06"
+},
+"/fakarava": {
+"first": "2026-12-24",
+"fp": "923d65d2a76cccbf",
+"lastmod": "2026-12-24"
+},
+"/fakarava/activites-loisirs": {
+"first": "2026-12-24",
+"fp": "7d3ccc802fef213f",
+"lastmod": "2026-12-24"
+},
+"/fakarava/activites-loisirs/autai-excursion": {
+"first": "2026-12-24",
+"fp": "1e84c7a324aface1",
+"lastmod": "2026-12-24"
+},
+"/fakarava/activites-loisirs/fakarava-adventure": {
+"first": "2026-12-24",
+"fp": "dc94c7337ccdf209",
+"lastmod": "2026-12-24"
+},
+"/fakarava/activites-loisirs/fakarava-excursions": {
+"first": "2026-12-24",
+"fp": "1f421d66e37aa374",
+"lastmod": "2026-12-24"
+},
+"/fakarava/activites-loisirs/kaina-plong%c3%a9e": {
+"first": "2026-12-24",
+"fp": "225479dd91f9a573",
+"lastmod": "2026-12-24"
+},
+"/fakarava/activites-loisirs/kariga-2-excursions": {
+"first": "2026-12-24",
+"fp": "ecdd79ab47307d02",
+"lastmod": "2026-12-24"
+},
+"/fakarava/activites-loisirs/o2-fakarava": {
+"first": "2026-12-24",
+"fp": "b770f4b0f344cfcd",
+"lastmod": "2026-12-24"
+},
+"/fakarava/activites-loisirs/rotoava-excursions": {
+"first": "2026-12-24",
+"fp": "8f19dd540c06e439",
+"lastmod": "2026-12-24"
+},
+"/fakarava/activites-loisirs/te-ava-nui": {
+"first": "2026-12-24",
+"fp": "840fffc433240ca1",
+"lastmod": "2026-12-24"
+},
+"/fakarava/activites-loisirs/tetamanu-diving": {
+"first": "2026-12-24",
+"fp": "d8aa6e4bf7cd6a0c",
+"lastmod": "2026-12-24"
+},
+"/fakarava/activites-nautiques": {
+"first": "2026-12-24",
+"fp": "3a1d771355f8967a",
+"lastmod": "2026-12-24"
+},
+"/fakarava/automobile-nautisme": {
+"first": "2026-12-24",
+"fp": "260ddc8b20172c60",
+"lastmod": "2026-12-24"
+},
+"/fakarava/campings-ecolodges": {
+"first": "2026-12-24",
+"fp": "9f69b0f2ee789b80",
+"lastmod": "2026-12-24"
+},
+"/fakarava/hebergement-sejour": {
+"first": "2026-12-24",
+"fp": "a83c33b3effea436",
+"lastmod": "2026-12-24"
+},
+"/fakarava/hebergement-sejour/fafapiti-lodge": {
+"first": "2026-12-24",
+"fp": "60425e7780b028ff",
+"lastmod": "2026-12-24"
+},
+"/fakarava/hebergement-sejour/fare-pu-tea": {
+"first": "2026-12-24",
+"fp": "48a7c8b92c28d65e",
+"lastmod": "2026-12-24"
+},
+"/fakarava/hebergement-sejour/havaiki-lodge": {
+"first": "2026-12-24",
+"fp": "4c0bd01a22d0583e",
+"lastmod": "2026-12-24"
+},
+"/fakarava/hebergement-sejour/kaipolanie-garden": {
+"first": "2026-12-24",
+"fp": "bc5dbd99435f29cf",
+"lastmod": "2026-12-24"
+},
+"/fakarava/hebergement-sejour/kori-kori-lodge": {
+"first": "2026-12-24",
+"fp": "2a2935e076c1f868",
+"lastmod": "2026-12-24"
+},
+"/fakarava/hebergement-sejour/motu-aito-paradise": {
+"first": "2026-12-24",
+"fp": "d64bd8faf0074b42",
+"lastmod": "2026-12-24"
+},
+"/fakarava/hebergement-sejour/pension-chez-mareva": {
+"first": "2026-12-24",
+"fp": "4cdc4bc94e9d8e02",
+"lastmod": "2026-12-24"
+},
+"/fakarava/hebergement-sejour/pension-paparara": {
+"first": "2026-12-24",
+"fp": "bb4b277e605a36df",
+"lastmod": "2026-12-24"
+},
+"/fakarava/hebergement-sejour/pension-vaiama-village": {
+"first": "2026-12-24",
+"fp": "0abdaa2ae879e8b1",
+"lastmod": "2026-12-24"
+},
+"/fakarava/hebergement-sejour/raimiti": {
+"first": "2026-12-24",
+"fp": "b5277a3286e363b0",
+"lastmod": "2026-12-24"
+},
+"/fakarava/hebergement-sejour/relais-marama": {
+"first": "2026-12-24",
+"fp": "90b16bc5c002c992",
+"lastmod": "2026-12-24"
+},
+"/fakarava/hebergement-sejour/takava-lodge": {
+"first": "2026-12-24",
+"fp": "05ca14b3d61037f7",
+"lastmod": "2026-12-24"
+},
+"/fakarava/hebergement-sejour/tekopa-village": {
+"first": "2026-12-24",
+"fp": "b4fbec306bf2142c",
+"lastmod": "2026-12-24"
+},
+"/fakarava/hebergement-sejour/tetamanu-village": {
+"first": "2026-12-24",
+"fp": "bfa39feec8341125",
+"lastmod": "2026-12-24"
+},
+"/fakarava/hebergement-sejour/tokerau-village": {
+"first": "2026-12-24",
+"fp": "0eb10c69e6cfffd4",
+"lastmod": "2026-12-24"
+},
+"/fakarava/hebergement-sejour/veke-veke-village": {
+"first": "2026-12-24",
+"fp": "871748baf7aeee8f",
+"lastmod": "2026-12-24"
+},
+"/fakarava/pensions-de-famille": {
+"first": "2026-12-24",
+"fp": "f0f3bea1dd60e8e4",
+"lastmod": "2026-12-24"
+},
+"/fakarava/transport-vehicules": {
+"first": "2026-12-24",
+"fp": "464dda43d212ba99",
+"lastmod": "2026-12-24"
+},
+"/fakarava/transport-vehicules/fakarava-yacht-services": {
+"first": "2026-12-24",
+"fp": "5e8a8a3083d14bd0",
+"lastmod": "2026-12-24"
 },
 "/formation-professionnelle": {
 "first": "2026-10-01",
@@ -5992,11 +6887,6 @@
 "/france-service-pour-la-polyn%c3%a9sie/services-aux-entreprises-b2b/sgc-maritime": {
 "first": "2026-10-01",
 "fp": "541d749d4683f02a",
-"lastmod": "2026-11-06"
-},
-"/hakahetau": {
-"first": "2026-10-31",
-"fp": "837097c477c2184f",
 "lastmod": "2026-11-06"
 },
 "/hakahetau/artisanat-souvenirs": {
@@ -6059,15 +6949,85 @@
 "fp": "5487f0a3a6d9286f",
 "lastmod": "2026-11-06"
 },
+"/hiva-oa/activites-loisirs": {
+"first": "2026-12-24",
+"fp": "7e28df65399742db",
+"lastmod": "2026-12-24"
+},
+"/hiva-oa/activites-loisirs/marquises-diving": {
+"first": "2026-12-24",
+"fp": "67628ab7dad54993",
+"lastmod": "2026-12-24"
+},
+"/hiva-oa/activites-nautiques": {
+"first": "2026-12-24",
+"fp": "0f4ad886c3a23a2d",
+"lastmod": "2026-12-24"
+},
 "/hiva-oa/artisanat-souvenirs": {
 "first": "2026-10-14",
 "fp": "e157a70388aefcc3",
 "lastmod": "2026-11-06"
 },
+"/hiva-oa/commerces-magasins": {
+"first": "2026-12-24",
+"fp": "37dae6293ef86f41",
+"lastmod": "2026-12-24"
+},
+"/hiva-oa/hebergement-sejour": {
+"first": "2026-12-24",
+"fp": "28f76aa4c06db00a",
+"lastmod": "2026-12-24"
+},
+"/hiva-oa/hebergement-sejour/h%c3%b4tel-hanakee-lodge": {
+"first": "2026-12-24",
+"fp": "1eac6b4d526f6bc9",
+"lastmod": "2026-12-24"
+},
+"/hiva-oa/hebergement-sejour/pension-temetiu-village": {
+"first": "2026-12-24",
+"fp": "908c3fdfdb4962dd",
+"lastmod": "2026-12-24"
+},
+"/hiva-oa/hebergement-sejour/relais-moehau": {
+"first": "2026-12-24",
+"fp": "5df9b498ff68ee6c",
+"lastmod": "2026-12-24"
+},
+"/hiva-oa/hebergement-sejour/tiki-lodge-hiva-oa": {
+"first": "2026-12-24",
+"fp": "e3d2a0fc2b68b4f4",
+"lastmod": "2026-12-24"
+},
+"/hiva-oa/hotels-resorts": {
+"first": "2026-12-24",
+"fp": "3aa275b505118d5b",
+"lastmod": "2026-12-24"
+},
+"/hiva-oa/locations-saisonnieres": {
+"first": "2026-12-24",
+"fp": "c23bfe678be62628",
+"lastmod": "2026-12-24"
+},
+"/hiva-oa/pensions-de-famille": {
+"first": "2026-12-24",
+"fp": "4f1b62202cdb95dd",
+"lastmod": "2026-12-24"
+},
 "/hiva-oa/shopping-artisanat": {
 "first": "2026-10-14",
 "fp": "1a838cf8777f8bd1",
 "lastmod": "2026-11-06"
+},
+"/hiva-oa/shopping-artisanat/edwin-fii-sculpteur": {
+"first": "2026-12-24",
+"fp": "d3765f670d666049",
+"lastmod": "2026-12-24"
+},
+"/hiva-oa/shopping-artisanat/fredo-services": {
+"first": "2026-12-24",
+"fp": "eeff4e610a1ddd12",
+"lastmod": "2026-12-24"
 },
 "/hiva-oa/shopping-artisanat/kimitete-john-et-axel": {
 "first": "2026-10-01",
@@ -6084,45 +7044,190 @@
 "fp": "7e2d32e632701991",
 "lastmod": "2026-11-06"
 },
+"/huahine/activites-loisirs": {
+"first": "2026-12-24",
+"fp": "14001de14156f155",
+"lastmod": "2026-12-24"
+},
+"/huahine/activites-loisirs/a-muri-noa-tours": {
+"first": "2026-12-24",
+"fp": "50f72bfc0e3787c4",
+"lastmod": "2026-12-24"
+},
+"/huahine/activites-loisirs/green-tours-huahine": {
+"first": "2026-12-24",
+"fp": "bdedb15884a46c37",
+"lastmod": "2026-12-24"
+},
+"/huahine/activites-loisirs/huahine-nautique": {
+"first": "2026-12-24",
+"fp": "8fb2d960b48112ee",
+"lastmod": "2026-12-24"
+},
+"/huahine/activites-loisirs/mahana-yoga-dive": {
+"first": "2026-12-24",
+"fp": "83a1d9c34348dd02",
+"lastmod": "2026-12-24"
+},
+"/huahine/activites-nautiques": {
+"first": "2026-12-24",
+"fp": "170bd970045cd0d1",
+"lastmod": "2026-12-24"
+},
+"/huahine/activites-terrestres": {
+"first": "2026-12-24",
+"fp": "b5611b0ea9f1df99",
+"lastmod": "2026-12-24"
+},
 "/huahine/hebergement-sejour": {
 "first": "2026-10-14",
 "fp": "d96fa77d77845019",
 "lastmod": "2026-11-06"
+},
+"/huahine/hebergement-sejour/alaroots-huahine": {
+"first": "2026-12-24",
+"fp": "893ccd5f2a4d2bc0",
+"lastmod": "2026-12-24"
+},
+"/huahine/hebergement-sejour/chez-here-ata": {
+"first": "2026-12-24",
+"fp": "661eba3280b09fd7",
+"lastmod": "2026-12-24"
+},
+"/huahine/hebergement-sejour/fare-ara-location": {
+"first": "2026-12-24",
+"fp": "25a232889086df9b",
+"lastmod": "2026-12-24"
+},
+"/huahine/hebergement-sejour/hauhiti-lodge": {
+"first": "2026-12-24",
+"fp": "fe815164889dc0ef",
+"lastmod": "2026-12-24"
 },
 "/huahine/hebergement-sejour/hotel-le-mahana": {
 "first": "2026-10-01",
 "fp": "57c410fe3a283cd2",
 "lastmod": "2026-11-06"
 },
+"/huahine/hebergement-sejour/huahine-private": {
+"first": "2026-12-24",
+"fp": "f6c8d9e79712e316",
+"lastmod": "2026-12-24"
+},
 "/huahine/hebergement-sejour/maitai-lapita-village-huahine": {
 "first": "2026-10-01",
 "fp": "daeb35fda07327e2",
 "lastmod": "2026-11-06"
+},
+"/huahine/hebergement-sejour/manatini-lodge": {
+"first": "2026-12-24",
+"fp": "7c9f201c83e171f4",
+"lastmod": "2026-12-24"
 },
 "/huahine/hebergement-sejour/moana-lodge": {
 "first": "2026-10-01",
 "fp": "4b5064544c64c683",
 "lastmod": "2026-11-06"
 },
+"/huahine/hebergement-sejour/motel-vanille": {
+"first": "2026-12-24",
+"fp": "434b940e5da275fe",
+"lastmod": "2026-12-24"
+},
+"/huahine/hebergement-sejour/pension-ariitere": {
+"first": "2026-12-24",
+"fp": "7bde363921c0a1b8",
+"lastmod": "2026-12-24"
+},
+"/huahine/hebergement-sejour/pension-chez-guynette": {
+"first": "2026-12-24",
+"fp": "2ed011f7e458231b",
+"lastmod": "2026-12-24"
+},
 "/huahine/hebergement-sejour/pension-fare-maeva": {
 "first": "2026-10-01",
 "fp": "ac2be12bf76ab6ca",
 "lastmod": "2026-11-06"
+},
+"/huahine/hebergement-sejour/pension-te-rai-nui": {
+"first": "2026-12-24",
+"fp": "7fa12a0cbf035bd6",
+"lastmod": "2026-12-24"
 },
 "/huahine/hebergement-sejour/pension-tupuna": {
 "first": "2026-10-01",
 "fp": "2074b42e41304367",
 "lastmod": "2026-11-06"
 },
+"/huahine/hebergement-sejour/rops-location": {
+"first": "2026-12-24",
+"fp": "2b7e169b9eff119e",
+"lastmod": "2026-12-24"
+},
+"/huahine/hebergement-sejour/tehoro-location": {
+"first": "2026-12-24",
+"fp": "7b66d36a95790a32",
+"lastmod": "2026-12-24"
+},
+"/huahine/hebergement-sejour/villas-bougainville": {
+"first": "2026-12-24",
+"fp": "41b62a13b9dd3f5b",
+"lastmod": "2026-12-24"
+},
+"/huahine/hebergement-sejour/villas-huahine-vacances": {
+"first": "2026-12-24",
+"fp": "2150c80d72643a12",
+"lastmod": "2026-12-24"
+},
 "/huahine/hotels-resorts": {
 "first": "2026-10-14",
 "fp": "6bd0840c83dda747",
 "lastmod": "2026-11-06"
 },
+"/huahine/location-de-vehicules": {
+"first": "2026-12-24",
+"fp": "e2fe8eb674196cbd",
+"lastmod": "2026-12-24"
+},
+"/huahine/locations-saisonnieres": {
+"first": "2026-12-24",
+"fp": "f6d870d1d2ec5b99",
+"lastmod": "2026-12-24"
+},
+"/huahine/magasins-alimentaires": {
+"first": "2026-12-24",
+"fp": "328b764fb31f3545",
+"lastmod": "2026-12-24"
+},
 "/huahine/pensions-de-famille": {
 "first": "2026-10-14",
 "fp": "8845f0cea474eb2e",
 "lastmod": "2026-11-06"
+},
+"/huahine/restauration-alimentation": {
+"first": "2026-12-24",
+"fp": "025974c6e521c360",
+"lastmod": "2026-12-24"
+},
+"/huahine/restauration-alimentation/vairupe-vanille": {
+"first": "2026-12-24",
+"fp": "5dea19c81205596b",
+"lastmod": "2026-12-24"
+},
+"/huahine/transport-vehicules": {
+"first": "2026-12-24",
+"fp": "f964376db2d256fa",
+"lastmod": "2026-12-24"
+},
+"/huahine/transport-vehicules/d-lemaire-rent-car": {
+"first": "2026-12-24",
+"fp": "ea296221c2c9fa71",
+"lastmod": "2026-12-24"
+},
+"/huahine/transport-vehicules/e-bike-huahine": {
+"first": "2026-12-24",
+"fp": "5096217c63ddf38e",
+"lastmod": "2026-12-24"
 },
 "/huissiers-de-justice": {
 "first": "2026-10-01",
@@ -6138,6 +7243,11 @@
 "first": "2026-10-01",
 "fp": "7f9c07616396fbc5",
 "lastmod": "2026-12-17"
+},
+"/immobilier-offres/a-vendre-f3-sur-punaauia-c%c3%b4t%c3%a9-mer": {
+"first": "2026-12-24",
+"fp": "f6a0e59a69c00b55",
+"lastmod": "2026-12-24"
 },
 "/immobilier-offres/appartement-f1-%c3%a0-proximit%c3%a9-de-cardella-et-du-lyc%c3%a9e-lamenais": {
 "first": "2026-11-06",
@@ -6289,19 +7399,54 @@
 "fp": "bda3a8a787500d8d",
 "lastmod": "2026-11-06"
 },
+"/m%c4%81hina/activites-loisirs": {
+"first": "2026-12-24",
+"fp": "4d991beb93d99c89",
+"lastmod": "2026-12-24"
+},
+"/m%c4%81hina/activites-nautiques": {
+"first": "2026-12-24",
+"fp": "e2feea683ccff68e",
+"lastmod": "2026-12-24"
+},
+"/m%c4%81hina/commerces-magasins": {
+"first": "2026-12-24",
+"fp": "04df6021208ebb6c",
+"lastmod": "2026-12-24"
+},
+"/m%c4%81hina/creation-de-sites-web": {
+"first": "2026-12-24",
+"fp": "ce9ade84740c6c88",
+"lastmod": "2026-12-24"
+},
 "/m%c4%81hina/evenements": {
 "first": "2026-10-14",
 "fp": "49254eef5726fc8d",
 "lastmod": "2026-11-06"
 },
+"/m%c4%81hina/magasins-alimentaires": {
+"first": "2026-12-24",
+"fp": "58f61e6282bc9a4c",
+"lastmod": "2026-12-24"
+},
+"/m%c4%81hina/roulottes-snacks": {
+"first": "2026-12-24",
+"fp": "fa00bbb7ec2828fa",
+"lastmod": "2026-12-24"
+},
+"/m%c4%81hina/services-aux-entreprises-b2b": {
+"first": "2026-12-24",
+"fp": "1940e88f89f03db2",
+"lastmod": "2026-12-24"
+},
+"/m%c4%81hina/shopping-artisanat": {
+"first": "2026-12-24",
+"fp": "403e59042e558bbe",
+"lastmod": "2026-12-24"
+},
 "/magasins-alimentaires": {
 "first": "2026-10-01",
 "fp": "eabe387f468cdc3e",
-"lastmod": "2026-11-06"
-},
-"/maharepa": {
-"first": "2026-10-31",
-"fp": "0272b21bb5b54be2",
 "lastmod": "2026-11-06"
 },
 "/maharepa/activites-loisirs": {
@@ -6309,19 +7454,9 @@
 "fp": "35963bc118a54fa5",
 "lastmod": "2026-11-06"
 },
-"/maharepa/activites-nautiques": {
-"first": "2026-10-14",
-"fp": "fcc84aa931cb065d",
-"lastmod": "2026-11-06"
-},
 "/maharepa/perles-bijoux": {
 "first": "2026-10-14",
 "fp": "94dda7c41488baa3",
-"lastmod": "2026-11-06"
-},
-"/maharepa/shopping-artisanat": {
-"first": "2026-10-14",
-"fp": "68739a2b7eee0cfe",
 "lastmod": "2026-11-06"
 },
 "/maharepa/shopping-artisanat/have-a-nice-pearl": {
@@ -6331,13 +7466,23 @@
 },
 "/maharepa/shopping-artisanat/pearl-romance": {
 "first": "2026-10-01",
-"fp": "28590f3822175263",
-"lastmod": "2026-11-06"
+"fp": "215b3b96373fbb48",
+"lastmod": "2026-12-24"
 },
 "/mahina": {
 "first": "2026-10-31",
 "fp": "fb279a38f60af2a4",
 "lastmod": "2026-11-06"
+},
+"/mahina/activites-loisirs/are-surf-school": {
+"first": "2026-12-24",
+"fp": "c4a1518d69ad8d38",
+"lastmod": "2026-12-24"
+},
+"/mahina/activites-loisirs/tahiti-surf-rent": {
+"first": "2026-12-24",
+"fp": "1a68400bb53e6f89",
+"lastmod": "2026-12-24"
 },
 "/mahina/education-formation/coll%c3%a8ge-de-mahina": {
 "first": "2026-10-01",
@@ -6364,10 +7509,100 @@
 "fp": "fe368483efbdc0cc",
 "lastmod": "2026-11-06"
 },
+"/mahina/restauration-alimentation/charcuterie-du-pacifique": {
+"first": "2026-12-24",
+"fp": "8545f968469907d9",
+"lastmod": "2026-12-24"
+},
+"/mahina/restauration-alimentation/roulotte-sodi": {
+"first": "2026-12-24",
+"fp": "d3f5c7405122acfb",
+"lastmod": "2026-12-24"
+},
+"/mahina/restauration-alimentation/sipac": {
+"first": "2026-12-24",
+"fp": "cb0838c5212fbfdb",
+"lastmod": "2026-12-24"
+},
+"/mahina/services-aux-entreprises-b2b/tahiti-websites": {
+"first": "2026-12-24",
+"fp": "551fa10d160fc671",
+"lastmod": "2026-12-24"
+},
+"/mahina/shopping-artisanat/aotek-informatique": {
+"first": "2026-12-24",
+"fp": "a3b0485e974a416e",
+"lastmod": "2026-12-24"
+},
 "/maison-habitat": {
 "first": "2026-10-01",
 "fp": "c42311fa69ad54e0",
 "lastmod": "2026-11-06"
+},
+"/makatea": {
+"first": "2026-12-24",
+"fp": "22a778260a22ab55",
+"lastmod": "2026-12-24"
+},
+"/makatea/hebergement-sejour": {
+"first": "2026-12-24",
+"fp": "093334e730cb8b4c",
+"lastmod": "2026-12-24"
+},
+"/makatea/hebergement-sejour/pension-makatea": {
+"first": "2026-12-24",
+"fp": "304d08f9d6071d2a",
+"lastmod": "2026-12-24"
+},
+"/makatea/pensions-de-famille": {
+"first": "2026-12-24",
+"fp": "d275c7b5a21864e8",
+"lastmod": "2026-12-24"
+},
+"/mangareva": {
+"first": "2026-12-24",
+"fp": "45f534e305e3cf41",
+"lastmod": "2026-12-24"
+},
+"/mangareva/hebergement-sejour": {
+"first": "2026-12-24",
+"fp": "be2403a4cbe01027",
+"lastmod": "2026-12-24"
+},
+"/mangareva/hebergement-sejour/pension-maroi": {
+"first": "2026-12-24",
+"fp": "a0da5513793177b8",
+"lastmod": "2026-12-24"
+},
+"/mangareva/pensions-de-famille": {
+"first": "2026-12-24",
+"fp": "a6a7af8f0a082cde",
+"lastmod": "2026-12-24"
+},
+"/manihi": {
+"first": "2026-12-24",
+"fp": "7946af4488cabf7f",
+"lastmod": "2026-12-24"
+},
+"/manihi/hebergement-sejour": {
+"first": "2026-12-24",
+"fp": "f63d0a2668777f96",
+"lastmod": "2026-12-24"
+},
+"/manihi/hebergement-sejour/manihi-miki-lodge": {
+"first": "2026-12-24",
+"fp": "86b25c11b777a93a",
+"lastmod": "2026-12-24"
+},
+"/manihi/hebergement-sejour/pension-poerani-nui": {
+"first": "2026-12-24",
+"fp": "b68eeee5735b80bc",
+"lastmod": "2026-12-24"
+},
+"/manihi/pensions-de-famille": {
+"first": "2026-12-24",
+"fp": "d4c18a24e25e9a5d",
+"lastmod": "2026-12-24"
 },
 "/marketing-digital": {
 "first": "2026-10-01",
@@ -6379,10 +7614,135 @@
 "fp": "db25b6a564671c0e",
 "lastmod": "2026-11-06"
 },
+"/mataiva": {
+"first": "2026-12-24",
+"fp": "1fd7f96bf83f8751",
+"lastmod": "2026-12-24"
+},
+"/mataiva/hebergement-sejour": {
+"first": "2026-12-24",
+"fp": "147e189f1f68c7aa",
+"lastmod": "2026-12-24"
+},
+"/mataiva/hebergement-sejour/pension-mataiva-village": {
+"first": "2026-12-24",
+"fp": "210ef5dde2520040",
+"lastmod": "2026-12-24"
+},
+"/mataiva/pensions-de-famille": {
+"first": "2026-12-24",
+"fp": "55799cf78a00349d",
+"lastmod": "2026-12-24"
+},
 "/materiel-de-restauration": {
 "first": "2026-10-01",
 "fp": "45c2dcfa2c04a36f",
 "lastmod": "2026-11-06"
+},
+"/maupiti": {
+"first": "2026-12-24",
+"fp": "0be2b16546638489",
+"lastmod": "2026-12-24"
+},
+"/maupiti/activites-loisirs": {
+"first": "2026-12-24",
+"fp": "407ec31e3f77f68e",
+"lastmod": "2026-12-24"
+},
+"/maupiti/activites-loisirs/maupiti-diving": {
+"first": "2026-12-24",
+"fp": "6c1bfb070f431dec",
+"lastmod": "2026-12-24"
+},
+"/maupiti/activites-nautiques": {
+"first": "2026-12-24",
+"fp": "5b6b83cd65271288",
+"lastmod": "2026-12-24"
+},
+"/maupiti/campings-ecolodges": {
+"first": "2026-12-24",
+"fp": "9d43e8881436c663",
+"lastmod": "2026-12-24"
+},
+"/maupiti/hebergement-sejour": {
+"first": "2026-12-24",
+"fp": "3c4dcc917bb2e20d",
+"lastmod": "2026-12-24"
+},
+"/maupiti/hebergement-sejour/blue-lagoon-bungalows": {
+"first": "2026-12-24",
+"fp": "7461ed80570b372e",
+"lastmod": "2026-12-24"
+},
+"/maupiti/hebergement-sejour/fare-maupiti-belv%c3%a9d%c3%a8re": {
+"first": "2026-12-24",
+"fp": "e621182c30ce490e",
+"lastmod": "2026-12-24"
+},
+"/maupiti/hebergement-sejour/le-kuriri": {
+"first": "2026-12-24",
+"fp": "44fdd67583dd4c2c",
+"lastmod": "2026-12-24"
+},
+"/maupiti/hebergement-sejour/maupiti-house-tefarearii": {
+"first": "2026-12-24",
+"fp": "38ff40f3011acbc5",
+"lastmod": "2026-12-24"
+},
+"/maupiti/hebergement-sejour/maupiti-r%c3%a9sidence": {
+"first": "2026-12-24",
+"fp": "90579dbf83922b19",
+"lastmod": "2026-12-24"
+},
+"/maupiti/hebergement-sejour/moearii-lodge": {
+"first": "2026-12-24",
+"fp": "29e57519652fa9c2",
+"lastmod": "2026-12-24"
+},
+"/maupiti/hebergement-sejour/pension-espace-beach": {
+"first": "2026-12-24",
+"fp": "96c91e3c9e0a7161",
+"lastmod": "2026-12-24"
+},
+"/maupiti/hebergement-sejour/pension-maupiti-holiday": {
+"first": "2026-12-24",
+"fp": "00a2c7b258655e8f",
+"lastmod": "2026-12-24"
+},
+"/maupiti/hebergement-sejour/pension-maupiti-island": {
+"first": "2026-12-24",
+"fp": "2e8169ea2e7928b7",
+"lastmod": "2026-12-24"
+},
+"/maupiti/hebergement-sejour/pension-tautiare-village": {
+"first": "2026-12-24",
+"fp": "4feca2cc94c16835",
+"lastmod": "2026-12-24"
+},
+"/maupiti/hebergement-sejour/pension-tereia": {
+"first": "2026-12-24",
+"fp": "af50e0b5d4bc8152",
+"lastmod": "2026-12-24"
+},
+"/maupiti/hebergement-sejour/sammy-maupiti-pension": {
+"first": "2026-12-24",
+"fp": "2eef1fda432b2895",
+"lastmod": "2026-12-24"
+},
+"/maupiti/hebergement-sejour/taria-camping": {
+"first": "2026-12-24",
+"fp": "6460f75edcb3b508",
+"lastmod": "2026-12-24"
+},
+"/maupiti/hebergement-sejour/tiapaa-village": {
+"first": "2026-12-24",
+"fp": "508db5d56af9bf1f",
+"lastmod": "2026-12-24"
+},
+"/maupiti/pensions-de-famille": {
+"first": "2026-12-24",
+"fp": "2555758136a3ed86",
+"lastmod": "2026-12-24"
 },
 "/medecines-alternatives": {
 "first": "2026-10-01",
@@ -6514,10 +7874,50 @@
 "fp": "35fe702ca4f92029",
 "lastmod": "2026-11-06"
 },
+"/moorea/activites-loisirs/aimeho-private-escapes": {
+"first": "2026-12-24",
+"fp": "3bb7d6a7ad071f8b",
+"lastmod": "2026-12-24"
+},
+"/moorea/activites-loisirs/akivai-moorea": {
+"first": "2026-12-24",
+"fp": "a387bde1f23276b1",
+"lastmod": "2026-12-24"
+},
+"/moorea/activites-loisirs/captain-taina": {
+"first": "2026-12-24",
+"fp": "66ca01a139a28f0d",
+"lastmod": "2026-12-24"
+},
+"/moorea/activites-loisirs/corallina-tours": {
+"first": "2026-12-24",
+"fp": "916027d6f5f79a63",
+"lastmod": "2026-12-24"
+},
+"/moorea/activites-loisirs/enjoy-boat-tours-moorea": {
+"first": "2026-12-24",
+"fp": "2b8f86213586f772",
+"lastmod": "2026-12-24"
+},
 "/moorea/activites-loisirs/franckyfranck-moorea-tours": {
 "first": "2026-10-01",
 "fp": "0a4299ed7b92878a",
 "lastmod": "2026-11-06"
+},
+"/moorea/activites-loisirs/koa-boat-tour": {
+"first": "2026-12-24",
+"fp": "9d3ba823b217a99f",
+"lastmod": "2026-12-24"
+},
+"/moorea/activites-loisirs/lakana-fly-moorea": {
+"first": "2026-12-24",
+"fp": "e8f1732a3c3e4542",
+"lastmod": "2026-12-24"
+},
+"/moorea/activites-loisirs/manahere-adventure": {
+"first": "2026-12-24",
+"fp": "e3fbaf54eff5f305",
+"lastmod": "2026-12-24"
 },
 "/moorea/activites-loisirs/moorea-activities-center": {
 "first": "2026-10-01",
@@ -6529,6 +7929,31 @@
 "fp": "0b55999f10753e10",
 "lastmod": "2026-11-06"
 },
+"/moorea/activites-loisirs/moorea-blue-paddle": {
+"first": "2026-12-24",
+"fp": "3dd42d9e5f5a4d57",
+"lastmod": "2026-12-24"
+},
+"/moorea/activites-loisirs/moorea-dark-waters": {
+"first": "2026-12-24",
+"fp": "3d9edf6157393d78",
+"lastmod": "2026-12-24"
+},
+"/moorea/activites-loisirs/moorea-deep-blue": {
+"first": "2026-12-24",
+"fp": "95674a1a36db833e",
+"lastmod": "2026-12-24"
+},
+"/moorea/activites-loisirs/moorea-eco-adventure": {
+"first": "2026-12-24",
+"fp": "e80cc9f3f83c8d15",
+"lastmod": "2026-12-24"
+},
+"/moorea/activites-loisirs/moorea-expedition": {
+"first": "2026-12-24",
+"fp": "208798ff270c8ac7",
+"lastmod": "2026-12-24"
+},
 "/moorea/activites-loisirs/moorea-fun-dive": {
 "first": "2026-10-01",
 "fp": "83fe2dc6a1b28733",
@@ -6539,20 +7964,100 @@
 "fp": "6289214b558dbf86",
 "lastmod": "2026-11-06"
 },
+"/moorea/activites-loisirs/moorea-island-tours": {
+"first": "2026-12-24",
+"fp": "d513570439022e1a",
+"lastmod": "2026-12-24"
+},
+"/moorea/activites-loisirs/moorea-lagoon-cruise": {
+"first": "2026-12-24",
+"fp": "553dbe4b1c81e29e",
+"lastmod": "2026-12-24"
+},
+"/moorea/activites-loisirs/moorea-locaboat": {
+"first": "2026-12-24",
+"fp": "70593cfb9bc9036e",
+"lastmod": "2026-12-24"
+},
+"/moorea/activites-loisirs/moorea-mahana-tours": {
+"first": "2026-12-24",
+"fp": "add3c40d3ff20c5f",
+"lastmod": "2026-12-24"
+},
+"/moorea/activites-loisirs/moorea-ocean-tour": {
+"first": "2026-12-24",
+"fp": "d153ed73056e92b8",
+"lastmod": "2026-12-24"
+},
 "/moorea/activites-loisirs/moorea-safari-tours": {
 "first": "2026-10-01",
 "fp": "715b0b8f76ec797b",
 "lastmod": "2026-11-06"
+},
+"/moorea/activites-loisirs/moorea-vip-tours": {
+"first": "2026-12-24",
+"fp": "5f6f40d3692e30d2",
+"lastmod": "2026-12-24"
+},
+"/moorea/activites-loisirs/nemoz-diving": {
+"first": "2026-12-24",
+"fp": "f57542e60bbd28cb",
+"lastmod": "2026-12-24"
+},
+"/moorea/activites-loisirs/ninamu-oceanic-tour": {
+"first": "2026-12-24",
+"fp": "1e762895654f164c",
+"lastmod": "2026-12-24"
+},
+"/moorea/activites-loisirs/pacifik-attitude": {
+"first": "2026-12-24",
+"fp": "7a6d647ce7ed24ac",
+"lastmod": "2026-12-24"
 },
 "/moorea/activites-loisirs/ranch-opunohu-valley": {
 "first": "2026-10-01",
 "fp": "2b6bc6c36d0239b0",
 "lastmod": "2026-11-06"
 },
+"/moorea/activites-loisirs/safari-mario": {
+"first": "2026-12-24",
+"fp": "d13150efc4b70801",
+"lastmod": "2026-12-24"
+},
+"/moorea/activites-loisirs/safari-tropical-tours": {
+"first": "2026-12-24",
+"fp": "c5e25b1b9fe38025",
+"lastmod": "2026-12-24"
+},
+"/moorea/activites-loisirs/scubapiti-moorea": {
+"first": "2026-12-24",
+"fp": "12aaf7cd501525b6",
+"lastmod": "2026-12-24"
+},
+"/moorea/activites-loisirs/te-fare-natura": {
+"first": "2026-12-24",
+"fp": "a3a8714cf4129e31",
+"lastmod": "2026-12-24"
+},
+"/moorea/activites-loisirs/tiki-parc-moorea": {
+"first": "2026-12-24",
+"fp": "219cc5eb96f75761",
+"lastmod": "2026-12-24"
+},
+"/moorea/activites-loisirs/tiki-village": {
+"first": "2026-12-24",
+"fp": "567010eb1f240aab",
+"lastmod": "2026-12-24"
+},
 "/moorea/activites-loisirs/tip-nautic": {
 "first": "2026-10-01",
 "fp": "322996ef9704caf7",
 "lastmod": "2026-11-06"
+},
+"/moorea/activites-loisirs/top-jet-moorea": {
+"first": "2026-12-24",
+"fp": "3681ff1107ce8c8f",
+"lastmod": "2026-12-24"
 },
 "/moorea/activites-nautiques": {
 "first": "2026-10-14",
@@ -6564,10 +8069,25 @@
 "fp": "82100d7e7a03d5c9",
 "lastmod": "2026-11-06"
 },
+"/moorea/ameublement-decoration": {
+"first": "2026-12-24",
+"fp": "7164337a13da4171",
+"lastmod": "2026-12-24"
+},
 "/moorea/associations-ong": {
 "first": "2026-10-14",
 "fp": "dddcd737ef7221fb",
 "lastmod": "2026-11-06"
+},
+"/moorea/assurances": {
+"first": "2026-12-24",
+"fp": "8adde97574938115",
+"lastmod": "2026-12-24"
+},
+"/moorea/auberges-de-jeunesse": {
+"first": "2026-12-24",
+"fp": "b38bc9d252c16a2b",
+"lastmod": "2026-12-24"
 },
 "/moorea/bars-vie-nocturne": {
 "first": "2026-10-14",
@@ -6594,10 +8114,30 @@
 "fp": "9302b8610edf575b",
 "lastmod": "2026-11-06"
 },
+"/moorea/beaute-bien-etre/one-soul-spa": {
+"first": "2026-12-24",
+"fp": "21b43acec773ea53",
+"lastmod": "2026-12-24"
+},
+"/moorea/campings-ecolodges": {
+"first": "2026-12-24",
+"fp": "3413479026b75055",
+"lastmod": "2026-12-24"
+},
 "/moorea/construction-renovation": {
 "first": "2026-10-14",
 "fp": "08c722dde6120e45",
 "lastmod": "2026-11-06"
+},
+"/moorea/creation-de-sites-web": {
+"first": "2026-12-24",
+"fp": "e2853f0bf00cfeeb",
+"lastmod": "2026-12-24"
+},
+"/moorea/culture-decouverte": {
+"first": "2026-12-24",
+"fp": "501aee4b8f53af86",
+"lastmod": "2026-12-24"
 },
 "/moorea/education-formation": {
 "first": "2026-10-14",
@@ -6624,6 +8164,46 @@
 "fp": "f63f7457f79e7601",
 "lastmod": "2026-11-06"
 },
+"/moorea/hebergement-sejour/anapa-beach": {
+"first": "2026-12-24",
+"fp": "aad893a0f5379bca",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/anapa-lodge": {
+"first": "2026-12-24",
+"fp": "0bc21ecd8dec9488",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/beach-resort-linareva": {
+"first": "2026-12-24",
+"fp": "6eb821b4cd47ccaa",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/camping-nelson": {
+"first": "2026-12-24",
+"fp": "aac6ba8489e89d92",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/chez-teataura": {
+"first": "2026-12-24",
+"fp": "93b0c2c6c9224618",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/cocobulle-spa": {
+"first": "2026-12-24",
+"fp": "89fbb5d3b02d26c9",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/enjoy-villas-moorea": {
+"first": "2026-12-24",
+"fp": "5e0e0f9135647f83",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/fare-anuanua": {
+"first": "2026-12-24",
+"fp": "620d8a1c314bcd0a",
+"lastmod": "2026-12-24"
+},
 "/moorea/hebergement-sejour/fare-arana-moorea-guesthouse": {
 "first": "2026-10-01",
 "fp": "98fa502e55144a3a",
@@ -6634,10 +8214,95 @@
 "fp": "5982856ec8749650",
 "lastmod": "2026-11-06"
 },
+"/moorea/hebergement-sejour/fare-club-moorea": {
+"first": "2026-12-24",
+"fp": "9f759a33c7892e7e",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/fare-edith": {
+"first": "2026-12-24",
+"fp": "6aea95f5960b2da1",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/fare-entre-terre-et-mer": {
+"first": "2026-12-24",
+"fp": "9c83962a39cebd36",
+"lastmod": "2026-12-24"
+},
 "/moorea/hebergement-sejour/fare-maheata": {
 "first": "2026-10-01",
 "fp": "b5ec7b78acb013cf",
 "lastmod": "2026-11-06"
+},
+"/moorea/hebergement-sejour/fare-manta": {
+"first": "2026-12-24",
+"fp": "ed85b00ea7b199fe",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/fare-manuia": {
+"first": "2026-12-24",
+"fp": "3feb747d45817120",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/fare-mimi": {
+"first": "2026-12-24",
+"fp": "3ad75b4fb3ef96e9",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/fare-oaoa-haapiti": {
+"first": "2026-12-24",
+"fp": "4336accba89673c8",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/fare-om": {
+"first": "2026-12-24",
+"fp": "ed6726a776948d53",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/fare-tiaia-beach": {
+"first": "2026-12-24",
+"fp": "c2632d2aadb09292",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/fare-vaihere": {
+"first": "2026-12-24",
+"fp": "d54cd023d3db70bc",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/green-lodge-moorea": {
+"first": "2026-12-24",
+"fp": "98cdde07239c301b",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/green-villa-moorea": {
+"first": "2026-12-24",
+"fp": "e2afb0e59870fc05",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/h%c3%b4tel-cooks-bay": {
+"first": "2026-12-24",
+"fp": "349e41e543e1c571",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/h%c3%b4tel-hibiscus": {
+"first": "2026-12-24",
+"fp": "895db2e995bef444",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/h%c3%b4tel-kaveka": {
+"first": "2026-12-24",
+"fp": "a69ff3439a755d7d",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/h%c3%b4tel-les-tipaniers": {
+"first": "2026-12-24",
+"fp": "e8e1f292e989daf9",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/heinani-lodge": {
+"first": "2026-12-24",
+"fp": "44767b915b8325f6",
+"lastmod": "2026-12-24"
 },
 "/moorea/hebergement-sejour/hilton-moorea-lagoon-resort-and-spa": {
 "first": "2026-10-01",
@@ -6649,25 +8314,130 @@
 "fp": "f3151065966cfafe",
 "lastmod": "2026-11-06"
 },
+"/moorea/hebergement-sejour/little-moorea": {
+"first": "2026-12-24",
+"fp": "bbdd8ef816f6e9d6",
+"lastmod": "2026-12-24"
+},
 "/moorea/hebergement-sejour/manava-beach-resort-spa-moorea": {
 "first": "2026-10-01",
 "fp": "88efea9022bfbf23",
 "lastmod": "2026-11-06"
+},
+"/moorea/hebergement-sejour/marks-place-moorea": {
+"first": "2026-12-24",
+"fp": "0a223a1cc1bb584b",
+"lastmod": "2026-12-24"
 },
 "/moorea/hebergement-sejour/moorea-beach-lodge": {
 "first": "2026-10-01",
 "fp": "ac397edf077edde8",
 "lastmod": "2026-11-06"
 },
+"/moorea/hebergement-sejour/moorea-cooks-bay-rental": {
+"first": "2026-12-24",
+"fp": "ed6092dacf2b77dc",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/moorea-golf-lodge": {
+"first": "2026-12-24",
+"fp": "f1c6d62536eb44ae",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/moorea-guest-house": {
+"first": "2026-12-24",
+"fp": "55017ba0d607a183",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/moorea-island-beach-hotel": {
+"first": "2026-12-24",
+"fp": "8128e767d413e3fe",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/moorea-maori-lodge": {
+"first": "2026-12-24",
+"fp": "9182c04c8c61af58",
+"lastmod": "2026-12-24"
+},
 "/moorea/hebergement-sejour/moorea-reef-bungalows": {
 "first": "2026-10-01",
 "fp": "20b5b5ee9c84a9fe",
 "lastmod": "2026-11-06"
 },
+"/moorea/hebergement-sejour/moorea-sunset-beach": {
+"first": "2026-12-24",
+"fp": "847c33556e84130d",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/moorea-tropical-garden": {
+"first": "2026-12-24",
+"fp": "7c68539e77158adf",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/niu-beach-hotel-moorea": {
+"first": "2026-12-24",
+"fp": "43a29dcba992bc56",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/notre-maison-de-la-baie-de-cook": {
+"first": "2026-12-24",
+"fp": "37719fd975c6705a",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/painapaopao-backpacker": {
+"first": "2026-12-24",
+"fp": "82662b80d9f6ea35",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/r%c3%a9sidence-vainau": {
+"first": "2026-12-24",
+"fp": "425e598a2f1ae162",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/robinsons-cove-villas": {
+"first": "2026-12-24",
+"fp": "a3e81e30e9f334d9",
+"lastmod": "2026-12-24"
+},
 "/moorea/hebergement-sejour/sofitel-kia-ora-moorea-beach-resort": {
 "first": "2026-10-01",
 "fp": "5483e0fd18c9a0e8",
 "lastmod": "2026-11-06"
+},
+"/moorea/hebergement-sejour/tahatai-lodge": {
+"first": "2026-12-24",
+"fp": "8f2097b7f69f6483",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/taianapa-concept-house": {
+"first": "2026-12-24",
+"fp": "36fdce7a740947bf",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/tapu-lodge": {
+"first": "2026-12-24",
+"fp": "21367f1fff6be10a",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/tiki-beach-moorea": {
+"first": "2026-12-24",
+"fp": "8c9d281752446514",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/villa-ma%c3%afna": {
+"first": "2026-12-24",
+"fp": "5d374bce9c7ad544",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/villa-sunrise-moorea": {
+"first": "2026-12-24",
+"fp": "3a334bf89fcf082f",
+"lastmod": "2026-12-24"
+},
+"/moorea/hebergement-sejour/village-temanoha": {
+"first": "2026-12-24",
+"fp": "1ed385cd33f2386d",
+"lastmod": "2026-12-24"
 },
 "/moorea/hotels-resorts": {
 "first": "2026-10-14",
@@ -6679,6 +8449,11 @@
 "fp": "b1fde6cd08f1bb56",
 "lastmod": "2026-11-06"
 },
+"/moorea/locations-saisonnieres": {
+"first": "2026-12-24",
+"fp": "16cfeb84f7cbc9f5",
+"lastmod": "2026-12-24"
+},
 "/moorea/magasins-alimentaires": {
 "first": "2026-10-14",
 "fp": "1b8a1d8947700345",
@@ -6689,10 +8464,20 @@
 "fp": "451aac2b815a6bdd",
 "lastmod": "2026-11-06"
 },
+"/moorea/maison-habitat/c%c3%b4t%c3%a9-maison-d%c3%a9coration": {
+"first": "2026-12-24",
+"fp": "94457d8390c12ec5",
+"lastmod": "2026-12-24"
+},
 "/moorea/maison-habitat/m-t-e-moorea-travaux-ext%c3%a9rieurs": {
 "first": "2026-10-01",
 "fp": "e8b81b578d3ee437",
 "lastmod": "2026-11-06"
+},
+"/moorea/maison-habitat/polymat": {
+"first": "2026-12-24",
+"fp": "b32f6be4fd02c19f",
+"lastmod": "2026-12-24"
 },
 "/moorea/maison-habitat/tic-tac-plomberie": {
 "first": "2026-10-01",
@@ -6703,6 +8488,11 @@
 "first": "2026-10-14",
 "fp": "e4b9f24770eeaf37",
 "lastmod": "2026-11-06"
+},
+"/moorea/medecins-specialistes": {
+"first": "2026-12-24",
+"fp": "5450ea7cf5ac3072",
+"lastmod": "2026-12-24"
 },
 "/moorea/mode-accessoires": {
 "first": "2026-10-14",
@@ -6744,6 +8534,31 @@
 "fp": "5ad72b8c0dae4301",
 "lastmod": "2026-11-06"
 },
+"/moorea/restauration-alimentation/casa-pizza-moorea": {
+"first": "2026-12-24",
+"fp": "6057af134f9013fe",
+"lastmod": "2026-12-24"
+},
+"/moorea/restauration-alimentation/fare-la-canadienne": {
+"first": "2026-12-24",
+"fp": "8b49abf6a6aaf730",
+"lastmod": "2026-12-24"
+},
+"/moorea/restauration-alimentation/o2-coco": {
+"first": "2026-12-24",
+"fp": "51517d88a97cd5be",
+"lastmod": "2026-12-24"
+},
+"/moorea/restauration-alimentation/restaurant-le-sunset": {
+"first": "2026-12-24",
+"fp": "e7cd2bb003f05464",
+"lastmod": "2026-12-24"
+},
+"/moorea/restauration-alimentation/rotui": {
+"first": "2026-12-24",
+"fp": "945b14eaf228dc9e",
+"lastmod": "2026-12-24"
+},
 "/moorea/roulottes-snacks": {
 "first": "2026-10-14",
 "fp": "9cd3ef8ab8041ba5",
@@ -6754,10 +8569,30 @@
 "fp": "935e43d384a72726",
 "lastmod": "2026-11-06"
 },
+"/moorea/sante-medecine/ost%c3%a9opathe-moorea": {
+"first": "2026-12-24",
+"fp": "7743f54db53d160d",
+"lastmod": "2026-12-24"
+},
 "/moorea/sante-medecine/valvet": {
 "first": "2026-10-01",
 "fp": "dae2a730bd492716",
 "lastmod": "2026-11-06"
+},
+"/moorea/services-aux-entreprises-b2b": {
+"first": "2026-12-24",
+"fp": "cd44f57cd5db2e85",
+"lastmod": "2026-12-24"
+},
+"/moorea/services-aux-entreprises-b2b/axa-moorea": {
+"first": "2026-12-24",
+"fp": "b5bc0dccbad37edc",
+"lastmod": "2026-12-24"
+},
+"/moorea/services-aux-entreprises-b2b/muaroa-production": {
+"first": "2026-12-24",
+"fp": "5677d90f1e77fa43",
+"lastmod": "2026-12-24"
 },
 "/moorea/services-pour-la-maison": {
 "first": "2026-10-14",
@@ -6779,10 +8614,40 @@
 "fp": "ad015a2bbfe1f163",
 "lastmod": "2026-11-06"
 },
+"/moorea/shopping-artisanat/made-in-paradise": {
+"first": "2026-12-24",
+"fp": "d615ad041d6b7db0",
+"lastmod": "2026-12-24"
+},
+"/moorea/shopping-artisanat/moana-pearls": {
+"first": "2026-12-24",
+"fp": "3ee8a35966ac9df4",
+"lastmod": "2026-12-24"
+},
 "/moorea/shopping-artisanat/moorea-sports": {
 "first": "2026-10-01",
 "fp": "1cc15fc1d3f04475",
 "lastmod": "2026-11-06"
+},
+"/moorea/shopping-artisanat/p-originals-pearls": {
+"first": "2026-12-24",
+"fp": "88141d108b47d804",
+"lastmod": "2026-12-24"
+},
+"/moorea/shopping-artisanat/pearlescence-tahiti": {
+"first": "2026-12-24",
+"fp": "17121bd84d0d390f",
+"lastmod": "2026-12-24"
+},
+"/moorea/shopping-artisanat/pearls-more": {
+"first": "2026-12-24",
+"fp": "3864ccb29726cfde",
+"lastmod": "2026-12-24"
+},
+"/moorea/shopping-artisanat/sab-pearls": {
+"first": "2026-12-24",
+"fp": "e1d39d9c0fe6ca0a",
+"lastmod": "2026-12-24"
 },
 "/moorea/tatouage-piercing": {
 "first": "2026-10-14",
@@ -6799,6 +8664,51 @@
 "fp": "5defc46570b1f9eb",
 "lastmod": "2026-11-06"
 },
+"/moorea/transport-vehicules/auto-rent-moorea": {
+"first": "2026-12-24",
+"fp": "4d996bbc601f9717",
+"lastmod": "2026-12-24"
+},
+"/moorea/transport-vehicules/coco-green-car": {
+"first": "2026-12-24",
+"fp": "64e59fdcf6f84b41",
+"lastmod": "2026-12-24"
+},
+"/moorea/transport-vehicules/electric-motors-moorea": {
+"first": "2026-12-24",
+"fp": "4159fc85352260dd",
+"lastmod": "2026-12-24"
+},
+"/moorea/transport-vehicules/fenua-rent": {
+"first": "2026-12-24",
+"fp": "a553090e2482a7d9",
+"lastmod": "2026-12-24"
+},
+"/moorea/transport-vehicules/jp-location": {
+"first": "2026-12-24",
+"fp": "a49347377ddc4af6",
+"lastmod": "2026-12-24"
+},
+"/moorea/transport-vehicules/moorea-car-rental": {
+"first": "2026-12-24",
+"fp": "a5e9bc2b11b9c9ce",
+"lastmod": "2026-12-24"
+},
+"/moorea/transport-vehicules/moorea-rent-car-scooter": {
+"first": "2026-12-24",
+"fp": "b721c64fbd2c6050",
+"lastmod": "2026-12-24"
+},
+"/moorea/transport-vehicules/speed-bike-moorea": {
+"first": "2026-12-24",
+"fp": "22bfd70fa7babab3",
+"lastmod": "2026-12-24"
+},
+"/moorea/transport-vehicules/vaiana-rent-a-car": {
+"first": "2026-12-24",
+"fp": "03e397916db11cf4",
+"lastmod": "2026-12-24"
+},
 "/moorea/veterinaires-soins-animaliers": {
 "first": "2026-10-14",
 "fp": "8c25a9f274a8d325",
@@ -6808,6 +8718,11 @@
 "first": "2026-10-14",
 "fp": "63173a7a224e3b1e",
 "lastmod": "2026-11-06"
+},
+"/moorea/vie-publique-communaute/coral-gardeners": {
+"first": "2026-12-24",
+"fp": "3abeaecb81e7348c",
+"lastmod": "2026-12-24"
 },
 "/nieulle-sur-seudre/education-formation/sylvain-draux": {
 "first": "2026-12-04",
@@ -6819,10 +8734,30 @@
 "fp": "4dd11a78b056671a",
 "lastmod": "2026-11-06"
 },
+"/nouvelle-aquitaine/education-formation": {
+"first": "2026-12-24",
+"fp": "e1a8bd6fa4006aaa",
+"lastmod": "2026-12-24"
+},
 "/nuku-hiva": {
 "first": "2026-10-31",
 "fp": "914cdc29ab8ca391",
 "lastmod": "2026-11-06"
+},
+"/nuku-hiva/activites-loisirs": {
+"first": "2026-12-24",
+"fp": "f8dba861208e41ad",
+"lastmod": "2026-12-24"
+},
+"/nuku-hiva/activites-loisirs/nuku-hiva-aventures": {
+"first": "2026-12-24",
+"fp": "0216c2f31a1a512b",
+"lastmod": "2026-12-24"
+},
+"/nuku-hiva/activites-terrestres": {
+"first": "2026-12-24",
+"fp": "a9b1296eb8097c32",
+"lastmod": "2026-12-24"
 },
 "/nuku-hiva/artisanat-souvenirs": {
 "first": "2026-10-14",
@@ -6833,6 +8768,76 @@
 "first": "2026-10-14",
 "fp": "3c1d30dd41e50ed4",
 "lastmod": "2026-11-06"
+},
+"/nuku-hiva/hebergement-sejour": {
+"first": "2026-12-24",
+"fp": "1248cd4903a1b011",
+"lastmod": "2026-12-24"
+},
+"/nuku-hiva/hebergement-sejour/hee-tai-inn": {
+"first": "2026-12-24",
+"fp": "43ca420680574002",
+"lastmod": "2026-12-24"
+},
+"/nuku-hiva/hebergement-sejour/le-nuku-hiva-by-pearl-resorts": {
+"first": "2026-12-24",
+"fp": "a0dfe414c3490dee",
+"lastmod": "2026-12-24"
+},
+"/nuku-hiva/hebergement-sejour/noho-mai": {
+"first": "2026-12-24",
+"fp": "8a7b28bd841aa7b1",
+"lastmod": "2026-12-24"
+},
+"/nuku-hiva/hebergement-sejour/pension-kokuu": {
+"first": "2026-12-24",
+"fp": "846133659640d963",
+"lastmod": "2026-12-24"
+},
+"/nuku-hiva/hebergement-sejour/pension-mave-mai": {
+"first": "2026-12-24",
+"fp": "2e2e3a77cbd6119f",
+"lastmod": "2026-12-24"
+},
+"/nuku-hiva/hebergement-sejour/pension-tokaeva": {
+"first": "2026-12-24",
+"fp": "c7f87ed3afc3cabf",
+"lastmod": "2026-12-24"
+},
+"/nuku-hiva/hebergement-sejour/pitake-lodge": {
+"first": "2026-12-24",
+"fp": "5715fe420def53d7",
+"lastmod": "2026-12-24"
+},
+"/nuku-hiva/hebergement-sejour/tatamai-lodge": {
+"first": "2026-12-24",
+"fp": "411eca2cd59aae7b",
+"lastmod": "2026-12-24"
+},
+"/nuku-hiva/hebergement-sejour/tiamaraa-lodge": {
+"first": "2026-12-24",
+"fp": "8d1f1941bae0527f",
+"lastmod": "2026-12-24"
+},
+"/nuku-hiva/hotels-resorts": {
+"first": "2026-12-24",
+"fp": "fba9352f280713ab",
+"lastmod": "2026-12-24"
+},
+"/nuku-hiva/location-de-vehicules": {
+"first": "2026-12-24",
+"fp": "5b1fc07f905e3079",
+"lastmod": "2026-12-24"
+},
+"/nuku-hiva/locations-saisonnieres": {
+"first": "2026-12-24",
+"fp": "72cf642a25e55224",
+"lastmod": "2026-12-24"
+},
+"/nuku-hiva/pensions-de-famille": {
+"first": "2026-12-24",
+"fp": "e3ef76ccfb5d30c8",
+"lastmod": "2026-12-24"
 },
 "/nuku-hiva/sante-medecine": {
 "first": "2026-10-14",
@@ -6849,10 +8854,25 @@
 "fp": "4f891aac4e5ba276",
 "lastmod": "2026-11-06"
 },
+"/nuku-hiva/shopping-artisanat/cannibal-art": {
+"first": "2026-12-24",
+"fp": "1470899467d348d4",
+"lastmod": "2026-12-24"
+},
 "/nuku-hiva/shopping-artisanat/etienne-tamarii": {
 "first": "2026-10-01",
 "fp": "f538b9fca5150467",
 "lastmod": "2026-11-06"
+},
+"/nuku-hiva/transport-vehicules": {
+"first": "2026-12-24",
+"fp": "a3c45840d9dac60b",
+"lastmod": "2026-12-24"
+},
+"/nuku-hiva/transport-vehicules/toza-rent": {
+"first": "2026-12-24",
+"fp": "c5855dae5aef2fde",
+"lastmod": "2026-12-24"
 },
 "/nuku-hiva/veterinaires-soins-animaliers": {
 "first": "2026-10-14",
@@ -6864,6 +8884,11 @@
 "fp": "0265052360dee32b",
 "lastmod": "2026-11-06"
 },
+"/nuku-hiva/vie-publique-communaute/acad%c3%a9mie-marquisienne": {
+"first": "2026-12-24",
+"fp": "3bc022f80090560d",
+"lastmod": "2026-12-24"
+},
 "/nuku-hiva/vie-publique-communaute/association-cin%c3%a9marquises": {
 "first": "2026-10-01",
 "fp": "1ecd3b05faa9eaa1",
@@ -6874,6 +8899,26 @@
 "fp": "cf0806ff31c7c5ef",
 "lastmod": "2026-11-06"
 },
+"/nukutepipi": {
+"first": "2026-12-24",
+"fp": "2955edec71948001",
+"lastmod": "2026-12-24"
+},
+"/nukutepipi/hebergement-sejour": {
+"first": "2026-12-24",
+"fp": "4a1c0aa5923a291f",
+"lastmod": "2026-12-24"
+},
+"/nukutepipi/hebergement-sejour/nukutepipi": {
+"first": "2026-12-24",
+"fp": "260d63bdc1a3a0d8",
+"lastmod": "2026-12-24"
+},
+"/nukutepipi/hotels-resorts": {
+"first": "2026-12-24",
+"fp": "87d19084f0f287ee",
+"lastmod": "2026-12-24"
+},
 "/organisation-d-evenements": {
 "first": "2026-10-01",
 "fp": "17c383e8d31e423c",
@@ -6883,6 +8928,26 @@
 "first": "2026-10-31",
 "fp": "4836cefb13a78210",
 "lastmod": "2026-11-06"
+},
+"/paea/activites-loisirs": {
+"first": "2026-12-24",
+"fp": "c07f12e663d194ef",
+"lastmod": "2026-12-24"
+},
+"/paea/activites-loisirs/moby-dick-tahiti": {
+"first": "2026-12-24",
+"fp": "042729bed47800f9",
+"lastmod": "2026-12-24"
+},
+"/paea/activites-nautiques": {
+"first": "2026-12-24",
+"fp": "34ef1b92291737fe",
+"lastmod": "2026-12-24"
+},
+"/paea/agences-de-communication": {
+"first": "2026-12-24",
+"fp": "b1a2505b94ff214c",
+"lastmod": "2026-12-24"
 },
 "/paea/beaute-bien-etre": {
 "first": "2026-10-14",
@@ -6924,6 +8989,11 @@
 "fp": "1d75019d95c26dbb",
 "lastmod": "2026-11-06"
 },
+"/paea/maison-habitat/papeete-toiture": {
+"first": "2026-12-24",
+"fp": "c66ee48c8b3c7ce2",
+"lastmod": "2026-12-24"
+},
 "/paea/maison-habitat/vdm-charpente": {
 "first": "2026-10-01",
 "fp": "60345329749641d8",
@@ -6933,6 +9003,11 @@
 "first": "2026-10-14",
 "fp": "e7678fc3e344c7d3",
 "lastmod": "2026-11-06"
+},
+"/paea/pharmacies-laboratoires": {
+"first": "2026-12-24",
+"fp": "370a3d2b0afdedbf",
+"lastmod": "2026-12-24"
 },
 "/paea/pizzeria": {
 "first": "2026-10-14",
@@ -6964,10 +9039,25 @@
 "fp": "e90a1a2b7a2ca2e1",
 "lastmod": "2026-11-06"
 },
+"/paea/sante-medecine": {
+"first": "2026-12-24",
+"fp": "159c1cec5854e50c",
+"lastmod": "2026-12-24"
+},
+"/paea/sante-medecine/pharmacie-tiapa": {
+"first": "2026-12-24",
+"fp": "5bf7365eb90333cf",
+"lastmod": "2026-12-24"
+},
 "/paea/services-aux-entreprises-b2b": {
 "first": "2026-10-14",
 "fp": "d73d0d154a354abf",
 "lastmod": "2026-11-06"
+},
+"/paea/services-aux-entreprises-b2b/mango-graphiste": {
+"first": "2026-12-24",
+"fp": "eb674585b308edc0",
+"lastmod": "2026-12-24"
 },
 "/paea/transport-vehicules": {
 "first": "2026-10-14",
@@ -6984,11 +9074,6 @@
 "fp": "72807a3554a8e06a",
 "lastmod": "2026-11-06"
 },
-"/pamatai": {
-"first": "2026-10-31",
-"fp": "4bded67913cdb8a5",
-"lastmod": "2026-11-06"
-},
 "/pamatai/education-formation": {
 "first": "2026-10-14",
 "fp": "06421830eff94d95",
@@ -6997,11 +9082,6 @@
 "/pamatai/enseignement-superieur-formation": {
 "first": "2026-10-14",
 "fp": "7a91168e90e52a9f",
-"lastmod": "2026-11-06"
-},
-"/paopao": {
-"first": "2026-10-31",
-"fp": "992a5ba1a3b6e938",
 "lastmod": "2026-11-06"
 },
 "/paopao/beaute-bien-etre": {
@@ -7037,16 +9117,6 @@
 "/paopao/hebergement-sejour/poerani-moorea": {
 "first": "2026-10-01",
 "fp": "06105a1e354f4afc",
-"lastmod": "2026-11-06"
-},
-"/paopao/locations-saisonnieres": {
-"first": "2026-10-14",
-"fp": "5f23006802ab8066",
-"lastmod": "2026-11-06"
-},
-"/paopao/prestataires-evenementiels": {
-"first": "2026-10-14",
-"fp": "1c3d0ae3bb17fd14",
 "lastmod": "2026-11-06"
 },
 "/papara": {
@@ -7154,6 +9224,26 @@
 "fp": "d97c0c81fce61c8d",
 "lastmod": "2026-11-06"
 },
+"/papara/hebergement-sejour": {
+"first": "2026-12-24",
+"fp": "e514aa29816b709e",
+"lastmod": "2026-12-24"
+},
+"/papara/hebergement-sejour/hiti-moana-villa": {
+"first": "2026-12-24",
+"fp": "939577d0f3471639",
+"lastmod": "2026-12-24"
+},
+"/papara/hebergement-sejour/manomano-lodge": {
+"first": "2026-12-24",
+"fp": "3bc4168089385957",
+"lastmod": "2026-12-24"
+},
+"/papara/hebergement-sejour/moanaura-lodge": {
+"first": "2026-12-24",
+"fp": "2a64cee2df9b065f",
+"lastmod": "2026-12-24"
+},
 "/papara/maison-habitat": {
 "first": "2026-10-14",
 "fp": "0fd22c1ebf3d093a",
@@ -7168,6 +9258,11 @@
 "first": "2026-10-14",
 "fp": "bb0c98e7deadafa7",
 "lastmod": "2026-11-06"
+},
+"/papara/pensions-de-famille": {
+"first": "2026-12-24",
+"fp": "c0e041e8e4bd5446",
+"lastmod": "2026-12-24"
 },
 "/papara/petite-enfance": {
 "first": "2026-10-14",
@@ -7249,6 +9344,11 @@
 "fp": "b9bb67af9198191e",
 "lastmod": "2026-11-06"
 },
+"/papara/shopping-artisanat/tamure-rhum-distillerie-moux": {
+"first": "2026-12-24",
+"fp": "e7d396679fa365df",
+"lastmod": "2026-12-24"
+},
 "/papara/transport-vehicules": {
 "first": "2026-10-14",
 "fp": "dfd1eade567297f3",
@@ -7263,6 +9363,11 @@
 "first": "2026-10-14",
 "fp": "05e1c39627dfebf4",
 "lastmod": "2026-11-06"
+},
+"/papara/vie-publique-communaute/f%c3%a9d%c3%a9ration-tahitienne-de-surf": {
+"first": "2026-12-24",
+"fp": "cb68bb2d19d2f34a",
+"lastmod": "2026-12-24"
 },
 "/papara/vie-publique-communaute/sos-villages-d-enfants-de-polyn%c3%a9sie": {
 "first": "2026-10-01",
@@ -7284,15 +9389,55 @@
 "fp": "26fa7bd7c6c24dc6",
 "lastmod": "2026-11-06"
 },
+"/papeete/activites-loisirs/%c3%a9ditions-haere-p%c5%8d": {
+"first": "2026-12-24",
+"fp": "56bb14baa9c25379",
+"lastmod": "2026-12-24"
+},
+"/papeete/activites-loisirs/acad%c3%a9mie-de-danse-annie-fayn": {
+"first": "2026-12-24",
+"fp": "9175bec1b4f1aff1",
+"lastmod": "2026-12-24"
+},
+"/papeete/activites-loisirs/au-chevalet": {
+"first": "2026-12-24",
+"fp": "d9c9e94ff938ba13",
+"lastmod": "2026-12-24"
+},
 "/papeete/activites-loisirs/centre-des-metiers-d-art": {
 "first": "2026-10-01",
 "fp": "1f07306c3eb7b3c7",
 "lastmod": "2026-11-06"
 },
+"/papeete/activites-loisirs/collection-polyn%c3%a9sie": {
+"first": "2026-12-24",
+"fp": "c6ce1c543797d0a3",
+"lastmod": "2026-12-24"
+},
+"/papeete/activites-loisirs/e-tahiti-travel": {
+"first": "2026-12-24",
+"fp": "06325ae8bc584466",
+"lastmod": "2026-12-24"
+},
+"/papeete/activites-loisirs/easytahiti": {
+"first": "2026-12-24",
+"fp": "aa2ecf6187dd28ac",
+"lastmod": "2026-12-24"
+},
+"/papeete/activites-loisirs/excellence-yacht-tahiti": {
+"first": "2026-12-24",
+"fp": "442e5392fa5b5c98",
+"lastmod": "2026-12-24"
+},
 "/papeete/activites-loisirs/fitness-park-mamao": {
 "first": "2026-10-01",
 "fp": "b2f2fbf9bed73768",
 "lastmod": "2026-11-06"
+},
+"/papeete/activites-loisirs/ihitai-charter-tahiti": {
+"first": "2026-12-24",
+"fp": "9aed01b38419cd51",
+"lastmod": "2026-12-24"
 },
 "/papeete/activites-loisirs/kea-kua-art-tahiti": {
 "first": "2026-10-01",
@@ -7309,35 +9454,125 @@
 "fp": "0fff6a86457f95e1",
 "lastmod": "2026-11-06"
 },
+"/papeete/activites-loisirs/matarii-voyages": {
+"first": "2026-12-24",
+"fp": "f88fb6a7073a977d",
+"lastmod": "2026-12-24"
+},
+"/papeete/activites-loisirs/moana-voyages": {
+"first": "2026-12-24",
+"fp": "91b27d7768c81474",
+"lastmod": "2026-12-24"
+},
+"/papeete/activites-loisirs/nani-travels": {
+"first": "2026-12-24",
+"fp": "5b40d4f6a02b5121",
+"lastmod": "2026-12-24"
+},
+"/papeete/activites-loisirs/pacific-films": {
+"first": "2026-12-24",
+"fp": "db1fb687050db9f5",
+"lastmod": "2026-12-24"
+},
+"/papeete/activites-loisirs/paradise-tours-tahiti": {
+"first": "2026-12-24",
+"fp": "c371999b81f0639f",
+"lastmod": "2026-12-24"
+},
 "/papeete/activites-loisirs/poe-charter": {
 "first": "2026-10-01",
 "fp": "1e5bec28131e2945",
 "lastmod": "2026-11-06"
+},
+"/papeete/activites-loisirs/polyn%c3%a9sie-voyages": {
+"first": "2026-12-24",
+"fp": "2b16e858799f61d8",
+"lastmod": "2026-12-24"
+},
+"/papeete/activites-loisirs/ratere": {
+"first": "2026-12-24",
+"fp": "ad631b81dea5b68e",
+"lastmod": "2026-12-24"
 },
 "/papeete/activites-loisirs/risingfit": {
 "first": "2026-10-01",
 "fp": "cfcdcbc2a84df18e",
 "lastmod": "2026-11-06"
 },
+"/papeete/activites-loisirs/tahiti-by-boat": {
+"first": "2026-12-24",
+"fp": "a3872b6da31e042a",
+"lastmod": "2026-12-24"
+},
 "/papeete/activites-loisirs/tahiti-excursions": {
 "first": "2026-10-01",
 "fp": "abf0b1bee82d8dd8",
 "lastmod": "2026-11-06"
+},
+"/papeete/activites-loisirs/tahiti-expert-dmc": {
+"first": "2026-12-24",
+"fp": "b13c3f1f11fac1df",
+"lastmod": "2026-12-24"
+},
+"/papeete/activites-loisirs/tahiti-nui-travel": {
+"first": "2026-12-24",
+"fp": "53bcfcce2bc237dd",
+"lastmod": "2026-12-24"
 },
 "/papeete/activites-loisirs/tahiti-sail-and-dive": {
 "first": "2026-10-01",
 "fp": "3d89719fe1f9f209",
 "lastmod": "2026-11-06"
 },
+"/papeete/activites-loisirs/tahiti-tours": {
+"first": "2026-12-24",
+"fp": "593ce3849da3ec11",
+"lastmod": "2026-12-24"
+},
+"/papeete/activites-loisirs/tahiti-travel-services": {
+"first": "2026-12-24",
+"fp": "b671fafdee0557ae",
+"lastmod": "2026-12-24"
+},
 "/papeete/activites-loisirs/te-hau-pilates-studio": {
 "first": "2026-10-01",
 "fp": "a97daf4e176f1296",
 "lastmod": "2026-11-06"
 },
+"/papeete/activites-loisirs/toaboat": {
+"first": "2026-12-24",
+"fp": "cb918392922349c7",
+"lastmod": "2026-12-24"
+},
+"/papeete/activites-loisirs/topdive": {
+"first": "2026-12-24",
+"fp": "c43552472eb90676",
+"lastmod": "2026-12-24"
+},
+"/papeete/activites-loisirs/voyagence-tahiti": {
+"first": "2026-12-24",
+"fp": "a61ceb00e8928d0d",
+"lastmod": "2026-12-24"
+},
 "/papeete/activites-nautiques": {
 "first": "2026-10-14",
 "fp": "e9bc3b4b91f4c6d6",
 "lastmod": "2026-11-06"
+},
+"/papeete/activites-terrestres": {
+"first": "2026-12-24",
+"fp": "c58acae63d6261f4",
+"lastmod": "2026-12-24"
+},
+"/papeete/agences-de-communication": {
+"first": "2026-12-24",
+"fp": "b62459c26af54bf4",
+"lastmod": "2026-12-24"
+},
+"/papeete/agences-de-voyage": {
+"first": "2026-12-24",
+"fp": "daea95877dabdbaf",
+"lastmod": "2026-12-24"
 },
 "/papeete/ameublement-decoration": {
 "first": "2026-10-14",
@@ -7358,6 +9593,11 @@
 "first": "2026-10-14",
 "fp": "82ff3b2af7bee64b",
 "lastmod": "2026-11-06"
+},
+"/papeete/assurances": {
+"first": "2026-12-24",
+"fp": "def2066a5b8d7aff",
+"lastmod": "2026-12-24"
 },
 "/papeete/auberges-de-jeunesse": {
 "first": "2026-10-14",
@@ -7408,6 +9648,11 @@
 "first": "2026-10-01",
 "fp": "b390f14342ecf65c",
 "lastmod": "2026-11-06"
+},
+"/papeete/beaute-bien-etre/hina-massages": {
+"first": "2026-12-24",
+"fp": "0a2efd6900ce638e",
+"lastmod": "2026-12-24"
 },
 "/papeete/beaute-bien-etre/hinaiti-studio": {
 "first": "2026-10-01",
@@ -7524,6 +9769,11 @@
 "fp": "952e39ba445eb58d",
 "lastmod": "2026-11-06"
 },
+"/papeete/education-formation/auto-%c3%a9cole-du-centre": {
+"first": "2026-12-24",
+"fp": "c8826624f49368ce",
+"lastmod": "2026-12-24"
+},
 "/papeete/education-formation/auto-ecole-polynesia": {
 "first": "2026-10-01",
 "fp": "4fe988145fc09b81",
@@ -7548,6 +9798,11 @@
 "first": "2026-10-01",
 "fp": "025cbddaab2675da",
 "lastmod": "2026-11-06"
+},
+"/papeete/education-formation/cours-bufflier": {
+"first": "2026-12-24",
+"fp": "87ce959feaf2c98c",
+"lastmod": "2026-12-24"
 },
 "/papeete/education-formation/groupe-scolaire-hitivainui-vaitama": {
 "first": "2026-10-01",
@@ -7674,6 +9929,36 @@
 "fp": "02112b8fa1c5abdf",
 "lastmod": "2026-11-06"
 },
+"/papeete/hebergement-sejour/fare-dh%c3%b4tes-tutehau": {
+"first": "2026-12-24",
+"fp": "d0adb8cc4399fb12",
+"lastmod": "2026-12-24"
+},
+"/papeete/hebergement-sejour/h%c3%b4tel-maitai-express-tahiti": {
+"first": "2026-12-24",
+"fp": "fa386accc1b626e7",
+"lastmod": "2026-12-24"
+},
+"/papeete/hebergement-sejour/h%c3%b4tel-reva-tahiti": {
+"first": "2026-12-24",
+"fp": "168f1400e4d9ebdf",
+"lastmod": "2026-12-24"
+},
+"/papeete/hebergement-sejour/h%c3%b4tel-tahiti-nui": {
+"first": "2026-12-24",
+"fp": "0c6a703d4790a095",
+"lastmod": "2026-12-24"
+},
+"/papeete/hebergement-sejour/hime-lodge": {
+"first": "2026-12-24",
+"fp": "b697c6f11a924767",
+"lastmod": "2026-12-24"
+},
+"/papeete/hebergement-sejour/tahitibnb": {
+"first": "2026-12-24",
+"fp": "3635e019c19212ec",
+"lastmod": "2026-12-24"
+},
 "/papeete/hotels-resorts": {
 "first": "2026-10-14",
 "fp": "c08cfddb5bc5a7d2",
@@ -7724,10 +10009,25 @@
 "fp": "4d25c6809bbddb73",
 "lastmod": "2026-11-06"
 },
+"/papeete/maison-habitat/421-peinture": {
+"first": "2026-12-24",
+"fp": "3fcf626cf08ce6d0",
+"lastmod": "2026-12-24"
+},
 "/papeete/maison-habitat/agence-polyn%c3%a9sienne-de-l-immobilier-projet-immo": {
 "first": "2026-10-01",
 "fp": "da0f1274f4f833e2",
 "lastmod": "2026-11-06"
+},
+"/papeete/maison-habitat/aifaitoraa-concipio-ing%c3%a9nierie": {
+"first": "2026-12-24",
+"fp": "3c4e4c2b639464d6",
+"lastmod": "2026-12-24"
+},
+"/papeete/maison-habitat/aito-immobilier": {
+"first": "2026-12-24",
+"fp": "632b6bc604a51347",
+"lastmod": "2026-12-24"
 },
 "/papeete/maison-habitat/antipodes-architecture-design": {
 "first": "2026-10-01",
@@ -7809,6 +10109,16 @@
 "fp": "9cad3962d6c60f9b",
 "lastmod": "2026-11-06"
 },
+"/papeete/maison-habitat/hyper-brico": {
+"first": "2026-12-24",
+"fp": "f122172f0b3ceadb",
+"lastmod": "2026-12-24"
+},
+"/papeete/maison-habitat/ia-ora-design": {
+"first": "2026-12-24",
+"fp": "a25ba06c59fd9db9",
+"lastmod": "2026-12-24"
+},
 "/papeete/maison-habitat/immobilier-tahiti-nestenn": {
 "first": "2026-10-01",
 "fp": "a5bfa478bbb59a20",
@@ -7823,6 +10133,11 @@
 "first": "2026-10-01",
 "fp": "c4d7f1f45b29805f",
 "lastmod": "2026-11-06"
+},
+"/papeete/maison-habitat/jeannina-meubles": {
+"first": "2026-12-24",
+"fp": "8145eedeb44b1f78",
+"lastmod": "2026-12-24"
 },
 "/papeete/maison-habitat/la-maison-du-meuble": {
 "first": "2026-10-01",
@@ -7849,6 +10164,11 @@
 "fp": "3c3f310d4308af67",
 "lastmod": "2026-11-06"
 },
+"/papeete/maison-habitat/manea-immo": {
+"first": "2026-12-24",
+"fp": "e7f1969858329a05",
+"lastmod": "2026-12-24"
+},
 "/papeete/maison-habitat/ming-elec": {
 "first": "2026-10-01",
 "fp": "a89d05f8292b43b3",
@@ -7863,6 +10183,11 @@
 "first": "2026-10-01",
 "fp": "4b14950e1e84167a",
 "lastmod": "2026-11-06"
+},
+"/papeete/maison-habitat/n%c3%a9onergie": {
+"first": "2026-12-24",
+"fp": "3a8b6df650cf64b3",
+"lastmod": "2026-12-24"
 },
 "/papeete/maison-habitat/n%c4%abnamu-immobilier": {
 "first": "2026-10-01",
@@ -7879,6 +10204,16 @@
 "fp": "78638f2c25e88416",
 "lastmod": "2026-11-06"
 },
+"/papeete/maison-habitat/pacific-self-energy": {
+"first": "2026-12-24",
+"fp": "850c07e46b07f226",
+"lastmod": "2026-12-24"
+},
+"/papeete/maison-habitat/polyn%c3%a9sie-ing%c3%a9nierie": {
+"first": "2026-12-24",
+"fp": "b0e9cc28ca6ac3a3",
+"lastmod": "2026-12-24"
+},
 "/papeete/maison-habitat/sarl-geometrix": {
 "first": "2026-10-01",
 "fp": "f094115c4c88c828",
@@ -7889,10 +10224,25 @@
 "fp": "cf0d0fd97c087370",
 "lastmod": "2026-11-06"
 },
+"/papeete/maison-habitat/somac": {
+"first": "2026-12-24",
+"fp": "0dbe02cc62b6e170",
+"lastmod": "2026-12-24"
+},
 "/papeete/maison-habitat/tahiti-elec-video-alarme": {
 "first": "2026-10-01",
 "fp": "19ab824fec26afa9",
 "lastmod": "2026-11-06"
+},
+"/papeete/maison-habitat/tahiti-homes": {
+"first": "2026-12-24",
+"fp": "f4114cf917f0ab6b",
+"lastmod": "2026-12-24"
+},
+"/papeete/maison-habitat/tahiti-immobilier": {
+"first": "2026-12-24",
+"fp": "0d0543a874ee6fd1",
+"lastmod": "2026-12-24"
 },
 "/papeete/maison-habitat/tahiti-m%c3%a9nager": {
 "first": "2026-10-01",
@@ -7901,13 +10251,23 @@
 },
 "/papeete/maison-habitat/tahiti-pest-control": {
 "first": "2026-10-01",
-"fp": "aaac22bd42af8591",
-"lastmod": "2026-11-06"
+"fp": "17da9d3402f1b380",
+"lastmod": "2026-12-24"
+},
+"/papeete/maison-habitat/techni-bois": {
+"first": "2026-12-24",
+"fp": "f1f4014f6b152d85",
+"lastmod": "2026-12-24"
 },
 "/papeete/maison-habitat/tesa-digital": {
 "first": "2026-10-01",
 "fp": "f602e23281433d4b",
 "lastmod": "2026-11-06"
+},
+"/papeete/maison-habitat/tropical-living": {
+"first": "2026-12-24",
+"fp": "e7d4fac25062f034",
+"lastmod": "2026-12-24"
 },
 "/papeete/marketing-digital": {
 "first": "2026-10-14",
@@ -7943,6 +10303,11 @@
 "first": "2026-10-14",
 "fp": "2fb027673295acbc",
 "lastmod": "2026-11-06"
+},
+"/papeete/pensions-de-famille": {
+"first": "2026-12-24",
+"fp": "e6ad6ac980b8560d",
+"lastmod": "2026-12-24"
 },
 "/papeete/perles-bijoux": {
 "first": "2026-10-14",
@@ -7989,6 +10354,11 @@
 "fp": "b50106ff94be527e",
 "lastmod": "2026-11-06"
 },
+"/papeete/restauration-alimentation/api-days": {
+"first": "2026-12-24",
+"fp": "e475a73c36471a3b",
+"lastmod": "2026-12-24"
+},
 "/papeete/restauration-alimentation/baroof": {
 "first": "2026-10-01",
 "fp": "f137ce56dfb31461",
@@ -7999,15 +10369,30 @@
 "fp": "6a812f853a519726",
 "lastmod": "2026-11-06"
 },
+"/papeete/restauration-alimentation/bon-grain-de-caf%c3%a9": {
+"first": "2026-12-24",
+"fp": "4dd06e2352214599",
+"lastmod": "2026-12-24"
+},
 "/papeete/restauration-alimentation/bora-bora-lounge": {
 "first": "2026-10-01",
 "fp": "eea34bf02eac0799",
 "lastmod": "2026-11-06"
 },
+"/papeete/restauration-alimentation/brasserie-de-tahiti": {
+"first": "2026-12-24",
+"fp": "81db9d04643d43ff",
+"lastmod": "2026-12-24"
+},
 "/papeete/restauration-alimentation/cafe-maeva": {
 "first": "2026-10-01",
 "fp": "2bc640e967afa8a2",
 "lastmod": "2026-11-06"
+},
+"/papeete/restauration-alimentation/california-burger": {
+"first": "2026-12-24",
+"fp": "3f474103728c64b0",
+"lastmod": "2026-12-24"
 },
 "/papeete/restauration-alimentation/champion-papeete-paofai": {
 "first": "2026-10-01",
@@ -8033,6 +10418,11 @@
 "first": "2026-10-01",
 "fp": "48995b618c3435d4",
 "lastmod": "2026-11-06"
+},
+"/papeete/restauration-alimentation/essor-import": {
+"first": "2026-12-24",
+"fp": "20461f399ef9f9f5",
+"lastmod": "2026-12-24"
 },
 "/papeete/restauration-alimentation/hei-restaurant": {
 "first": "2026-10-01",
@@ -8134,6 +10524,11 @@
 "fp": "ef7ac2d7ad357791",
 "lastmod": "2026-11-06"
 },
+"/papeete/restauration-alimentation/le-snack-majestic-tahiti": {
+"first": "2026-12-24",
+"fp": "917dbe6500193798",
+"lastmod": "2026-12-24"
+},
 "/papeete/restauration-alimentation/le-souffle": {
 "first": "2026-10-01",
 "fp": "f0b99b8d12fd4cd6",
@@ -8153,6 +10548,11 @@
 "first": "2026-10-01",
 "fp": "d6e0a1426f24814b",
 "lastmod": "2026-11-06"
+},
+"/papeete/restauration-alimentation/les-r%c3%aaves-de-lucie": {
+"first": "2026-12-24",
+"fp": "836b0fd3c1535039",
+"lastmod": "2026-12-24"
 },
 "/papeete/restauration-alimentation/manava-cafe": {
 "first": "2026-10-01",
@@ -8184,6 +10584,11 @@
 "fp": "b51ca65a2e3dbe31",
 "lastmod": "2026-11-06"
 },
+"/papeete/restauration-alimentation/picard-tahiti": {
+"first": "2026-12-24",
+"fp": "4843774858a217ee",
+"lastmod": "2026-12-24"
+},
 "/papeete/restauration-alimentation/pimp-my-bowl": {
 "first": "2026-10-01",
 "fp": "c754ea2574c33529",
@@ -8198,6 +10603,11 @@
 "first": "2026-10-01",
 "fp": "934c5439c864001c",
 "lastmod": "2026-11-06"
+},
+"/papeete/restauration-alimentation/restaurant-le-jasmin": {
+"first": "2026-12-24",
+"fp": "432c2f776270259a",
+"lastmod": "2026-12-24"
 },
 "/papeete/restauration-alimentation/roulotte-chez-dominique": {
 "first": "2026-10-01",
@@ -8214,6 +10624,16 @@
 "fp": "af8b105f6e8e92d6",
 "lastmod": "2026-11-06"
 },
+"/papeete/restauration-alimentation/shinetari": {
+"first": "2026-12-24",
+"fp": "eb1cb6419293fa45",
+"lastmod": "2026-12-24"
+},
+"/papeete/restauration-alimentation/snack-chez-lito": {
+"first": "2026-12-24",
+"fp": "1cb9426bfad0fcf5",
+"lastmod": "2026-12-24"
+},
 "/papeete/restauration-alimentation/sugar-bar-nightclub": {
 "first": "2026-10-01",
 "fp": "d22335e3209e4a76",
@@ -8224,10 +10644,20 @@
 "fp": "1dfa05245547f09b",
 "lastmod": "2026-11-06"
 },
+"/papeete/restauration-alimentation/vanille-de-tahiti": {
+"first": "2026-12-24",
+"fp": "8ad35fd9ff952861",
+"lastmod": "2026-12-24"
+},
 "/papeete/restauration-alimentation/villa-thai": {
 "first": "2026-10-01",
 "fp": "f434b9188cc0a2e1",
 "lastmod": "2026-11-06"
+},
+"/papeete/restauration-alimentation/yune-tung": {
+"first": "2026-12-24",
+"fp": "b848d2cb41a83e84",
+"lastmod": "2026-12-24"
 },
 "/papeete/roulottes-snacks": {
 "first": "2026-10-14",
@@ -8284,6 +10714,11 @@
 "fp": "af590f0f94a6064b",
 "lastmod": "2026-11-06"
 },
+"/papeete/sante-medecine/dovane-benattar-ost%c3%a9opathe": {
+"first": "2026-12-24",
+"fp": "5cada973b072b270",
+"lastmod": "2026-12-24"
+},
 "/papeete/sante-medecine/dr-antoine-carpentier": {
 "first": "2026-10-01",
 "fp": "56a9d69d39acf4d5",
@@ -8339,6 +10774,11 @@
 "fp": "867b37cd8f1c5540",
 "lastmod": "2026-11-06"
 },
+"/papeete/sante-medecine/dr-v%c3%a9ronique-perez-eyrard-dentiste": {
+"first": "2026-12-24",
+"fp": "8b1d65148fb582f6",
+"lastmod": "2026-12-24"
+},
 "/papeete/sante-medecine/dr-vaianu-leroy": {
 "first": "2026-10-01",
 "fp": "8b33bc8c333e9f82",
@@ -8353,6 +10793,26 @@
 "first": "2026-10-01",
 "fp": "ad6c2d4564633bd1",
 "lastmod": "2026-11-06"
+},
+"/papeete/sante-medecine/optic-2000-tahiti": {
+"first": "2026-12-24",
+"fp": "daca735bbdf527d7",
+"lastmod": "2026-12-24"
+},
+"/papeete/sante-medecine/optimum-vision": {
+"first": "2026-12-24",
+"fp": "1a895dc9d02e715a",
+"lastmod": "2026-12-24"
+},
+"/papeete/sante-medecine/optique-lafayette-tahiti": {
+"first": "2026-12-24",
+"fp": "333b19473dbe34c4",
+"lastmod": "2026-12-24"
+},
+"/papeete/sante-medecine/pacific-zanimo": {
+"first": "2026-12-24",
+"fp": "aa599ec568957e0b",
+"lastmod": "2026-12-24"
 },
 "/papeete/sante-medecine/pharmacie-du-port": {
 "first": "2026-10-01",
@@ -8379,6 +10839,11 @@
 "fp": "f84173068cd400f3",
 "lastmod": "2026-11-06"
 },
+"/papeete/sante-medecine/polyclinique-paofai": {
+"first": "2026-12-24",
+"fp": "d3d8d9b4e1774874",
+"lastmod": "2026-12-24"
+},
 "/papeete/sante-medecine/sophie-brilland-psychologue": {
 "first": "2026-10-01",
 "fp": "b8b1737b1e3c1a3c",
@@ -8399,10 +10864,20 @@
 "fp": "cb13623012a11a60",
 "lastmod": "2026-11-06"
 },
+"/papeete/services-aux-entreprises-b2b/assurcare": {
+"first": "2026-12-24",
+"fp": "074c439dc9e103f3",
+"lastmod": "2026-12-24"
+},
 "/papeete/services-aux-entreprises-b2b/audit-pacifique-s-a-r-l": {
 "first": "2026-10-01",
 "fp": "b9a85393886ea589",
 "lastmod": "2026-11-06"
+},
+"/papeete/services-aux-entreprises-b2b/axa-papeete-lagarde": {
+"first": "2026-12-24",
+"fp": "640d03552b25379f",
+"lastmod": "2026-12-24"
 },
 "/papeete/services-aux-entreprises-b2b/bdo-fitec-sarl": {
 "first": "2026-10-01",
@@ -8444,25 +10919,90 @@
 "fp": "beeb00b8ae546743",
 "lastmod": "2026-11-06"
 },
+"/papeete/services-aux-entreprises-b2b/conform-hsct": {
+"first": "2026-12-24",
+"fp": "e4d2de109800de3c",
+"lastmod": "2026-12-24"
+},
+"/papeete/services-aux-entreprises-b2b/delta-%c3%a9quipement": {
+"first": "2026-12-24",
+"fp": "4e916d6ab18c5b6c",
+"lastmod": "2026-12-24"
+},
+"/papeete/services-aux-entreprises-b2b/entreprise-j-a-cowan-et-fils": {
+"first": "2026-12-24",
+"fp": "197b9b58964f703f",
+"lastmod": "2026-12-24"
+},
+"/papeete/services-aux-entreprises-b2b/fastprint": {
+"first": "2026-12-24",
+"fp": "f7d7a86ee6cd7e70",
+"lastmod": "2026-12-24"
+},
 "/papeete/services-aux-entreprises-b2b/fenua-cr%c3%a9ations": {
 "first": "2026-10-01",
 "fp": "b3d1bb025b800162",
 "lastmod": "2026-11-06"
+},
+"/papeete/services-aux-entreprises-b2b/filmintahiti": {
+"first": "2026-12-24",
+"fp": "bdd2857eb497d5f1",
+"lastmod": "2026-12-24"
 },
 "/papeete/services-aux-entreprises-b2b/g%c3%a9n%c3%a9ral-bureautique": {
 "first": "2026-10-01",
 "fp": "88fc865d843d3434",
 "lastmod": "2026-11-06"
 },
+"/papeete/services-aux-entreprises-b2b/generali-tahiti": {
+"first": "2026-12-24",
+"fp": "c9014a14021ea64b",
+"lastmod": "2026-12-24"
+},
+"/papeete/services-aux-entreprises-b2b/grand-angle-formation": {
+"first": "2026-12-24",
+"fp": "4469fc497bc11132",
+"lastmod": "2026-12-24"
+},
+"/papeete/services-aux-entreprises-b2b/in-pulsion": {
+"first": "2026-12-24",
+"fp": "22c8784f7b8875c4",
+"lastmod": "2026-12-24"
+},
 "/papeete/services-aux-entreprises-b2b/kpmg-entreprises-s-a": {
 "first": "2026-10-01",
 "fp": "6718bc853b3aeb46",
 "lastmod": "2026-11-06"
 },
+"/papeete/services-aux-entreprises-b2b/mitaranga-avocat": {
+"first": "2026-12-24",
+"fp": "6bcab5b5bcc4876a",
+"lastmod": "2026-12-24"
+},
+"/papeete/services-aux-entreprises-b2b/moana-formation": {
+"first": "2026-12-24",
+"fp": "b09be002a5e2db26",
+"lastmod": "2026-12-24"
+},
+"/papeete/services-aux-entreprises-b2b/mokai-acad%c3%a9mie": {
+"first": "2026-12-24",
+"fp": "214caee0872de56b",
+"lastmod": "2026-12-24"
+},
 "/papeete/services-aux-entreprises-b2b/office-one": {
 "first": "2026-10-01",
 "fp": "739a7cd3a8fcd8fa",
 "lastmod": "2026-11-06"
+},
+"/papeete/services-aux-entreprises-b2b/ora-compta": {
+"first": "2026-12-24",
+"fp": "4c698271fcecd2dc",
+"lastmod": "2026-12-24"
+},
+"/papeete/services-aux-entreprises-b2b/poe-ma-insurances": {
+"first": "2026-12-24",
+"fp": "94519c7e0d5c2cbf",
+"lastmod": "2026-12-24"
 },
 "/papeete/services-aux-entreprises-b2b/polyn%c3%a9sie-int%c3%a9rim": {
 "first": "2026-10-01",
@@ -8478,6 +11018,16 @@
 "first": "2026-10-01",
 "fp": "0fb7eebad391dfff",
 "lastmod": "2026-11-06"
+},
+"/papeete/services-aux-entreprises-b2b/qweeq": {
+"first": "2026-12-24",
+"fp": "2f9db0e00eb8ddfd",
+"lastmod": "2026-12-24"
+},
+"/papeete/services-aux-entreprises-b2b/redsoyu": {
+"first": "2026-12-24",
+"fp": "c2e339e13e988a25",
+"lastmod": "2026-12-24"
 },
 "/papeete/services-aux-entreprises-b2b/scp-g%c3%a9rard-lehartel-dania-ueva-june-lote": {
 "first": "2026-10-01",
@@ -8514,10 +11064,20 @@
 "fp": "c91d7fda517b7126",
 "lastmod": "2026-11-06"
 },
+"/papeete/services-aux-entreprises-b2b/tahiti-encre": {
+"first": "2026-12-24",
+"fp": "656a3ac3ee34a129",
+"lastmod": "2026-12-24"
+},
 "/papeete/services-aux-entreprises-b2b/tahiti-private-security-tps": {
 "first": "2026-10-01",
 "fp": "13d15e4dbbc11b9a",
 "lastmod": "2026-11-06"
+},
+"/papeete/services-aux-entreprises-b2b/tahiti-pub": {
+"first": "2026-12-24",
+"fp": "78f10dd63478de8e",
+"lastmod": "2026-12-24"
 },
 "/papeete/services-aux-entreprises-b2b/tahiti-s%c3%a9curit%c3%a9": {
 "first": "2026-10-01",
@@ -8534,6 +11094,26 @@
 "fp": "023de56de32baf0e",
 "lastmod": "2026-11-06"
 },
+"/papeete/services-aux-entreprises-b2b/tahitienne-de-secteurs-publics": {
+"first": "2026-12-24",
+"fp": "9ab7855cd36fe091",
+"lastmod": "2026-12-24"
+},
+"/papeete/services-aux-entreprises-b2b/te-rama": {
+"first": "2026-12-24",
+"fp": "b44255e6e2abfa92",
+"lastmod": "2026-12-24"
+},
+"/papeete/services-aux-entreprises-b2b/technival": {
+"first": "2026-12-24",
+"fp": "1b0c40bb31c86358",
+"lastmod": "2026-12-24"
+},
+"/papeete/services-aux-entreprises-b2b/teikidev": {
+"first": "2026-12-24",
+"fp": "6244a1baabc38da0",
+"lastmod": "2026-12-24"
+},
 "/papeete/services-aux-entreprises-b2b/temana-import": {
 "first": "2026-10-01",
 "fp": "fe4016c798e04034",
@@ -8543,6 +11123,11 @@
 "first": "2026-10-01",
 "fp": "b763f2606252f264",
 "lastmod": "2026-11-06"
+},
+"/papeete/services-aux-entreprises-b2b/webmaid": {
+"first": "2026-12-24",
+"fp": "692c85711a62fa53",
+"lastmod": "2026-12-24"
 },
 "/papeete/services-pour-la-maison": {
 "first": "2026-10-14",
@@ -8579,15 +11164,30 @@
 "fp": "6b78873ca3eece3f",
 "lastmod": "2026-11-06"
 },
+"/papeete/shopping-artisanat/centre-vaima": {
+"first": "2026-12-24",
+"fp": "d962f4b3e22fa97f",
+"lastmod": "2026-12-24"
+},
 "/papeete/shopping-artisanat/cicorella-designer": {
 "first": "2026-10-01",
 "fp": "0ff58e126e24964b",
 "lastmod": "2026-11-06"
 },
+"/papeete/shopping-artisanat/ecash": {
+"first": "2026-12-24",
+"fp": "a8bccaa7c314d16f",
+"lastmod": "2026-12-24"
+},
 "/papeete/shopping-artisanat/enzor-bijouterie": {
 "first": "2026-10-01",
 "fp": "72bda96ca2abc398",
 "lastmod": "2026-11-06"
+},
+"/papeete/shopping-artisanat/fitnessboutique-papeete": {
+"first": "2026-12-24",
+"fp": "6e5de2f23ff23cae",
+"lastmod": "2026-12-24"
 },
 "/papeete/shopping-artisanat/flyingcloud-swim-tahiti": {
 "first": "2026-10-01",
@@ -8603,6 +11203,11 @@
 "first": "2026-10-01",
 "fp": "5839fdf718706b60",
 "lastmod": "2026-11-06"
+},
+"/papeete/shopping-artisanat/kili-corner": {
+"first": "2026-12-24",
+"fp": "a215fe12fda1b6c4",
+"lastmod": "2026-12-24"
 },
 "/papeete/shopping-artisanat/l-escale-de-tahiti-maite-curios": {
 "first": "2026-10-01",
@@ -8624,6 +11229,41 @@
 "fp": "836806713c177c5a",
 "lastmod": "2026-11-06"
 },
+"/papeete/shopping-artisanat/mandala-tree": {
+"first": "2026-12-24",
+"fp": "5e4fc7f73ceb2f55",
+"lastmod": "2026-12-24"
+},
+"/papeete/shopping-artisanat/manua-exquisite-art": {
+"first": "2026-12-24",
+"fp": "700a046c75dda484",
+"lastmod": "2026-12-24"
+},
+"/papeete/shopping-artisanat/matira-cr%c3%a9ation": {
+"first": "2026-12-24",
+"fp": "149083c0624d88bd",
+"lastmod": "2026-12-24"
+},
+"/papeete/shopping-artisanat/mihiarii-pearls": {
+"first": "2026-12-24",
+"fp": "11b1e0330da37120",
+"lastmod": "2026-12-24"
+},
+"/papeete/shopping-artisanat/natural-shop-tahiti": {
+"first": "2026-12-24",
+"fp": "50df68de43d67261",
+"lastmod": "2026-12-24"
+},
+"/papeete/shopping-artisanat/next-technologies": {
+"first": "2026-12-24",
+"fp": "00bb142ce2e6b483",
+"lastmod": "2026-12-24"
+},
+"/papeete/shopping-artisanat/noa-noa-pearls-gems": {
+"first": "2026-12-24",
+"fp": "f74a6eef69462da4",
+"lastmod": "2026-12-24"
+},
 "/papeete/shopping-artisanat/odyssey-tahiti": {
 "first": "2026-10-01",
 "fp": "446491fce2a8f919",
@@ -8633,6 +11273,16 @@
 "first": "2026-10-01",
 "fp": "ea1d3f1779c109a6",
 "lastmod": "2026-11-06"
+},
+"/papeete/shopping-artisanat/parfumerie-pat-and-val": {
+"first": "2026-12-24",
+"fp": "44026e31bbcac07a",
+"lastmod": "2026-12-24"
+},
+"/papeete/shopping-artisanat/r%c3%a9va-cr%c3%a9ations": {
+"first": "2026-12-24",
+"fp": "d93d0359e7691003",
+"lastmod": "2026-12-24"
 },
 "/papeete/shopping-artisanat/robert-wan-pearl-museum": {
 "first": "2026-10-01",
@@ -8644,10 +11294,25 @@
 "fp": "b14e59a1dd471f40",
 "lastmod": "2026-11-06"
 },
+"/papeete/shopping-artisanat/synergie-%c3%a9quipement": {
+"first": "2026-12-24",
+"fp": "11a7ad0668a81bd8",
+"lastmod": "2026-12-24"
+},
+"/papeete/shopping-artisanat/tahiti-distribution": {
+"first": "2026-12-24",
+"fp": "ffd4b0f3ac103c8d",
+"lastmod": "2026-12-24"
+},
 "/papeete/shopping-artisanat/tahiti-pearl-market": {
 "first": "2026-10-01",
 "fp": "ce888b363b2aa2fa",
 "lastmod": "2026-11-06"
+},
+"/papeete/shopping-artisanat/tahiti-services-informatique": {
+"first": "2026-12-24",
+"fp": "7136c64398063656",
+"lastmod": "2026-12-24"
 },
 "/papeete/shopping-artisanat/the-boardhouse-tahiti": {
 "first": "2026-10-01",
@@ -8658,6 +11323,11 @@
 "first": "2026-10-01",
 "fp": "0e3311f3e3d9ff41",
 "lastmod": "2026-11-06"
+},
+"/papeete/shopping-artisanat/vaima-perles": {
+"first": "2026-12-24",
+"fp": "3c4baaa15f7c9d63",
+"lastmod": "2026-12-24"
 },
 "/papeete/sports-fitness": {
 "first": "2026-10-14",
@@ -8719,10 +11389,20 @@
 "fp": "215f914e119eb45d",
 "lastmod": "2026-11-06"
 },
+"/papeete/transport-vehicules/e-ride-tahiti": {
+"first": "2026-12-24",
+"fp": "10af9f59fd92bdf5",
+"lastmod": "2026-12-24"
+},
 "/papeete/transport-vehicules/equip-auto": {
 "first": "2026-10-01",
 "fp": "d2e50c5f2e003e1b",
 "lastmod": "2026-11-06"
+},
+"/papeete/transport-vehicules/garage-bambou": {
+"first": "2026-12-24",
+"fp": "63ec4b2aa5ef1618",
+"lastmod": "2026-12-24"
 },
 "/papeete/transport-vehicules/groupe-sodiva-occasions": {
 "first": "2026-10-01",
@@ -8734,10 +11414,25 @@
 "fp": "1be72dd8770e5b40",
 "lastmod": "2026-11-06"
 },
+"/papeete/transport-vehicules/motor-bike-center": {
+"first": "2026-12-24",
+"fp": "c8e171462bcadee3",
+"lastmod": "2026-12-24"
+},
 "/papeete/transport-vehicules/nautisport": {
 "first": "2026-10-01",
 "fp": "3846c72a38f950e2",
 "lastmod": "2026-11-06"
+},
+"/papeete/transport-vehicules/oc%c3%a9anie-pneus": {
+"first": "2026-12-24",
+"fp": "7670ac2f81585995",
+"lastmod": "2026-12-24"
+},
+"/papeete/transport-vehicules/pacific-cycles": {
+"first": "2026-12-24",
+"fp": "29847c05bdd2027d",
+"lastmod": "2026-12-24"
 },
 "/papeete/transport-vehicules/pieces-auto-center": {
 "first": "2026-10-01",
@@ -8774,6 +11469,11 @@
 "fp": "53037009d51633e3",
 "lastmod": "2026-11-06"
 },
+"/papeete/transport-vehicules/tahiti-pneus": {
+"first": "2026-12-24",
+"fp": "02075892131aff1d",
+"lastmod": "2026-12-24"
+},
 "/papeete/transport-vehicules/tahiti-rent": {
 "first": "2026-10-01",
 "fp": "bd2802e5ddf7e431",
@@ -8799,6 +11499,11 @@
 "fp": "82a3b2da308de7da",
 "lastmod": "2026-11-06"
 },
+"/papeete/transport-vehicules/tuatea-ferries-apetahi-express-et-tauati-ferry": {
+"first": "2026-12-24",
+"fp": "ee0a6d1edb8e583f",
+"lastmod": "2026-12-24"
+},
 "/papeete/transport-vehicules/vaeara-i": {
 "first": "2026-10-01",
 "fp": "47d6f70be93e45db",
@@ -8809,10 +11514,20 @@
 "fp": "c77e7e4bef235d7a",
 "lastmod": "2026-11-06"
 },
+"/papeete/veterinaires-soins-animaliers": {
+"first": "2026-12-24",
+"fp": "92068493dec9d7b5",
+"lastmod": "2026-12-24"
+},
 "/papeete/vie-publique-communaute": {
 "first": "2026-10-14",
 "fp": "27adab92a0f3a906",
 "lastmod": "2026-11-06"
+},
+"/papeete/vie-publique-communaute/association-des-plaisanciers-en-polyn%c3%a9sie": {
+"first": "2026-12-24",
+"fp": "550589df9a0f35f5",
+"lastmod": "2026-12-24"
 },
 "/papeete/vie-publique-communaute/association-face-polyn%c3%a9sie-fran%c3%a7aise": {
 "first": "2026-10-01",
@@ -8859,10 +11574,20 @@
 "fp": "04c63fa4f6fe826e",
 "lastmod": "2026-11-06"
 },
+"/papeete/vie-publique-communaute/fifo-tahiti": {
+"first": "2026-12-24",
+"fp": "131f908cf39ccd92",
+"lastmod": "2026-12-24"
+},
 "/papeete/vie-publique-communaute/haut-commissariat-de-la-r%c3%a9publique": {
 "first": "2026-10-01",
 "fp": "dc722da63d64079e",
 "lastmod": "2026-11-06"
+},
+"/papeete/vie-publique-communaute/initiative-polyn%c3%a9sie-fran%c3%a7aise": {
+"first": "2026-12-24",
+"fp": "14de1886bb6ebdad",
+"lastmod": "2026-12-24"
 },
 "/papeete/vie-publique-communaute/mairie-de-papeete": {
 "first": "2026-10-01",
@@ -8894,11 +11619,6 @@
 "fp": "e9ba54875efd1a7f",
 "lastmod": "2026-11-06"
 },
-"/papenoo": {
-"first": "2026-10-31",
-"fp": "b211c370946bdb44",
-"lastmod": "2026-11-06"
-},
 "/papenoo/activites-loisirs": {
 "first": "2026-10-14",
 "fp": "7725b2e3c32c8b43",
@@ -8917,11 +11637,6 @@
 "/papenoo/activites-nautiques": {
 "first": "2026-10-14",
 "fp": "0ee0d34fea3e9022",
-"lastmod": "2026-11-06"
-},
-"/parea": {
-"first": "2026-10-31",
-"fp": "92aca6a29d1ad5fa",
 "lastmod": "2026-11-06"
 },
 "/parea/mode-accessoires": {
@@ -8969,6 +11684,21 @@
 "fp": "8fb38a4ebb7d63b7",
 "lastmod": "2026-11-06"
 },
+"/pirae/activites-loisirs": {
+"first": "2026-12-24",
+"fp": "3a24098308437806",
+"lastmod": "2026-12-24"
+},
+"/pirae/activites-loisirs/tahiti-plong%c3%a9e-passion": {
+"first": "2026-12-24",
+"fp": "a48e758225a1c163",
+"lastmod": "2026-12-24"
+},
+"/pirae/activites-nautiques": {
+"first": "2026-12-24",
+"fp": "858e6b3c93da7c89",
+"lastmod": "2026-12-24"
+},
 "/pirae/architectes-bureaux-d-etudes": {
 "first": "2026-10-14",
 "fp": "6ea907cfd956de75",
@@ -8979,10 +11709,20 @@
 "fp": "e87a7ca2d8697628",
 "lastmod": "2026-11-06"
 },
+"/pirae/assurances": {
+"first": "2026-12-24",
+"fp": "235482ed119832ee",
+"lastmod": "2026-12-24"
+},
 "/pirae/beaute-bien-etre": {
 "first": "2026-10-14",
 "fp": "d1cd7abafed85d65",
 "lastmod": "2026-11-06"
+},
+"/pirae/beaute-bien-etre/lm-diffusion": {
+"first": "2026-12-24",
+"fp": "f44aa2aebdd88435",
+"lastmod": "2026-12-24"
 },
 "/pirae/beaute-bien-etre/villa-spa-tahiti": {
 "first": "2026-10-01",
@@ -9029,10 +11769,30 @@
 "fp": "a2d7643586594990",
 "lastmod": "2026-11-06"
 },
+"/pirae/equipement-industriel-btp": {
+"first": "2026-12-24",
+"fp": "9a45ef1a650154fa",
+"lastmod": "2026-12-24"
+},
 "/pirae/etablissements-scolaires": {
 "first": "2026-10-14",
 "fp": "84a76b2763081172",
 "lastmod": "2026-11-06"
+},
+"/pirae/hebergement-sejour": {
+"first": "2026-12-24",
+"fp": "5b2641dbe3a83e31",
+"lastmod": "2026-12-24"
+},
+"/pirae/hebergement-sejour/pension-pare-lodge": {
+"first": "2026-12-24",
+"fp": "9e1e30386435a0e4",
+"lastmod": "2026-12-24"
+},
+"/pirae/imprimerie-signaletique": {
+"first": "2026-12-24",
+"fp": "c59887d42a78579a",
+"lastmod": "2026-12-24"
 },
 "/pirae/instituts-de-beaute-spa": {
 "first": "2026-10-14",
@@ -9054,15 +11814,35 @@
 "fp": "ebfdd38a1cc32dc3",
 "lastmod": "2026-11-06"
 },
+"/pirae/maison-habitat/tikitea": {
+"first": "2026-12-24",
+"fp": "69701fecc6eb7862",
+"lastmod": "2026-12-24"
+},
 "/pirae/maison-habitat/yohann-florentin-architecte": {
 "first": "2026-10-01",
 "fp": "fb412bb75b482e5b",
 "lastmod": "2026-11-06"
 },
+"/pirae/pensions-de-famille": {
+"first": "2026-12-24",
+"fp": "69fd577c22389ec4",
+"lastmod": "2026-12-24"
+},
 "/pirae/petite-enfance": {
 "first": "2026-10-14",
 "fp": "291ec7606b8781fe",
 "lastmod": "2026-11-06"
+},
+"/pirae/pharmacies-laboratoires": {
+"first": "2026-12-24",
+"fp": "8ebf5e29d04862de",
+"lastmod": "2026-12-24"
+},
+"/pirae/photographes-videastes": {
+"first": "2026-12-24",
+"fp": "d16930cad2bb9f1b",
+"lastmod": "2026-12-24"
 },
 "/pirae/pizzeria": {
 "first": "2026-10-14",
@@ -9079,6 +11859,11 @@
 "fp": "739c13c6dc89a593",
 "lastmod": "2026-11-06"
 },
+"/pirae/restauration-alimentation/hyper-u-pirae": {
+"first": "2026-12-24",
+"fp": "6ac4d5f54e60d147",
+"lastmod": "2026-12-24"
+},
 "/pirae/restauration-alimentation/jojo-pizza-pirae": {
 "first": "2026-10-01",
 "fp": "c4b6ce051861bb55",
@@ -9094,6 +11879,16 @@
 "fp": "aeabb873fdb338bc",
 "lastmod": "2026-11-06"
 },
+"/pirae/restauration-alimentation/obelv%c3%a9d%c3%a8re": {
+"first": "2026-12-24",
+"fp": "6584abe6bd4b8261",
+"lastmod": "2026-12-24"
+},
+"/pirae/restauration-alimentation/roulotte-tinihau": {
+"first": "2026-12-24",
+"fp": "f1ea18e0a7eb9abc",
+"lastmod": "2026-12-24"
+},
 "/pirae/restauration-alimentation/white-restaurant": {
 "first": "2026-10-01",
 "fp": "1cf950eeb80ae12d",
@@ -9103,6 +11898,56 @@
 "first": "2026-10-01",
 "fp": "670440fe2dc053cd",
 "lastmod": "2026-11-06"
+},
+"/pirae/roulottes-snacks": {
+"first": "2026-12-24",
+"fp": "4ecb3fd66cc4440c",
+"lastmod": "2026-12-24"
+},
+"/pirae/sante-medecine": {
+"first": "2026-12-24",
+"fp": "c0167d8b7fc4dc98",
+"lastmod": "2026-12-24"
+},
+"/pirae/sante-medecine/distri-club-m%c3%a9dical-tahiti": {
+"first": "2026-12-24",
+"fp": "601223c3172dedbd",
+"lastmod": "2026-12-24"
+},
+"/pirae/services-aux-entreprises-b2b": {
+"first": "2026-12-24",
+"fp": "890da48add5beb43",
+"lastmod": "2026-12-24"
+},
+"/pirae/services-aux-entreprises-b2b/%c3%a9talage-kit-tahiti": {
+"first": "2026-12-24",
+"fp": "dc067938c4b61227",
+"lastmod": "2026-12-24"
+},
+"/pirae/services-aux-entreprises-b2b/blackstone": {
+"first": "2026-12-24",
+"fp": "01eb7c09d191a84b",
+"lastmod": "2026-12-24"
+},
+"/pirae/services-aux-entreprises-b2b/cegelec-polyn%c3%a9sie": {
+"first": "2026-12-24",
+"fp": "cecc5c239d928ff5",
+"lastmod": "2026-12-24"
+},
+"/pirae/services-aux-entreprises-b2b/clart%c3%a9-cr%c3%a9ation": {
+"first": "2026-12-24",
+"fp": "f81863ff9db8861f",
+"lastmod": "2026-12-24"
+},
+"/pirae/services-aux-entreprises-b2b/polyn%c3%a9sie-assurances": {
+"first": "2026-12-24",
+"fp": "072cd4f4f9a4ef4b",
+"lastmod": "2026-12-24"
+},
+"/pirae/services-pour-la-maison": {
+"first": "2026-12-24",
+"fp": "c3d43fd520fc3f61",
+"lastmod": "2026-12-24"
 },
 "/pirae/vie-publique-communaute": {
 "first": "2026-10-14",
@@ -9144,6 +11989,11 @@
 "fp": "d8e3984f1a1da6a5",
 "lastmod": "2026-11-27"
 },
+"/polyn%c3%a9sie-fran%c3%a7aise/taravao/services-aux-entreprises-b2b/niua-web-agency": {
+"first": "2026-12-24",
+"fp": "8808bc43431c8083",
+"lastmod": "2026-12-24"
+},
 "/polynesie-francaise/faaa/sante-medecine/cabinet-dr-daniel-carnio": {
 "first": "2026-11-06",
 "fp": "2afd2e6101d30eb3",
@@ -9179,6 +12029,11 @@
 "fp": "f2da4fce090f3b06",
 "lastmod": "2026-11-06"
 },
+"/punaauia/activites-loisirs/atae-tahiti": {
+"first": "2026-12-24",
+"fp": "bcfb82af044e1a26",
+"lastmod": "2026-12-24"
+},
 "/punaauia/activites-loisirs/complexe-sportif-a-s-phenix": {
 "first": "2026-10-01",
 "fp": "6c65e5cb8e8dca9a",
@@ -9189,25 +12044,105 @@
 "fp": "499a911ec79ceea3",
 "lastmod": "2026-11-06"
 },
+"/punaauia/activites-loisirs/fluid-plong%c3%a9e-tahiti": {
+"first": "2026-12-24",
+"fp": "2ee5dc1b22040682",
+"lastmod": "2026-12-24"
+},
+"/punaauia/activites-loisirs/legends-travel-group": {
+"first": "2026-12-24",
+"fp": "82ea3cf9969d88d9",
+"lastmod": "2026-12-24"
+},
 "/punaauia/activites-loisirs/musee-de-tahiti-et-des-iles": {
 "first": "2026-10-01",
 "fp": "ab06545c6a8e60d6",
 "lastmod": "2026-11-06"
+},
+"/punaauia/activites-loisirs/tahiti-dive-management": {
+"first": "2026-12-24",
+"fp": "b1f1acede4698d04",
+"lastmod": "2026-12-24"
+},
+"/punaauia/activites-loisirs/tahiti-dream-tours": {
+"first": "2026-12-24",
+"fp": "c71d12e4661ce15e",
+"lastmod": "2026-12-24"
+},
+"/punaauia/activites-loisirs/tahiti-fish-in-a-barrel": {
+"first": "2026-12-24",
+"fp": "a3c8311da0b5364c",
+"lastmod": "2026-12-24"
+},
+"/punaauia/activites-loisirs/tahiti-freediving": {
+"first": "2026-12-24",
+"fp": "19eb7cd722451bba",
+"lastmod": "2026-12-24"
+},
+"/punaauia/activites-loisirs/tahiti-reva-trek": {
+"first": "2026-12-24",
+"fp": "78ba2fc46ac669b4",
+"lastmod": "2026-12-24"
+},
+"/punaauia/activites-loisirs/tahiti-snorkeling-and-whale-tour": {
+"first": "2026-12-24",
+"fp": "d34d04f69fdeaa1d",
+"lastmod": "2026-12-24"
+},
+"/punaauia/activites-loisirs/tahiti-trip-fishing": {
+"first": "2026-12-24",
+"fp": "4fe11cf3dd5385e2",
+"lastmod": "2026-12-24"
+},
+"/punaauia/activites-loisirs/te-moana-diving-pass": {
+"first": "2026-12-24",
+"fp": "90bcacd65792595a",
+"lastmod": "2026-12-24"
+},
+"/punaauia/activites-loisirs/training-factory-tahiti": {
+"first": "2026-12-24",
+"fp": "1efb83941b925b83",
+"lastmod": "2026-12-24"
 },
 "/punaauia/activites-nautiques": {
 "first": "2026-10-14",
 "fp": "6447beaa8adac8cf",
 "lastmod": "2026-11-06"
 },
+"/punaauia/activites-terrestres": {
+"first": "2026-12-24",
+"fp": "7681344444593a6c",
+"lastmod": "2026-12-24"
+},
+"/punaauia/agences-de-voyage": {
+"first": "2026-12-24",
+"fp": "82d92c1f7d081981",
+"lastmod": "2026-12-24"
+},
 "/punaauia/associations-ong": {
 "first": "2026-10-14",
 "fp": "da098e868fc5a51f",
 "lastmod": "2026-11-06"
 },
+"/punaauia/assurances": {
+"first": "2026-12-24",
+"fp": "9beaa58c68eeee9c",
+"lastmod": "2026-12-24"
+},
+"/punaauia/automobile-nautisme": {
+"first": "2026-12-24",
+"fp": "ea7fb3ac6eecbcee",
+"lastmod": "2026-12-24"
+},
 "/punaauia/beaute-bien-etre": {
 "first": "2026-10-14",
 "fp": "11b9357b29c9c0ff",
 "lastmod": "2026-11-06"
+},
+"/punaauia/beaute-bien-etre/aukara-tattoo": {
+"first": "2026-12-24",
+"fp": "32ab4db790bd8e26",
+"lastmod": "2026-12-24"
 },
 "/punaauia/beaute-bien-etre/camille-albane-tahiti": {
 "first": "2026-10-01",
@@ -9258,6 +12193,11 @@
 "first": "2026-10-01",
 "fp": "afaa38e471d3f434",
 "lastmod": "2026-11-06"
+},
+"/punaauia/education-formation/cnam-polyn%c3%a9sie": {
+"first": "2026-12-24",
+"fp": "e6a38310414fa9a6",
+"lastmod": "2026-12-24"
 },
 "/punaauia/education-formation/coll%c3%a8ge-de-punaauia": {
 "first": "2026-10-01",
@@ -9334,6 +12274,36 @@
 "fp": "6533f80124b69c4e",
 "lastmod": "2026-11-06"
 },
+"/punaauia/hebergement-sejour/ninamu-pearl": {
+"first": "2026-12-24",
+"fp": "4c04e89c215c6ec9",
+"lastmod": "2026-12-24"
+},
+"/punaauia/hebergement-sejour/pension-de-la-plage": {
+"first": "2026-12-24",
+"fp": "db316ad50691d633",
+"lastmod": "2026-12-24"
+},
+"/punaauia/hebergement-sejour/pension-ylang-ylang": {
+"first": "2026-12-24",
+"fp": "e7c6a9a2bd16a5be",
+"lastmod": "2026-12-24"
+},
+"/punaauia/hebergement-sejour/relais-fenua": {
+"first": "2026-12-24",
+"fp": "1f1e6a344e5a3903",
+"lastmod": "2026-12-24"
+},
+"/punaauia/hebergement-sejour/tahiti-lagoon-resort": {
+"first": "2026-12-24",
+"fp": "845ee76d3c6eac2f",
+"lastmod": "2026-12-24"
+},
+"/punaauia/hebergement-sejour/tiki-h%c3%b4tel": {
+"first": "2026-12-24",
+"fp": "bd9678d79654e7bb",
+"lastmod": "2026-12-24"
+},
 "/punaauia/hotels-resorts": {
 "first": "2026-10-14",
 "fp": "0b21e2af7b9f1055",
@@ -9359,6 +12329,16 @@
 "fp": "5e44baf548df2397",
 "lastmod": "2026-11-06"
 },
+"/punaauia/maison-habitat/actisol": {
+"first": "2026-12-24",
+"fp": "219da4627f215a4c",
+"lastmod": "2026-12-24"
+},
+"/punaauia/maison-habitat/conexun": {
+"first": "2026-12-24",
+"fp": "9a0b25cc57e55f32",
+"lastmod": "2026-12-24"
+},
 "/punaauia/maison-habitat/egs-electricite": {
 "first": "2026-10-01",
 "fp": "4c948a146e10399d",
@@ -9383,6 +12363,16 @@
 "first": "2026-10-14",
 "fp": "66bca8b997d41777",
 "lastmod": "2026-11-06"
+},
+"/punaauia/pensions-de-famille": {
+"first": "2026-12-24",
+"fp": "495f1c95427db7ff",
+"lastmod": "2026-12-24"
+},
+"/punaauia/perles-bijoux": {
+"first": "2026-12-24",
+"fp": "f4cb4e3d4566e522",
+"lastmod": "2026-12-24"
 },
 "/punaauia/petite-enfance": {
 "first": "2026-10-14",
@@ -9474,6 +12464,11 @@
 "fp": "1407a9f73b56df6b",
 "lastmod": "2026-11-06"
 },
+"/punaauia/restauration-alimentation/pizza-braise": {
+"first": "2026-12-24",
+"fp": "414af845d3ae1848",
+"lastmod": "2026-12-24"
+},
 "/punaauia/restauration-alimentation/poke-bar-ii": {
 "first": "2026-10-01",
 "fp": "dd4e593f134456e3",
@@ -9539,6 +12534,11 @@
 "fp": "de01a375212ff35e",
 "lastmod": "2026-11-06"
 },
+"/punaauia/services-aux-entreprises-b2b/axa-punaauia-tamanu": {
+"first": "2026-12-24",
+"fp": "81ee01b485ce2897",
+"lastmod": "2026-12-24"
+},
 "/punaauia/services-aux-entreprises-b2b/paulina-cadoret-photography-film": {
 "first": "2026-10-01",
 "fp": "1821c962e793aa9b",
@@ -9594,15 +12594,40 @@
 "fp": "113248a554f63b2e",
 "lastmod": "2026-11-06"
 },
+"/punaauia/shopping-artisanat/inspir-tahiti": {
+"first": "2026-12-24",
+"fp": "7d106fd6adddf687",
+"lastmod": "2026-12-24"
+},
+"/punaauia/shopping-artisanat/les-tr%c3%a9sors-de-nanas": {
+"first": "2026-12-24",
+"fp": "0bd969ead9a6c1e0",
+"lastmod": "2026-12-24"
+},
 "/punaauia/shopping-artisanat/olympians-sport-tamanu": {
 "first": "2026-10-01",
 "fp": "7747fb1c6df04672",
 "lastmod": "2026-11-06"
 },
+"/punaauia/shopping-artisanat/rau-hotu-tahiti": {
+"first": "2026-12-24",
+"fp": "b466a007a98f4cac",
+"lastmod": "2026-12-24"
+},
+"/punaauia/shopping-artisanat/sweet-home-tahiti": {
+"first": "2026-12-24",
+"fp": "adf0973f96d962d2",
+"lastmod": "2026-12-24"
+},
 "/punaauia/sports-fitness": {
 "first": "2026-10-14",
 "fp": "eb66679d91ec6fb5",
 "lastmod": "2026-11-06"
+},
+"/punaauia/tatouage-piercing": {
+"first": "2026-12-24",
+"fp": "7df7a56ca5b75adf",
+"lastmod": "2026-12-24"
 },
 "/punaauia/taxis-vtc": {
 "first": "2026-10-14",
@@ -9619,10 +12644,35 @@
 "fp": "de4b884a125ca65e",
 "lastmod": "2026-11-06"
 },
+"/punaauia/transport-vehicules/ab-cars-location": {
+"first": "2026-12-24",
+"fp": "1564b3b87fa28147",
+"lastmod": "2026-12-24"
+},
+"/punaauia/transport-vehicules/auto-express-tahiti": {
+"first": "2026-12-24",
+"fp": "8532eb158d22808b",
+"lastmod": "2026-12-24"
+},
 "/punaauia/transport-vehicules/drive-tahiti": {
 "first": "2026-10-01",
 "fp": "a9c9022e478925db",
 "lastmod": "2026-11-06"
+},
+"/punaauia/transport-vehicules/econo-pi%c3%a8ces-auto": {
+"first": "2026-12-24",
+"fp": "7c28aee8bcb34f5f",
+"lastmod": "2026-12-24"
+},
+"/punaauia/transport-vehicules/holiven-detailing-center": {
+"first": "2026-12-24",
+"fp": "e7a3b0c2b54c51f7",
+"lastmod": "2026-12-24"
+},
+"/punaauia/transport-vehicules/marine-supplies": {
+"first": "2026-12-24",
+"fp": "6a2e34d40482c61b",
+"lastmod": "2026-12-24"
 },
 "/punaauia/transport-vehicules/tahiti-private-services": {
 "first": "2026-10-01",
@@ -9659,40 +12709,235 @@
 "fp": "ef62aab7ce1a6d4d",
 "lastmod": "2026-11-06"
 },
+"/raiatea/activites-loisirs": {
+"first": "2026-12-24",
+"fp": "b9c4ad368f48a5bf",
+"lastmod": "2026-12-24"
+},
+"/raiatea/activites-loisirs/arii-moana-tours": {
+"first": "2026-12-24",
+"fp": "298179586760c5e0",
+"lastmod": "2026-12-24"
+},
+"/raiatea/activites-loisirs/aroha-exp%c3%a9rience": {
+"first": "2026-12-24",
+"fp": "fe85374299a3e51a",
+"lastmod": "2026-12-24"
+},
+"/raiatea/activites-loisirs/blue-dream-xperience": {
+"first": "2026-12-24",
+"fp": "4177711b2c9d54d5",
+"lastmod": "2026-12-24"
+},
+"/raiatea/activites-loisirs/h%c3%a9misph%c3%a8re-sub": {
+"first": "2026-12-24",
+"fp": "250d99b61ef04f06",
+"lastmod": "2026-12-24"
+},
+"/raiatea/activites-loisirs/iriatai-excursions": {
+"first": "2026-12-24",
+"fp": "70766e5751a4b688",
+"lastmod": "2026-12-24"
+},
+"/raiatea/activites-loisirs/lexcursion-bleue": {
+"first": "2026-12-24",
+"fp": "b3211575d90663dc",
+"lastmod": "2026-12-24"
+},
+"/raiatea/activites-loisirs/paddle-sports": {
+"first": "2026-12-24",
+"fp": "ae5479b3b17ca3a8",
+"lastmod": "2026-12-24"
+},
+"/raiatea/activites-loisirs/raiatea-explorer": {
+"first": "2026-12-24",
+"fp": "0f9748ca4ec377c7",
+"lastmod": "2026-12-24"
+},
+"/raiatea/activites-loisirs/tahiti-yacht-charter": {
+"first": "2026-12-24",
+"fp": "933b2562a8c6b2ff",
+"lastmod": "2026-12-24"
+},
+"/raiatea/activites-loisirs/te-mara-nui-plong%c3%a9e": {
+"first": "2026-12-24",
+"fp": "38de8b5671012441",
+"lastmod": "2026-12-24"
+},
+"/raiatea/activites-nautiques": {
+"first": "2026-12-24",
+"fp": "925ff80b2f90ccd6",
+"lastmod": "2026-12-24"
+},
+"/raiatea/assurances": {
+"first": "2026-12-24",
+"fp": "18e1f962e6c41da8",
+"lastmod": "2026-12-24"
+},
 "/raiatea/automobile-nautisme": {
 "first": "2026-10-14",
 "fp": "81c09e08607656a4",
 "lastmod": "2026-11-06"
+},
+"/raiatea/culture-decouverte": {
+"first": "2026-12-24",
+"fp": "0ad86f77e12e7479",
+"lastmod": "2026-12-24"
 },
 "/raiatea/hebergement-sejour": {
 "first": "2026-10-14",
 "fp": "9664e6253fb67b9c",
 "lastmod": "2026-11-06"
 },
+"/raiatea/hebergement-sejour/fare-noa-noa": {
+"first": "2026-12-24",
+"fp": "c29aa17dbdaa470e",
+"lastmod": "2026-12-24"
+},
+"/raiatea/hebergement-sejour/fare-tihi-moana": {
+"first": "2026-12-24",
+"fp": "5857b8f45e933e9c",
+"lastmod": "2026-12-24"
+},
+"/raiatea/hebergement-sejour/h%c3%b4tel-hinano": {
+"first": "2026-12-24",
+"fp": "8a89b12ef45cfdf8",
+"lastmod": "2026-12-24"
+},
 "/raiatea/hebergement-sejour/opoa-beach-hotel": {
 "first": "2026-10-01",
 "fp": "bb10d54ffd414d5b",
 "lastmod": "2026-11-06"
+},
+"/raiatea/hebergement-sejour/pension-irivai": {
+"first": "2026-12-24",
+"fp": "2f41a172adbc1727",
+"lastmod": "2026-12-24"
+},
+"/raiatea/hebergement-sejour/pension-les-3-cascades": {
+"first": "2026-12-24",
+"fp": "559e69999739bdbb",
+"lastmod": "2026-12-24"
 },
 "/raiatea/hebergement-sejour/raiatea-lodge-hotel": {
 "first": "2026-10-01",
 "fp": "414c17ba0838369e",
 "lastmod": "2026-11-06"
 },
+"/raiatea/hebergement-sejour/sunset-beach-raiatea": {
+"first": "2026-12-24",
+"fp": "6a19cc4aa2f43ff5",
+"lastmod": "2026-12-24"
+},
+"/raiatea/hebergement-sejour/villa-tonoi": {
+"first": "2026-12-24",
+"fp": "f397c2199bf534d0",
+"lastmod": "2026-12-24"
+},
 "/raiatea/hotels-resorts": {
 "first": "2026-10-14",
 "fp": "f765dc43e0f74eb2",
 "lastmod": "2026-11-06"
+},
+"/raiatea/immobilier": {
+"first": "2026-12-24",
+"fp": "574dc571b14f652c",
+"lastmod": "2026-12-24"
+},
+"/raiatea/location-de-vehicules": {
+"first": "2026-12-24",
+"fp": "30cba1fe031849b0",
+"lastmod": "2026-12-24"
+},
+"/raiatea/locations-saisonnieres": {
+"first": "2026-12-24",
+"fp": "54acdcbd45859787",
+"lastmod": "2026-12-24"
+},
+"/raiatea/maison-habitat": {
+"first": "2026-12-24",
+"fp": "4c7e7dc230041799",
+"lastmod": "2026-12-24"
+},
+"/raiatea/maison-habitat/raiatea-immobilier": {
+"first": "2026-12-24",
+"fp": "fffd13829e31f5ff",
+"lastmod": "2026-12-24"
+},
+"/raiatea/pensions-de-famille": {
+"first": "2026-12-24",
+"fp": "c24e843c9812a0c9",
+"lastmod": "2026-12-24"
+},
+"/raiatea/services-aux-entreprises-b2b": {
+"first": "2026-12-24",
+"fp": "5771649c9851b705",
+"lastmod": "2026-12-24"
+},
+"/raiatea/services-aux-entreprises-b2b/axa-raiatea": {
+"first": "2026-12-24",
+"fp": "45ba001421ff2851",
+"lastmod": "2026-12-24"
 },
 "/raiatea/transport-vehicules": {
 "first": "2026-10-14",
 "fp": "e27c06c86ff7a04f",
 "lastmod": "2026-11-06"
 },
+"/raiatea/transport-vehicules/esland-bike": {
+"first": "2026-12-24",
+"fp": "b4259dee43113c95",
+"lastmod": "2026-12-24"
+},
+"/raiatea/transport-vehicules/marinalu": {
+"first": "2026-12-24",
+"fp": "7102d42e70a710be",
+"lastmod": "2026-12-24"
+},
+"/raiatea/transport-vehicules/raiatea-location": {
+"first": "2026-12-24",
+"fp": "ef5ed546368d0dfe",
+"lastmod": "2026-12-24"
+},
 "/raiatea/transport-vehicules/raiatea-marine": {
 "first": "2026-10-01",
 "fp": "26d903d2477cdd51",
 "lastmod": "2026-11-06"
+},
+"/raivavae": {
+"first": "2026-12-24",
+"fp": "2946a03911da8228",
+"lastmod": "2026-12-24"
+},
+"/raivavae/hebergement-sejour": {
+"first": "2026-12-24",
+"fp": "ee2ae9c148b232f3",
+"lastmod": "2026-12-24"
+},
+"/raivavae/hebergement-sejour/pension-ang%c3%a9lique": {
+"first": "2026-12-24",
+"fp": "e1e6e658af4a1f06",
+"lastmod": "2026-12-24"
+},
+"/raivavae/hebergement-sejour/pension-ataha": {
+"first": "2026-12-24",
+"fp": "bc90bd61565116e3",
+"lastmod": "2026-12-24"
+},
+"/raivavae/hebergement-sejour/pension-chez-linda": {
+"first": "2026-12-24",
+"fp": "fb9710ca5cf99a27",
+"lastmod": "2026-12-24"
+},
+"/raivavae/hebergement-sejour/pension-nuruata": {
+"first": "2026-12-24",
+"fp": "bfb389b1482add02",
+"lastmod": "2026-12-24"
+},
+"/raivavae/pensions-de-famille": {
+"first": "2026-12-24",
+"fp": "e2174f97bb6ad6f2",
+"lastmod": "2026-12-24"
 },
 "/rangiroa": {
 "first": "2026-10-31",
@@ -9704,35 +12949,220 @@
 "fp": "112e7058e423edb1",
 "lastmod": "2026-11-06"
 },
+"/rangiroa/activites-loisirs/ccr-rangiroa": {
+"first": "2026-12-24",
+"fp": "0945f1b7817161ae",
+"lastmod": "2026-12-24"
+},
 "/rangiroa/activites-loisirs/rangiroa-diving-center": {
 "first": "2026-10-01",
 "fp": "5a5e3e5b952e6252",
 "lastmod": "2026-11-06"
+},
+"/rangiroa/activites-loisirs/rangiroa-plong%c3%a9e": {
+"first": "2026-12-24",
+"fp": "7d7fb80d9b15154e",
+"lastmod": "2026-12-24"
 },
 "/rangiroa/activites-loisirs/the-6-passengers": {
 "first": "2026-10-01",
 "fp": "cd438653666693ae",
 "lastmod": "2026-11-06"
 },
+"/rangiroa/activites-loisirs/vin-de-tahiti": {
+"first": "2026-12-24",
+"fp": "0791ce69dd172598",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/activites-loisirs/y-aka-plong%c3%a9e": {
+"first": "2026-12-24",
+"fp": "f4763d760aa0eb4e",
+"lastmod": "2026-12-24"
+},
 "/rangiroa/activites-nautiques": {
 "first": "2026-10-14",
 "fp": "00690c194546e1df",
 "lastmod": "2026-11-06"
+},
+"/rangiroa/automobile-nautisme": {
+"first": "2026-12-24",
+"fp": "99c94688f1e59bef",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/campings-ecolodges": {
+"first": "2026-12-24",
+"fp": "e9d27c7e6438da64",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/culture-decouverte": {
+"first": "2026-12-24",
+"fp": "fb114da7a3c7aab6",
+"lastmod": "2026-12-24"
 },
 "/rangiroa/hebergement-sejour": {
 "first": "2026-10-14",
 "fp": "c5d308bce99b4958",
 "lastmod": "2026-11-06"
 },
+"/rangiroa/hebergement-sejour/fare-hitimoana": {
+"first": "2026-12-24",
+"fp": "bb82c5072b5d119a",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/hebergement-sejour/h%c3%b4tel-maitai-rangiroa": {
+"first": "2026-12-24",
+"fp": "913068c24be88773",
+"lastmod": "2026-12-24"
+},
 "/rangiroa/hebergement-sejour/hotel-kia-ora-resort-spa": {
 "first": "2026-10-01",
 "fp": "5a393bdddb76c490",
 "lastmod": "2026-11-06"
 },
+"/rangiroa/hebergement-sejour/kura-ora-guest-house": {
+"first": "2026-12-24",
+"fp": "20cff454c43b443f",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/hebergement-sejour/le-coconut-lodge": {
+"first": "2026-12-24",
+"fp": "661ca1c7953ab1ab",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/hebergement-sejour/le-m%c3%a9rou-bleu": {
+"first": "2026-12-24",
+"fp": "bdcd70f54904581a",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/hebergement-sejour/les-relais-de-jos%c3%a9phine": {
+"first": "2026-12-24",
+"fp": "09bef5ab748193f0",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/hebergement-sejour/moana-breeze-eco-lodge": {
+"first": "2026-12-24",
+"fp": "879855b7657d5dfa",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/hebergement-sejour/nanua-camping": {
+"first": "2026-12-24",
+"fp": "8fe7ae31a9d714a7",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/hebergement-sejour/pension-bounty": {
+"first": "2026-12-24",
+"fp": "25ed6ff72859dde4",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/hebergement-sejour/pension-c%c3%a9cile": {
+"first": "2026-12-24",
+"fp": "8982a8730f150410",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/hebergement-sejour/pension-chez-taia": {
+"first": "2026-12-24",
+"fp": "64e8519351e69553",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/hebergement-sejour/pension-le-fare-bleu": {
+"first": "2026-12-24",
+"fp": "abe4b59dedec37b0",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/hebergement-sejour/pension-punua-et-moana": {
+"first": "2026-12-24",
+"fp": "3c7970aee2167647",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/hebergement-sejour/pension-tapuheitini-rangiroa-dream": {
+"first": "2026-12-24",
+"fp": "cf98926260c5da4a",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/hebergement-sejour/raira-lagon": {
+"first": "2026-12-24",
+"fp": "07da872eef0dca33",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/hebergement-sejour/rangiroa-bliss": {
+"first": "2026-12-24",
+"fp": "ee1e3f147390a664",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/hebergement-sejour/tevahine-dream": {
+"first": "2026-12-24",
+"fp": "96f3b68636e4aba6",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/hebergement-sejour/tihimani-lodge": {
+"first": "2026-12-24",
+"fp": "32629ec5eef658eb",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/hebergement-sejour/tiputa-lodge": {
+"first": "2026-12-24",
+"fp": "817bd6230f80ff4d",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/hebergement-sejour/vaa-i-te-moana": {
+"first": "2026-12-24",
+"fp": "17f41ffe2ab1eb6f",
+"lastmod": "2026-12-24"
+},
 "/rangiroa/hotels-resorts": {
 "first": "2026-10-14",
 "fp": "9edd804b21d1eaba",
 "lastmod": "2026-11-06"
+},
+"/rangiroa/locations-saisonnieres": {
+"first": "2026-12-24",
+"fp": "936f126ca72fc0bd",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/pensions-de-famille": {
+"first": "2026-12-24",
+"fp": "cd44387479bf3836",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/perles-bijoux": {
+"first": "2026-12-24",
+"fp": "e924a7e709373d66",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/photographes-videastes": {
+"first": "2026-12-24",
+"fp": "85cb42835c4d2881",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/services-aux-entreprises-b2b": {
+"first": "2026-12-24",
+"fp": "ade1a53a973cc9fb",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/services-aux-entreprises-b2b/rangiroa-in-love": {
+"first": "2026-12-24",
+"fp": "b2a47f5631d5dbdf",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/shopping-artisanat": {
+"first": "2026-12-24",
+"fp": "76cd9ff9b6ea096e",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/shopping-artisanat/gauguins-pearl": {
+"first": "2026-12-24",
+"fp": "03a0aecf3c78a96a",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/transport-vehicules": {
+"first": "2026-12-24",
+"fp": "63487578074f9924",
+"lastmod": "2026-12-24"
+},
+"/rangiroa/transport-vehicules/mihiroa-yacht-services": {
+"first": "2026-12-24",
+"fp": "6d54db9a658eeaf1",
+"lastmod": "2026-12-24"
 },
 "/recrutement-interim": {
 "first": "2026-10-01",
@@ -9749,10 +13179,50 @@
 "fp": "93893cd753b5f252",
 "lastmod": "2026-11-06"
 },
+"/rimatara": {
+"first": "2026-12-24",
+"fp": "810997451c51ee04",
+"lastmod": "2026-12-24"
+},
+"/rimatara/hebergement-sejour": {
+"first": "2026-12-24",
+"fp": "f7dfe8f5d8e14cb9",
+"lastmod": "2026-12-24"
+},
+"/rimatara/hebergement-sejour/fare-manini": {
+"first": "2026-12-24",
+"fp": "05b4866ef99adbdd",
+"lastmod": "2026-12-24"
+},
+"/rimatara/pensions-de-famille": {
+"first": "2026-12-24",
+"fp": "75cec1926ab178fc",
+"lastmod": "2026-12-24"
+},
 "/roulottes-snacks": {
 "first": "2026-10-01",
 "fp": "4618cc2563146f11",
 "lastmod": "2026-11-06"
+},
+"/rurutu": {
+"first": "2026-12-24",
+"fp": "8c80828ff1bf0b76",
+"lastmod": "2026-12-24"
+},
+"/rurutu/hebergement-sejour": {
+"first": "2026-12-24",
+"fp": "b4531d93e448d7e8",
+"lastmod": "2026-12-24"
+},
+"/rurutu/hebergement-sejour/vaitumu-village": {
+"first": "2026-12-24",
+"fp": "a847902619481a98",
+"lastmod": "2026-12-24"
+},
+"/rurutu/hotels-resorts": {
+"first": "2026-12-24",
+"fp": "23cd69ac0e54b3f4",
+"lastmod": "2026-12-24"
 },
 "/salles-de-sport-fitness": {
 "first": "2026-10-01",
@@ -9804,6 +13274,31 @@
 "fp": "a3595e96b180df51",
 "lastmod": "2026-11-06"
 },
+"/taha-a/activites-loisirs": {
+"first": "2026-12-24",
+"fp": "c6f1cf1accd53185",
+"lastmod": "2026-12-24"
+},
+"/taha-a/activites-nautiques": {
+"first": "2026-12-24",
+"fp": "6111e9292230675e",
+"lastmod": "2026-12-24"
+},
+"/taha-a/activites-terrestres": {
+"first": "2026-12-24",
+"fp": "5411f16efa6a3ab7",
+"lastmod": "2026-12-24"
+},
+"/taha-a/artisanat-souvenirs": {
+"first": "2026-12-24",
+"fp": "0c72b3c45f42bfa4",
+"lastmod": "2026-12-24"
+},
+"/taha-a/campings-ecolodges": {
+"first": "2026-12-24",
+"fp": "a5f8baf50b26627c",
+"lastmod": "2026-12-24"
+},
 "/taha-a/hebergement-sejour": {
 "first": "2026-10-14",
 "fp": "b7f32d7e9a157035",
@@ -9814,10 +13309,95 @@
 "fp": "2537adc74f8e1b90",
 "lastmod": "2026-11-06"
 },
+"/taha-a/pensions-de-famille": {
+"first": "2026-12-24",
+"fp": "c60da1fc7cf5f128",
+"lastmod": "2026-12-24"
+},
+"/taha-a/shopping-artisanat": {
+"first": "2026-12-24",
+"fp": "605905ebd5cb9b2b",
+"lastmod": "2026-12-24"
+},
+"/tahaa/activites-loisirs/aro-maohi-tours": {
+"first": "2026-12-24",
+"fp": "9f8a6ca595d4b8d0",
+"lastmod": "2026-12-24"
+},
+"/tahaa/activites-loisirs/tahaa-diving": {
+"first": "2026-12-24",
+"fp": "e36cdd48c057ed06",
+"lastmod": "2026-12-24"
+},
+"/tahaa/activites-loisirs/terainui-tours": {
+"first": "2026-12-24",
+"fp": "2b48869b6ddb1b89",
+"lastmod": "2026-12-24"
+},
+"/tahaa/hebergement-sejour/anavai-lodge": {
+"first": "2026-12-24",
+"fp": "c656ced4d5d19bc0",
+"lastmod": "2026-12-24"
+},
+"/tahaa/hebergement-sejour/au-phil-du-temps": {
+"first": "2026-12-24",
+"fp": "ff35b14a4d6592d4",
+"lastmod": "2026-12-24"
+},
+"/tahaa/hebergement-sejour/eden-tahaa": {
+"first": "2026-12-24",
+"fp": "00927f0f8de2579a",
+"lastmod": "2026-12-24"
+},
+"/tahaa/hebergement-sejour/fare-hau-camp": {
+"first": "2026-12-24",
+"fp": "05c3e81e25d9df4d",
+"lastmod": "2026-12-24"
+},
+"/tahaa/hebergement-sejour/fare-pea-iti": {
+"first": "2026-12-24",
+"fp": "f0ee1665f4dd6c8e",
+"lastmod": "2026-12-24"
+},
 "/tahaa/hebergement-sejour/le-taha-a-by-pearl-resorts": {
 "first": "2026-10-01",
 "fp": "6c059c8f32e50632",
 "lastmod": "2026-11-06"
+},
+"/tahaa/hebergement-sejour/moana-beach-tahaa": {
+"first": "2026-12-24",
+"fp": "457c9abbd423f104",
+"lastmod": "2026-12-24"
+},
+"/tahaa/hebergement-sejour/pension-anahata": {
+"first": "2026-12-24",
+"fp": "4560b23d7094b345",
+"lastmod": "2026-12-24"
+},
+"/tahaa/hebergement-sejour/pension-api": {
+"first": "2026-12-24",
+"fp": "980e17cd03cea125",
+"lastmod": "2026-12-24"
+},
+"/tahaa/hebergement-sejour/pension-hibiscus": {
+"first": "2026-12-24",
+"fp": "c7f8bc87c156c2b9",
+"lastmod": "2026-12-24"
+},
+"/tahaa/hebergement-sejour/pension-titaina": {
+"first": "2026-12-24",
+"fp": "e62524d714a87e13",
+"lastmod": "2026-12-24"
+},
+"/tahaa/hebergement-sejour/vahine-private-island": {
+"first": "2026-12-24",
+"fp": "a6dacf16c97c7b85",
+"lastmod": "2026-12-24"
+},
+"/tahaa/shopping-artisanat/domaine-pari-pari": {
+"first": "2026-12-24",
+"fp": "3356d8bcaab5f509",
+"lastmod": "2026-12-24"
 },
 "/tahiti": {
 "first": "2026-10-01",
@@ -9966,8 +13546,8 @@
 },
 "/tahiti/hebergement-sejour/hilton-hotel-tahiti": {
 "first": "2026-10-01",
-"fp": "a245f8fcbe6aee96",
-"lastmod": "2026-11-06"
+"fp": "8a9bca21ee0dbcca",
+"lastmod": "2026-12-24"
 },
 "/tahiti/hebergement-sejour/intercontinental-tahiti-resort-spa": {
 "first": "2026-10-01",
@@ -10089,6 +13669,36 @@
 "fp": "dda14b69bbd210c9",
 "lastmod": "2026-11-06"
 },
+"/taiarapu-est/hebergement-sejour": {
+"first": "2026-12-24",
+"fp": "93096592e02df28d",
+"lastmod": "2026-12-24"
+},
+"/taiarapu-est/hebergement-sejour/fare-arearea": {
+"first": "2026-12-24",
+"fp": "a674d6ad932f9bf7",
+"lastmod": "2026-12-24"
+},
+"/taiarapu-est/hebergement-sejour/punatea-village": {
+"first": "2026-12-24",
+"fp": "377c50b29752b95b",
+"lastmod": "2026-12-24"
+},
+"/taiarapu-est/hebergement-sejour/vai-iti-lodge": {
+"first": "2026-12-24",
+"fp": "fb2e5971bf43ca84",
+"lastmod": "2026-12-24"
+},
+"/taiarapu-est/locations-saisonnieres": {
+"first": "2026-12-24",
+"fp": "69d0a54f40b3a3fa",
+"lastmod": "2026-12-24"
+},
+"/taiarapu-est/pensions-de-famille": {
+"first": "2026-12-24",
+"fp": "b7590ba532334ae2",
+"lastmod": "2026-12-24"
+},
 "/taiarapu-est/restaurants": {
 "first": "2026-10-14",
 "fp": "d880101c6d32db66",
@@ -10109,6 +13719,81 @@
 "fp": "317372bab46ed9f6",
 "lastmod": "2026-11-06"
 },
+"/taiarapu-ouest/activites-loisirs": {
+"first": "2026-12-24",
+"fp": "e4ee64d5d51f27aa",
+"lastmod": "2026-12-24"
+},
+"/taiarapu-ouest/activites-loisirs/tahiti-iti-tour-and-surf": {
+"first": "2026-12-24",
+"fp": "71d8842bb674d063",
+"lastmod": "2026-12-24"
+},
+"/taiarapu-ouest/activites-loisirs/teahupoo-adventures": {
+"first": "2026-12-24",
+"fp": "94b870a2524d543a",
+"lastmod": "2026-12-24"
+},
+"/taiarapu-ouest/activites-nautiques": {
+"first": "2026-12-24",
+"fp": "a5d290be291ae8cb",
+"lastmod": "2026-12-24"
+},
+"/taiarapu-ouest/automobile-nautisme": {
+"first": "2026-12-24",
+"fp": "d2f8663908730b8a",
+"lastmod": "2026-12-24"
+},
+"/taiarapu-ouest/hebergement-sejour": {
+"first": "2026-12-24",
+"fp": "6d4cd476b912f838",
+"lastmod": "2026-12-24"
+},
+"/taiarapu-ouest/hebergement-sejour/bonjouir-lodge-paradise": {
+"first": "2026-12-24",
+"fp": "2db454daec97e21f",
+"lastmod": "2026-12-24"
+},
+"/taiarapu-ouest/hebergement-sejour/havae-stay": {
+"first": "2026-12-24",
+"fp": "2fb1229baab1a110",
+"lastmod": "2026-12-24"
+},
+"/taiarapu-ouest/hebergement-sejour/pension-reva-teahupoo": {
+"first": "2026-12-24",
+"fp": "8f220c3f67867431",
+"lastmod": "2026-12-24"
+},
+"/taiarapu-ouest/hebergement-sejour/tahurai-homestay": {
+"first": "2026-12-24",
+"fp": "1063bb61f4946eb8",
+"lastmod": "2026-12-24"
+},
+"/taiarapu-ouest/hebergement-sejour/te-aa-here": {
+"first": "2026-12-24",
+"fp": "6d7f94f25417b526",
+"lastmod": "2026-12-24"
+},
+"/taiarapu-ouest/hebergement-sejour/terehaunui-teahupoo": {
+"first": "2026-12-24",
+"fp": "58551240466cbace",
+"lastmod": "2026-12-24"
+},
+"/taiarapu-ouest/hebergement-sejour/villa-mitirapa": {
+"first": "2026-12-24",
+"fp": "133066112c89f0d3",
+"lastmod": "2026-12-24"
+},
+"/taiarapu-ouest/locations-saisonnieres": {
+"first": "2026-12-24",
+"fp": "41811d346123dd6a",
+"lastmod": "2026-12-24"
+},
+"/taiarapu-ouest/pensions-de-famille": {
+"first": "2026-12-24",
+"fp": "650c139f96e477c2",
+"lastmod": "2026-12-24"
+},
 "/taiarapu-ouest/restaurants": {
 "first": "2026-10-14",
 "fp": "19587fa4cbe9488c",
@@ -10124,10 +13809,15 @@
 "fp": "a81a120ceeaf4196",
 "lastmod": "2026-11-06"
 },
-"/taiohae": {
-"first": "2026-10-31",
-"fp": "7986cea879136f3b",
-"lastmod": "2026-11-06"
+"/taiarapu-ouest/transport-vehicules": {
+"first": "2026-12-24",
+"fp": "8ceeca28cb946182",
+"lastmod": "2026-12-24"
+},
+"/taiarapu-ouest/transport-vehicules/polyform": {
+"first": "2026-12-24",
+"fp": "9f525d1ae03916bc",
+"lastmod": "2026-12-24"
 },
 "/taiohae/education-formation": {
 "first": "2026-10-14",
@@ -10164,10 +13854,60 @@
 "fp": "91694659c9c896a6",
 "lastmod": "2026-11-06"
 },
+"/taputapuatea/hebergement-sejour": {
+"first": "2026-12-24",
+"fp": "e626d1796e08c638",
+"lastmod": "2026-12-24"
+},
+"/taputapuatea/hebergement-sejour/fare-oviri-lodge": {
+"first": "2026-12-24",
+"fp": "f9ae6dd81f8c3630",
+"lastmod": "2026-12-24"
+},
+"/taputapuatea/hebergement-sejour/h%c3%b4tel-atiapiti": {
+"first": "2026-12-24",
+"fp": "71c50a6df2806656",
+"lastmod": "2026-12-24"
+},
+"/taputapuatea/hotels-resorts": {
+"first": "2026-12-24",
+"fp": "e76ff138363c8ea9",
+"lastmod": "2026-12-24"
+},
+"/taputapuatea/pensions-de-famille": {
+"first": "2026-12-24",
+"fp": "b6480087f24b1235",
+"lastmod": "2026-12-24"
+},
+"/taputapuatea/perles-bijoux": {
+"first": "2026-12-24",
+"fp": "f7ae69d391a496b8",
+"lastmod": "2026-12-24"
+},
+"/taputapuatea/shopping-artisanat": {
+"first": "2026-12-24",
+"fp": "8e59cb4764f8ec4b",
+"lastmod": "2026-12-24"
+},
+"/taputapuatea/shopping-artisanat/vairua-perles": {
+"first": "2026-12-24",
+"fp": "fc733137adaaf265",
+"lastmod": "2026-12-24"
+},
 "/taravao": {
 "first": "2026-10-31",
 "fp": "7d90ef446b0c4b90",
 "lastmod": "2026-11-06"
+},
+"/taravao/activites-loisirs": {
+"first": "2026-12-24",
+"fp": "9e5567672e470e96",
+"lastmod": "2026-12-24"
+},
+"/taravao/activites-loisirs/judo-club-de-taravao": {
+"first": "2026-12-24",
+"fp": "30e25d82437cab0e",
+"lastmod": "2026-12-24"
 },
 "/taravao/artisanat-souvenirs": {
 "first": "2026-10-14",
@@ -10179,10 +13919,20 @@
 "fp": "97996549df12738e",
 "lastmod": "2026-11-06"
 },
+"/taravao/assurances": {
+"first": "2026-12-24",
+"fp": "5155642db2c70da7",
+"lastmod": "2026-12-24"
+},
 "/taravao/automobile-nautisme": {
 "first": "2026-10-14",
 "fp": "4866e886bdd4a7dd",
 "lastmod": "2026-11-06"
+},
+"/taravao/boulangeries-patisseries": {
+"first": "2026-12-24",
+"fp": "9bc6f4ad13337f4f",
+"lastmod": "2026-12-24"
 },
 "/taravao/commerces-magasins": {
 "first": "2026-10-14",
@@ -10229,6 +13979,41 @@
 "fp": "17339d2636475431",
 "lastmod": "2026-11-06"
 },
+"/taravao/hebergement-sejour": {
+"first": "2026-12-24",
+"fp": "5c8ab5d71be308b2",
+"lastmod": "2026-12-24"
+},
+"/taravao/hebergement-sejour/omati-lodge": {
+"first": "2026-12-24",
+"fp": "d6009b7c6315d708",
+"lastmod": "2026-12-24"
+},
+"/taravao/hebergement-sejour/te-mana-lodge": {
+"first": "2026-12-24",
+"fp": "75dc847b5ee9f748",
+"lastmod": "2026-12-24"
+},
+"/taravao/hebergement-sejour/villa-manaora": {
+"first": "2026-12-24",
+"fp": "dd3c5cd20d281718",
+"lastmod": "2026-12-24"
+},
+"/taravao/imprimerie-signaletique": {
+"first": "2026-12-24",
+"fp": "a9aa3b1577640fb0",
+"lastmod": "2026-12-24"
+},
+"/taravao/locations-saisonnieres": {
+"first": "2026-12-24",
+"fp": "4ff1404fcdf5031e",
+"lastmod": "2026-12-24"
+},
+"/taravao/magasins-alimentaires": {
+"first": "2026-12-24",
+"fp": "0d79efe8e1c2831a",
+"lastmod": "2026-12-24"
+},
 "/taravao/maison-habitat": {
 "first": "2026-10-14",
 "fp": "45e870d551068c63",
@@ -10244,10 +14029,40 @@
 "fp": "72a3e526f62cb662",
 "lastmod": "2026-12-17"
 },
+"/taravao/pensions-de-famille": {
+"first": "2026-12-24",
+"fp": "5cec4e24b4f29d2e",
+"lastmod": "2026-12-24"
+},
+"/taravao/restauration-alimentation": {
+"first": "2026-12-24",
+"fp": "f0019e12b0f31ef4",
+"lastmod": "2026-12-24"
+},
+"/taravao/restauration-alimentation/couleur-cacao": {
+"first": "2026-12-24",
+"fp": "aa2a65465aec1ab2",
+"lastmod": "2026-12-24"
+},
+"/taravao/restauration-alimentation/tahitian-tasty": {
+"first": "2026-12-24",
+"fp": "8717859a7b773dae",
+"lastmod": "2026-12-24"
+},
 "/taravao/services-aux-entreprises-b2b": {
 "first": "2026-10-14",
 "fp": "8ea7b544cbbd1c40",
 "lastmod": "2026-11-06"
+},
+"/taravao/services-aux-entreprises-b2b/axa-taravao": {
+"first": "2026-12-24",
+"fp": "e56ebd67581f0fb1",
+"lastmod": "2026-12-24"
+},
+"/taravao/services-aux-entreprises-b2b/bylie": {
+"first": "2026-12-24",
+"fp": "0faf87c63d124fab",
+"lastmod": "2026-12-24"
 },
 "/taravao/services-aux-entreprises-b2b/niua-web-agency": {
 "first": "2026-12-17",
@@ -10274,6 +14089,11 @@
 "fp": "e947f8fdcf6185fd",
 "lastmod": "2026-11-06"
 },
+"/taravao/sports-fitness": {
+"first": "2026-12-24",
+"fp": "4e5505f033aa5792",
+"lastmod": "2026-12-24"
+},
 "/taravao/transport-vehicules": {
 "first": "2026-10-14",
 "fp": "dd02c681b37124d9",
@@ -10299,11 +14119,6 @@
 "fp": "7fef0ff684c1e415",
 "lastmod": "2026-11-06"
 },
-"/taunoa-motu-uta": {
-"first": "2026-10-31",
-"fp": "8e255ad7d628c249",
-"lastmod": "2026-11-06"
-},
 "/taunoa-motu-uta/entreposage-stockage": {
 "first": "2026-10-14",
 "fp": "6a0043dd98cd793f",
@@ -10324,11 +14139,6 @@
 "fp": "21656aa2e7167396",
 "lastmod": "2026-11-06"
 },
-"/teahupo-o": {
-"first": "2026-10-31",
-"fp": "021d78c28e3ee44b",
-"lastmod": "2026-11-06"
-},
 "/teahupo-o/campings-ecolodges": {
 "first": "2026-10-14",
 "fp": "2e689262b6d7682c",
@@ -10337,11 +14147,6 @@
 "/teahupo-o/hebergement-sejour": {
 "first": "2026-10-14",
 "fp": "1354f3ef6d390def",
-"lastmod": "2026-11-06"
-},
-"/teavaro": {
-"first": "2026-10-31",
-"fp": "9e09604bc71bd506",
 "lastmod": "2026-11-06"
 },
 "/teavaro/beaute-bien-etre": {
@@ -10357,11 +14162,6 @@
 "/teavaro/instituts-de-beaute-spa": {
 "first": "2026-10-14",
 "fp": "3ba787bd14450bc2",
-"lastmod": "2026-11-06"
-},
-"/tema-e": {
-"first": "2026-10-31",
-"fp": "b38b492ed55ae738",
 "lastmod": "2026-11-06"
 },
 "/tema-e/activites-loisirs": {
@@ -10389,6 +14189,21 @@
 "fp": "b5a5a6dada364dd8",
 "lastmod": "2026-11-06"
 },
+"/tetiaroa/hebergement-sejour": {
+"first": "2026-12-24",
+"fp": "e5a39f6f93128a4c",
+"lastmod": "2026-12-24"
+},
+"/tetiaroa/hebergement-sejour/the-brando": {
+"first": "2026-12-24",
+"fp": "f8fa5bbf189d1d1f",
+"lastmod": "2026-12-24"
+},
+"/tetiaroa/hotels-resorts": {
+"first": "2026-12-24",
+"fp": "5e4e432b38222d95",
+"lastmod": "2026-12-24"
+},
 "/tetiaroa/instituts-de-beaute-spa": {
 "first": "2026-10-14",
 "fp": "dcb2118671f2f364",
@@ -10398,6 +14213,21 @@
 "first": "2026-10-31",
 "fp": "00456171fc4ecad2",
 "lastmod": "2026-11-06"
+},
+"/teva-i-uta/activites-loisirs": {
+"first": "2026-12-24",
+"fp": "04ea9632b6469369",
+"lastmod": "2026-12-24"
+},
+"/teva-i-uta/activites-loisirs/pacific-kite": {
+"first": "2026-12-24",
+"fp": "4ea9609a78cadf24",
+"lastmod": "2026-12-24"
+},
+"/teva-i-uta/activites-nautiques": {
+"first": "2026-12-24",
+"fp": "d674f635b37aed35",
+"lastmod": "2026-12-24"
 },
 "/teva-i-uta/restaurants": {
 "first": "2026-10-14",
@@ -10446,8 +14276,8 @@
 },
 "/tiahura/beaute-bien-etre/moo-janzu": {
 "first": "2026-10-01",
-"fp": "b271665aac4d1022",
-"lastmod": "2026-11-06"
+"fp": "f472a8e163f9dc28",
+"lastmod": "2026-12-24"
 },
 "/tiahura/massage-relaxation": {
 "first": "2026-10-14",
@@ -10464,10 +14294,95 @@
 "fp": "a45f00607907409d",
 "lastmod": "2026-11-06"
 },
-"/toahotu": {
-"first": "2026-10-31",
-"fp": "a514c6d62376d4da",
-"lastmod": "2026-11-06"
+"/tikehau": {
+"first": "2026-12-24",
+"fp": "a77f24e46cbf26a9",
+"lastmod": "2026-12-24"
+},
+"/tikehau/activites-loisirs": {
+"first": "2026-12-24",
+"fp": "880fb61700568020",
+"lastmod": "2026-12-24"
+},
+"/tikehau/activites-loisirs/coco-dive-tikehau": {
+"first": "2026-12-24",
+"fp": "7c54f6cbe8833011",
+"lastmod": "2026-12-24"
+},
+"/tikehau/activites-loisirs/tikehau-diving": {
+"first": "2026-12-24",
+"fp": "df9b6321a12bbb2c",
+"lastmod": "2026-12-24"
+},
+"/tikehau/activites-loisirs/tikehau-ocean-tour": {
+"first": "2026-12-24",
+"fp": "27014bfa04c25734",
+"lastmod": "2026-12-24"
+},
+"/tikehau/activites-nautiques": {
+"first": "2026-12-24",
+"fp": "ffec9835cd37e389",
+"lastmod": "2026-12-24"
+},
+"/tikehau/hebergement-sejour": {
+"first": "2026-12-24",
+"fp": "83f24ce862aafaab",
+"lastmod": "2026-12-24"
+},
+"/tikehau/hebergement-sejour/fafarua-lodge": {
+"first": "2026-12-24",
+"fp": "da2ad83f076d025a",
+"lastmod": "2026-12-24"
+},
+"/tikehau/hebergement-sejour/le-tikehau-by-pearl-resorts": {
+"first": "2026-12-24",
+"fp": "f5dbc87c1e1b2cc1",
+"lastmod": "2026-12-24"
+},
+"/tikehau/hebergement-sejour/ninamu-resort": {
+"first": "2026-12-24",
+"fp": "5111823a23ea5105",
+"lastmod": "2026-12-24"
+},
+"/tikehau/hebergement-sejour/pension-hotu": {
+"first": "2026-12-24",
+"fp": "d0c405fd921930dd",
+"lastmod": "2026-12-24"
+},
+"/tikehau/hebergement-sejour/pension-tipapa": {
+"first": "2026-12-24",
+"fp": "2b8b181194c55487",
+"lastmod": "2026-12-24"
+},
+"/tikehau/hebergement-sejour/te-manu-lodge": {
+"first": "2026-12-24",
+"fp": "6b2a51ade93fa297",
+"lastmod": "2026-12-24"
+},
+"/tikehau/hebergement-sejour/tikehau-paradise": {
+"first": "2026-12-24",
+"fp": "6ebb597b31d0ded0",
+"lastmod": "2026-12-24"
+},
+"/tikehau/hebergement-sejour/tikehau-village": {
+"first": "2026-12-24",
+"fp": "2a2eae4dd37cab87",
+"lastmod": "2026-12-24"
+},
+"/tikehau/hotels-resorts": {
+"first": "2026-12-24",
+"fp": "28957608028c0168",
+"lastmod": "2026-12-24"
+},
+"/tikehau/locations-saisonnieres": {
+"first": "2026-12-24",
+"fp": "0e4b62665a12687f",
+"lastmod": "2026-12-24"
+},
+"/tikehau/pensions-de-famille": {
+"first": "2026-12-24",
+"fp": "e94c200001592105",
+"lastmod": "2026-12-24"
 },
 "/toahotu/beaute-bien-etre": {
 "first": "2026-10-14",
@@ -10477,11 +14392,6 @@
 "/toahotu/beaute-bien-etre/west-coast-barber": {
 "first": "2026-10-01",
 "fp": "8ec4f2f97e7242bf",
-"lastmod": "2026-11-06"
-},
-"/toahotu/coiffure-barbier": {
-"first": "2026-10-14",
-"fp": "3bd0bf70b0d7fe61",
 "lastmod": "2026-11-06"
 },
 "/traduction-interpretariat": {
@@ -10513,6 +14423,106 @@
 "first": "2026-10-01",
 "fp": "efb80df87c983d16",
 "lastmod": "2026-11-06"
+},
+"/tubuai": {
+"first": "2026-12-24",
+"fp": "221126ddd41b6af3",
+"lastmod": "2026-12-24"
+},
+"/tubuai/activites-loisirs": {
+"first": "2026-12-24",
+"fp": "cdf376a33df78e26",
+"lastmod": "2026-12-24"
+},
+"/tubuai/activites-loisirs/tubuai-plong%c3%a9e": {
+"first": "2026-12-24",
+"fp": "caed059a19f3a386",
+"lastmod": "2026-12-24"
+},
+"/tubuai/activites-nautiques": {
+"first": "2026-12-24",
+"fp": "76b064aec7921c33",
+"lastmod": "2026-12-24"
+},
+"/tubuai/hebergement-sejour": {
+"first": "2026-12-24",
+"fp": "03295edf1a9fadf9",
+"lastmod": "2026-12-24"
+},
+"/tubuai/hebergement-sejour/oaoa-i-tupuai": {
+"first": "2026-12-24",
+"fp": "a8497eae7eff0a87",
+"lastmod": "2026-12-24"
+},
+"/tubuai/hebergement-sejour/pension-taitaa": {
+"first": "2026-12-24",
+"fp": "f3a45460ffcced0e",
+"lastmod": "2026-12-24"
+},
+"/tubuai/locations-saisonnieres": {
+"first": "2026-12-24",
+"fp": "ba35271a8b6f92cd",
+"lastmod": "2026-12-24"
+},
+"/tubuai/pensions-de-famille": {
+"first": "2026-12-24",
+"fp": "6ed42553c809cddf",
+"lastmod": "2026-12-24"
+},
+"/tumaraa": {
+"first": "2026-12-24",
+"fp": "ea2b51b4bed079ee",
+"lastmod": "2026-12-24"
+},
+"/tumaraa/hebergement-sejour": {
+"first": "2026-12-24",
+"fp": "760cde91a243993b",
+"lastmod": "2026-12-24"
+},
+"/tumaraa/hebergement-sejour/apatoa": {
+"first": "2026-12-24",
+"fp": "3f68d6d563ed8a0d",
+"lastmod": "2026-12-24"
+},
+"/tumaraa/hebergement-sejour/fare-vai-nui": {
+"first": "2026-12-24",
+"fp": "c35530b0f02c3782",
+"lastmod": "2026-12-24"
+},
+"/tumaraa/hebergement-sejour/fare-vavae": {
+"first": "2026-12-24",
+"fp": "30bcf90815befc12",
+"lastmod": "2026-12-24"
+},
+"/tumaraa/hotels-resorts": {
+"first": "2026-12-24",
+"fp": "2369eb550c32e3a0",
+"lastmod": "2026-12-24"
+},
+"/tumaraa/location-de-vehicules": {
+"first": "2026-12-24",
+"fp": "18de56ac5ca100ef",
+"lastmod": "2026-12-24"
+},
+"/tumaraa/pensions-de-famille": {
+"first": "2026-12-24",
+"fp": "4815e6abfa3b1fdc",
+"lastmod": "2026-12-24"
+},
+"/tumaraa/transport-vehicules": {
+"first": "2026-12-24",
+"fp": "443e6c7f2f9339f9",
+"lastmod": "2026-12-24"
+},
+"/tumaraa/transport-vehicules/west-coast-easy-car": {
+"first": "2026-12-24",
+"fp": "bdf6cfe376145749",
+"lastmod": "2026-12-24"
+},
+"/ua-pou/hebergement-sejour/pension-pukuee": {
+"first": "2026-12-24",
+"fp": "2d6eab664bf48671",
+"lastmod": "2026-12-24"
 },
 "/ua-pou/shopping-artisanat/tony-tereino-et-son-fils": {
 "first": "2026-10-01",
@@ -10599,11 +14609,6 @@
 "fp": "e9fd8c4944a61287",
 "lastmod": "2026-11-06"
 },
-"/vaitape": {
-"first": "2026-10-31",
-"fp": "bc7143351b3cd309",
-"lastmod": "2026-11-06"
-},
 "/vaitape/activites-loisirs/h2o-bora-bora": {
 "first": "2026-10-01",
 "fp": "c707b2479d3eee9a",
@@ -10611,8 +14616,8 @@
 },
 "/vaitape/activites-loisirs/lagoon-service-bora-bora": {
 "first": "2026-10-01",
-"fp": "af46d029914aac81",
-"lastmod": "2026-11-06"
+"fp": "651d598f322d6cb0",
+"lastmod": "2026-12-24"
 },
 "/vaitape/education-formation/poe-vai": {
 "first": "2026-10-01",
@@ -10641,18 +14646,18 @@
 },
 "/vaitape/restauration-alimentation/magasin-matira": {
 "first": "2026-10-01",
-"fp": "4ed1fa1e57603b00",
-"lastmod": "2026-11-06"
+"fp": "a6dd2be84a86cf16",
+"lastmod": "2026-12-24"
 },
 "/vaitape/restauration-alimentation/roulotte-matira": {
 "first": "2026-10-01",
-"fp": "3626885e1e9db799",
-"lastmod": "2026-11-06"
+"fp": "5353a92037fc9621",
+"lastmod": "2026-12-24"
 },
 "/vaitape/restauration-alimentation/saint-james-bora-bora": {
 "first": "2026-10-01",
-"fp": "5ee9d542d2c0a405",
-"lastmod": "2026-11-06"
+"fp": "e5248b46ecf572bb",
+"lastmod": "2026-12-24"
 },
 "/vaitape/restauration-alimentation/snack-matira": {
 "first": "2026-10-01",
@@ -10666,8 +14671,8 @@
 },
 "/vaitape/transport-vehicules/garage-bora-bora": {
 "first": "2026-10-01",
-"fp": "dfb9a75b01c26b93",
-"lastmod": "2026-11-06"
+"fp": "58cd6c7ed8a59416",
+"lastmod": "2026-12-24"
 },
 "/vaitape/vie-publique-communaute/mairie-de-bora-bora": {
 "first": "2026-10-01",
@@ -10699,10 +14704,20 @@
 "fp": "efeaab84e1b669d8",
 "lastmod": "2026-11-20"
 },
+"/vehicules/a-vendre-ktm-duke-125": {
+"first": "2026-12-24",
+"fp": "a1759b0a73b724b7",
+"lastmod": "2026-12-24"
+},
 "/vehicules/a-vendre-opel-corsa": {
 "first": "2026-10-31",
 "fp": "9c8804f4809e6c21",
 "lastmod": "2026-11-06"
+},
+"/vehicules/a-vendre-trimaran-diam-24-od": {
+"first": "2026-12-24",
+"fp": "cbf355be91de7557",
+"lastmod": "2026-12-24"
 },
 "/vehicules/av-honda-crv": {
 "first": "2026-10-31",
@@ -10713,6 +14728,11 @@
 "first": "2026-12-11",
 "fp": "8d755ec18bcc57d9",
 "lastmod": "2026-12-11"
+},
+"/vehicules/bavaria-47-gte-1994-moorea-pr%c3%aat-%c3%a0-vivre-%c3%a0-bord-liveaboard": {
+"first": "2026-12-24",
+"fp": "19c2403368d9bea0",
+"lastmod": "2026-12-24"
 },
 "/vehicules/chery-tiggo-2": {
 "first": "2026-11-12",
@@ -10743,6 +14763,11 @@
 "first": "2026-11-06",
 "fp": "591c9f821107b7da",
 "lastmod": "2026-11-06"
+},
+"/vehicules/hyundai-i20-active-1-4l-2020-achat-garage-sopaded-en-2024": {
+"first": "2026-12-24",
+"fp": "8d486bb2139d7602",
+"lastmod": "2026-12-24"
 },
 "/vehicules/hyundai-kona-essence-bo%c3%aete-automatique": {
 "first": "2026-11-12",
@@ -10789,15 +14814,35 @@
 "fp": "f23f28a729836a2d",
 "lastmod": "2026-11-27"
 },
+"/vehicules/peugeot-3008-de-2020-130-ch": {
+"first": "2026-12-24",
+"fp": "fc02e524c34bb1e8",
+"lastmod": "2026-12-24"
+},
+"/vehicules/scooter-125cc-yamaha": {
+"first": "2026-12-24",
+"fp": "be11f9644c29ff6e",
+"lastmod": "2026-12-24"
+},
 "/vehicules/toyota-rav4": {
 "first": "2026-10-31",
 "fp": "8048dab3dbb3f2ac",
 "lastmod": "2026-11-06"
 },
+"/vehicules/toyota-rav4-4x4-diesel-boite-auto-seulement-99-000-km": {
+"first": "2026-12-24",
+"fp": "414fb7980b5e73c8",
+"lastmod": "2026-12-24"
+},
 "/vehicules/vend-berline-subaru-impreza-automatique-climatis%c3%a9-reconditionn%c3%a9-par-concessionnaire-%c3%a9tat-marche-impeccable": {
 "first": "2026-10-31",
 "fp": "c265763661160845",
 "lastmod": "2026-11-06"
+},
+"/vehicules/vend-dt-50-46": {
+"first": "2026-12-24",
+"fp": "eacdba59dd689fd3",
+"lastmod": "2026-12-24"
 },
 "/vehicules/vends-defender-110-station-wagon": {
 "first": "2026-10-31",
@@ -10834,24 +14879,24 @@
 "fp": "c307943826bc358f",
 "lastmod": "2026-11-06"
 },
+"/windward-islands/perles-bijoux": {
+"first": "2026-12-24",
+"fp": "a2aeedbc363d37cf",
+"lastmod": "2026-12-24"
+},
+"/windward-islands/shopping-artisanat": {
+"first": "2026-12-24",
+"fp": "4f57cdd7436bd818",
+"lastmod": "2026-12-24"
+},
 "/yoga-pilates": {
 "first": "2026-10-01",
 "fp": "3752f56ea5eaefb3",
 "lastmod": "2026-11-06"
 },
-"/zone-industrielle-de-tipaerui": {
-"first": "2026-10-31",
-"fp": "b2da02e65c7409b2",
-"lastmod": "2026-11-06"
-},
 "/zone-industrielle-de-tipaerui/maison-habitat": {
 "first": "2026-10-14",
 "fp": "71f416244ee326c7",
-"lastmod": "2026-11-06"
-},
-"/zone-industrielle-de-tipaerui/services-pour-la-maison": {
-"first": "2026-10-14",
-"fp": "ad87c651724ec072",
 "lastmod": "2026-11-06"
 }
 }
